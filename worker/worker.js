@@ -32,7 +32,12 @@ const makeAhead = {
   "treacle-tart": "Chill the lined pastry tin for 30 minutes.",
   "bread-butter-pudding": "Let the bread soak for 30 minutes and rest the baked pudding for 10 minutes.",
   "manchester-tart": "Chill the pastry before baking and the filled tart until the custard sets.",
-  "potted-shrimps": "Chill until set before serving."
+  "potted-shrimps": "Chill until set before serving.",
+  "toad-in-the-hole": "Rest the batter for 30 minutes.",
+  "staffordshire-oatcakes": "Rest the oat batter for 45 minutes, until bubbling.",
+  "fish-and-chips": "Soak the chips for 30 minutes before drying them.",
+  "chelsea-buns": "Allow a 1-hour first rise and a 30-minute second rise.",
+  "lardy-cake": "Allow a 1-hour first rise and a 30-minute second rise."
 };
 const totalMin = (x) => x.cookMin == null ? null : (x.prepMin || 0) + x.cookMin;
 const timeLabel = (mins) => mins == null ? "Varies" : mins + " min";

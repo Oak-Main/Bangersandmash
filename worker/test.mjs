@@ -253,15 +253,18 @@ try {
 } finally { globalThis.fetch = originalFetch; }
 
 const directoryHtml = await (await worker.fetch(new Request('https://bangersandmash.uk/recipes'))).text();
+const directoryCards = directoryHtml.match(/<li class="card">[\s\S]*?<\/li>/g) || [];
 for (const [slug, wording, prep, cook] of [
   ['chicken-tikka-masala', 'Marinate for at least 2 hours, or overnight.', 'PT30M', 'PT40M'],
+  ['toad-in-the-hole', 'Rest the batter for 30 minutes.', 'PT15M', 'PT35M'],
   ['christmas-pudding', 'Soak the fruit in brandy overnight.', 'PT40M', 'PT8H'],
   ['chicken-liver-pate', 'Chill the pâté overnight.', 'PT20M', undefined],
 ]) {
   const detail = await (await worker.fetch(new Request('https://bangersandmash.uk/recipe/' + slug))).text();
   const records = [...detail.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(match => JSON.parse(match[1]));
   const recipe = records.find(record => record['@type'] === 'Recipe');
-  check(slug + ' shows its wait on the card and recipe', detail.includes(wording) && directoryHtml.includes(wording));
+  const card = directoryCards.find(card => card.includes('href="/recipe/' + slug + '"'));
+  check(slug + ' shows its wait on the matching card and recipe', detail.includes(wording) && card?.includes(wording));
   check(slug + ' publishes supported time fields', recipe && recipe.prepTime === prep && recipe.cookTime === cook && !Object.hasOwn(recipe, 'totalTime'));
 }
 
