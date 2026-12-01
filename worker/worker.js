@@ -9,6 +9,31 @@ const GA4_BOOTSTRAP = "/* Google Analytics is paused pending reviewed visitor co
 const esc = (s) => String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 const bySlug = Object.fromEntries(R.map(x => [x.slug, x]));
 const catById = Object.fromEntries(CATS.map(c => [c.id, c]));
+// Waiting periods stated in the method, outside the listed prep and cook times.
+const makeAhead = {
+  "chicken-tikka-masala": "Marinate for at least 2 hours, or overnight.",
+  "yorkshire-pudding": "Rest the batter for at least 30 minutes. An overnight rest is optional.",
+  "pork-pie": "Chill the pie overnight before slicing.",
+  "jellied-eels": "Chill overnight until the jelly is softly set.",
+  "chicken-liver-pate": "Chill the pâté overnight.",
+  "mushy-peas": "Soak the peas overnight.",
+  "piccalilli": "Brine the vegetables overnight.",
+  "summer-pudding": "Weight the pudding and chill overnight.",
+  "christmas-pudding": "Soak the fruit in brandy overnight.",
+  "beef-wellington": "Allow for two 30-minute chills and a 15-minute rest.",
+  "trifle": "Allow for the sponge to soak, the custard to cool and set, and a final 4-hour chill.",
+  "banoffee-pie": "Chill the base for 30 minutes and the finished pie for 1 hour.",
+  "steak-ale-pie": "Cool the filling before adding the pastry. Rest the baked pie for 10 minutes.",
+  "cheese-onion-pie": "Chill the pastry for 30 minutes and rest the baked pie for 15 minutes.",
+  "cornish-pasty": "Rest the dough for 30 minutes and the baked pasties for 10 minutes.",
+  "fishcakes": "Chill the shaped fishcakes for 30 minutes.",
+  "bakewell-tart": "Chill the lined pastry tin for 30 minutes.",
+  "egg-custard-tart": "Chill the lined pastry tin for 30 minutes.",
+  "treacle-tart": "Chill the lined pastry tin for 30 minutes.",
+  "bread-butter-pudding": "Let the bread soak for 30 minutes and rest the baked pudding for 10 minutes.",
+  "manchester-tart": "Chill the pastry before baking and the filled tart until the custard sets.",
+  "potted-shrimps": "Chill until set before serving."
+};
 const totalMin = (x) => x.cookMin == null ? null : (x.prepMin || 0) + x.cookMin;
 const timeLabel = (mins) => mins == null ? "Varies" : mins + " min";
 const iso = (mins) => "PT" + (mins >= 60 ? Math.floor(mins/60) + "H" + (mins%60 ? (mins%60) + "M" : "") : mins + "M");
@@ -124,7 +149,7 @@ function card(x) {
     '<div class="bd"><p class="meta">' + esc((catById[x.category] || {}).label || x.category) + "</p>",
     '<h3><a class="tt" href="/recipe/' + x.slug + '">' + esc(x.title) + "</a></h3>",
     "<p>" + esc(x.blurb) + "</p>",
-    '<p class="facts"><span>' + esc(x.servings) + "</span><span>" + timeLabel(totalMin(x)) + " total</span><span>" + esc(x.difficulty) + "</span></p>",
+    '<p class="facts"><span>' + esc(x.servings) + "</span><span>" + (makeAhead[x.slug] ? (x.cookMin == null ? "Varies total · " : timeLabel(totalMin(x)) + " prep + cook · ") + esc(makeAhead[x.slug]) : timeLabel(totalMin(x)) + " total") + "</span><span>" + esc(x.difficulty) + "</span></p>",
     "</div></li>",
   ].join("");
 }
@@ -171,7 +196,8 @@ function pageRecipe(x) {
     description: x.blurb, image: [IMG + x.slug + ".webp"],
     recipeCategory: c.label, recipeCuisine: "British",
     recipeYield: x.servings, prepTime: iso(x.prepMin || 0),
-    ...(x.cookMin == null ? {} : { cookTime: iso(x.cookMin), totalTime: iso(totalMin(x)) }),
+    ...(x.cookMin == null ? {} : { cookTime: iso(x.cookMin) }),
+    ...(x.cookMin == null || makeAhead[x.slug] ? {} : { totalTime: iso(totalMin(x)) }),
     recipeIngredient: x.ingredients,
     recipeInstructions: x.steps.map(function (s, i) { return { "@type": "HowToStep", position: i + 1, text: s }; }),
     keywords: (x.tags || []).join(", "),
@@ -187,7 +213,7 @@ function pageRecipe(x) {
     + '<p class="meta">' + esc(c.label) + " &middot; " + esc(x.region) + "</p>"
     + "<h1>" + esc(x.title) + "</h1>"
     + '<p class="lede">' + esc(x.blurb) + "</p>"
-    + '<dl class="stats"><div><dt>Prep</dt><dd>' + (x.prepMin || 0) + ' min</dd></div><div><dt>Cook</dt><dd>' + timeLabel(x.cookMin) + '</dd></div><div><dt>Total</dt><dd>' + timeLabel(totalMin(x)) + '</dd></div><div><dt>Yield</dt><dd>' + esc(x.servings) + '</dd></div><div><dt>Difficulty</dt><dd>' + esc(x.difficulty) + "</dd></div><div><dt>Era</dt><dd>" + esc(x.era) + "</dd></div></dl>"
+    + '<dl class="stats"><div><dt>Prep</dt><dd>' + (x.prepMin || 0) + ' min</dd></div><div><dt>Cook</dt><dd>' + timeLabel(x.cookMin) + '</dd></div><div><dt>' + (makeAhead[x.slug] && x.cookMin != null ? 'Plan ahead' : 'Total') + '</dt><dd>' + (makeAhead[x.slug] && x.cookMin != null ? esc(makeAhead[x.slug]) : timeLabel(totalMin(x))) + '</dd></div>' + (makeAhead[x.slug] && x.cookMin == null ? '<div><dt>Plan ahead</dt><dd>' + esc(makeAhead[x.slug]) + '</dd></div>' : '') + '<div><dt>Yield</dt><dd>' + esc(x.servings) + '</dd></div><div><dt>Difficulty</dt><dd>' + esc(x.difficulty) + "</dd></div><div><dt>Era</dt><dd>" + esc(x.era) + "</dd></div></dl>"
     + "</div>"
     + '<img src="' + IMG + x.slug + '.webp" srcset="' + IMG + x.slug + '-800.webp 800w, ' + IMG + x.slug + '.webp 1536w" sizes="(max-width:860px) 100vw, 520px" alt="' + esc(x.title) + '" decoding="async">'
     + "</div>"
