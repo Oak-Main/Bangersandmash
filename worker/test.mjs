@@ -268,6 +268,15 @@ for (const [slug, wording, prep, cook] of [
   check(slug + ' publishes supported time fields', recipe && recipe.prepTime === prep && recipe.cookTime === cook && !Object.hasOwn(recipe, 'totalTime'));
 }
 
+const goose = await (await worker.fetch(new Request('https://bangersandmash.uk/recipe/roast-goose'))).text();
+const gooseSteps = [...goose.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+  .map(match => JSON.parse(match[1])).find(record => record['@type'] === 'Recipe').recipeInstructions;
+const probe = gooseSteps.findIndex(step => /centre of the stuffing.*74 °C \(165 °F\)/.test(step.text));
+check('goose checks the bird and stuffing before its rest', probe >= 0 &&
+  /breast.*thigh and wing/.test(gooseSteps[probe].text) && /rest the goose.*30 minutes/.test(gooseSteps[probe + 1]?.text));
+check('goose method shows the thermometer instruction and the rest in order', goose.indexOf(gooseSteps[probe].text) >= 0 &&
+  goose.includes(gooseSteps[probe + 1].text) && !goose.includes('leg juices run clear'));
+
 const failed = checks.filter(([, ok]) => !ok).length;
 console.log(`\n${checks.length - failed}/${checks.length} passed`);
 process.exit(failed ? 1 : 0);
