@@ -252,6 +252,34 @@ try {
   check('missing asset keeps its 404', (await worker.fetch(new Request('https://bangersandmash.uk/assets/missing.js'))).status === 404);
 } finally { globalThis.fetch = originalFetch; }
 
+const directoryHtml = await (await worker.fetch(new Request('https://bangersandmash.uk/recipes'))).text();
+const directoryCards = directoryHtml.match(/<li class="card">[\s\S]*?<\/li>/g) || [];
+for (const [slug, wording, prep, cook] of [
+  ['chicken-tikka-masala', 'Marinate for at least 2 hours, or overnight.', 'PT30M', 'PT40M'],
+  ['toad-in-the-hole', 'Rest the batter for 30 minutes.', 'PT15M', 'PT35M'],
+  ['christmas-pudding', 'Soak the fruit in brandy overnight.', 'PT40M', 'PT8H'],
+  ['chicken-liver-pate', 'Chill the pâté overnight.', 'PT20M', undefined],
+]) {
+  const detail = await (await worker.fetch(new Request('https://bangersandmash.uk/recipe/' + slug))).text();
+  const records = [...detail.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(match => JSON.parse(match[1]));
+  const recipe = records.find(record => record['@type'] === 'Recipe');
+  const card = directoryCards.find(card => card.includes('href="/recipe/' + slug + '"'));
+  check(slug + ' shows its wait on the matching card and recipe', detail.includes(wording) && card?.includes(wording));
+  check(slug + ' publishes supported time fields', recipe && recipe.prepTime === prep && recipe.cookTime === cook && !Object.hasOwn(recipe, 'totalTime'));
+}
+
+const goose = await (await worker.fetch(new Request('https://bangersandmash.uk/recipe/roast-goose'))).text();
+const gooseSteps = [...goose.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+  .map(match => JSON.parse(match[1])).find(record => record['@type'] === 'Recipe')?.recipeInstructions ?? [];
+const probe = gooseSteps.findIndex(step => /centre of the stuffing.*74 °C \(165 °F\)/.test(step.text));
+check('goose checks the bird and stuffing before its rest', probe >= 0 &&
+  /breast.*thigh and wing/.test(gooseSteps[probe].text) && /rest the goose.*30 minutes/.test(gooseSteps[probe + 1]?.text));
+const gooseMethod = goose.match(/<ol class="steps">([\s\S]*?)<\/ol>/)?.[1] ?? '';
+const visibleGooseSteps = [...gooseMethod.matchAll(/<li>([\s\S]*?)<\/li>/g)].map(match => match[1]);
+check('goose visible method puts the thermometer before resting', probe >= 0 && gooseSteps[probe + 1] &&
+  visibleGooseSteps[probe] === gooseSteps[probe].text && visibleGooseSteps[probe + 1] === gooseSteps[probe + 1].text &&
+  !gooseMethod.includes('leg juices run clear'));
+
 const failed = checks.filter(([, ok]) => !ok).length;
 console.log(`\n${checks.length - failed}/${checks.length} passed`);
 process.exit(failed ? 1 : 0);
