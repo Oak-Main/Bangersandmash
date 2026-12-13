@@ -223,8 +223,15 @@ function pageRecipe(x) {
     + "</div>"
     + '<img src="' + IMG + x.slug + '.webp" srcset="' + IMG + x.slug + '-800.webp 800w, ' + IMG + x.slug + '.webp 1536w" sizes="(max-width:860px) 100vw, 520px" alt="' + esc(x.title) + '" decoding="async">'
     + "</div>"
+    + (x.slug === "full-english-breakfast"
+      ? '<section aria-labelledby="breakfast-order"><h2 class="sec" id="breakfast-order">What goes in the pan first?</h2>'
+        + '<ol><li><strong>Start with the sausages.</strong> Give them the longest spell in the pan. Add the bacon and black pudding next.</li>'
+        + '<li><strong>Keep the meat warm.</strong> Give the tomatoes and mushrooms the space in the frying pan and warm the beans in a small saucepan.</li>'
+        + '<li><strong>Finish with the bread and eggs.</strong> Fry the bread, then cook the eggs just before you serve.</li></ol>'
+        + '<p><a href="#breakfast-method">Go to the full method</a></p></section>'
+      : "")
     + '<div class="cols"><div><h2 class="sec">Ingredients</h2><div class="ing"><ul>' + x.ingredients.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul></div></div>"
-    + '<div><h2 class="sec">Method</h2>' + ov + '<ol class="steps">' + x.steps.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ol>"
+    + '<div><h2 class="sec"' + (x.slug === "full-english-breakfast" ? ' id="breakfast-method"' : "") + '>Method</h2>' + ov + '<ol class="steps">' + x.steps.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ol>"
     + '<p class="note">Oven temperatures are given in Celsius, Fahrenheit, fan and gas mark throughout. Quantities are metric, as cooked and written in the UK.</p>'
     + "</div></div></div></main>" + foot;
 }

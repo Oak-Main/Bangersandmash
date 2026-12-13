@@ -4,6 +4,10 @@ import worker from './worker.js';
 const checks = [];
 const check = (name, ok) => { checks.push([name, ok]); console.log(`  ${ok ? 'PASS' : 'FAIL'}  ${name}`); };
 
+const breakfastOrder = await (await worker.fetch(new Request('https://bangersandmash.uk/recipe/full-english-breakfast'))).text();
+const pieOrder = await (await worker.fetch(new Request('https://bangersandmash.uk/recipe/steak-ale-pie'))).text();
+check('breakfast sequence and valid method shortcut', breakfastOrder.includes('Start with the sausages.') && breakfastOrder.includes('Finish with the bread and eggs.') && breakfastOrder.includes('href="#breakfast-method"') && breakfastOrder.split('id="breakfast-method"').length === 2);
+check('breakfast order is local to the breakfast recipe', !pieOrder.includes('breakfast-method') && !pieOrder.includes('breakfast-order'));
 const res = await worker.fetch(new Request('https://bangersandmash.uk/'));
 const html = await res.text();
 const csp = res.headers.get('content-security-policy') ?? '';
