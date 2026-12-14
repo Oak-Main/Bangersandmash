@@ -1,0 +1,309 @@
+{
+  "id": "021",
+  "slug": "cottage-pie",
+  "status": "published",
+  "titleEn": "Cottage Pie",
+  "titleRegional": "1791 British Peasant Cottage Cookery · Georgian",
+  "pronunciationEn": "[KOT-ij py]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Coined in 1791 once affordable potatoes entered rural cottage tables, using potato crusts to stretch precious roasted or minced beef.",
+  "spoSummary": "Hearty beef Cottage Pie browns marbled beef mince hard in batches with Marmite, Worcestershire sauce, and dark stock before resting 10 minutes under dry-steamed buttered Maris Piper mash roasted golden at 200 °C for 25 minutes.",
+  "headnote": "Born across Georgian rural households when affordable field potatoes offered poor families an edible roof stretching precious roast beef scraps, proper Cottage Pie elevates simple minced chuck through fierce caramelisation and deep umami seasoning. Rather than stewing pallid beef in loose stock, fry 15%-fat mince dry and hot until crisp dark fond forms across the pan bottom—lifting every sweet savoury note with diced carrot, onion, tomato paste, beef stock, Worcestershire sauce, and one quiet spoon of concentrated Marmite yeast extract. Resting the simmered ragout 10 minutes lets gelatine thicken cleanly underneath dry-steamed, butter-whipped Maris Piper potato peaks optionally scattered with sharp mature English cheddar. Roast at 200 °C (400 °F) until bronzed and bubbling, resting 5 minutes before ladling.",
+  "course": "potato-mash-architectures",
+  "legacyCollection": "pies",
+  "region": "scotland-and-borders",
+  "countyOrigin": "1791 British Peasant Cottage Cookery",
+  "era": "Georgian",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Make-Ahead",
+    "Weeknight-Classic"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Fish"
+  ],
+  "timings": {
+    "prepMinutes": 25,
+    "cookMinutes": 60,
+    "passiveMinutes": 15,
+    "restSummary": "10-minute ragout surface rest + 4-minute drained potato steam-dry window and crisp settle.",
+    "totalMinutes": 100
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "gasMark": "Gas 6",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 700,
+          "metricUnit": "g",
+          "usQty": 1.5,
+          "usUnit": "lb",
+          "item": "Beef mince (15% fat)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Onions",
+          "prepNote": "chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Carrots",
+          "prepNote": "diced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Tomato purée",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 400,
+          "metricUnit": "ml",
+          "usQty": 1.75,
+          "usUnit": "cups",
+          "item": "Beef stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Marmite",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Bay leaf",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "dashes",
+          "usQty": 3,
+          "usUnit": "dashes",
+          "item": "Shakes Worcestershire sauce",
+          "prepNote": "",
+          "pantryKey": "worcestershire-mushroom",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Topping",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "kg",
+          "usQty": 2.25,
+          "usUnit": "lb",
+          "item": "Potatoes",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Milk",
+          "prepNote": "Splash",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Grated cheddar (optional)",
+          "prepNote": "",
+          "pantryKey": "glamorgan-caerphilly-expat",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Fierce Mince Sear & Marmite Beef Ragout",
+      "instruction": "Brown 15%-fat minced beef hard in hot dripping batches; drain off excess oil. Sweat chopped onion and carrot 10 min, cook flour and tomato purée 2 min, pour beef stock, Marmite, bay, and Worcestershire; simmer 25 min thick, then rest 10 minutes.",
+      "timerMinutes": 45,
+      "sensoryCue": "Dark glossy mahogany mince sauce smells rich like slow steak pie filling."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Dry-Steam 4 Min & Butter-Cheese Mash",
+      "instruction": "Simmer peeled floury chunks from cold salted water 17 min, drain thoroughly, and dry-steam off flame 4 full minutes before ricing with cold diced butter and splash of warm milk.",
+      "timerMinutes": 22,
+      "sensoryCue": "Dry powdery snow curls whip cleanly into glossy cloud-soft mash."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Fork Ridges & 200°C Crisp Crust",
+      "instruction": "Spoon cooled beef mince evenly into baking dish, seal smoothly with fluffy potato mash, drag crisp fork ridges, scatter grated mature cheddar if using, and bake at 200 °C / 400 °F (fan 180 °C, gas 6) 25 minutes until bronze-bubbling; rest 5 min.",
+      "timerMinutes": 30,
+      "sensoryCue": "Cheesy brown crust crackles crisp over deep sizzling gravy rims."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Loose mince rolls around pale watery gravy bottom",
+      "rootCause": "Cooked too rapidly with lid shut or skipped 25-min stock reduction.",
+      "immediateFix": "Simmer open wide skillet extra 8 min until dark glaze clings tightly round meat."
+    },
+    {
+      "symptom": "Gummy sticky mash ceiling",
+      "rootCause": "Hand mixer or blender spun hot starch potatoes.",
+      "immediateFix": "Only press potatoes through ricer or hand masher while steam-dried piping hot."
+    },
+    {
+      "symptom": "Bland flat tomato taste despite long cook",
+      "rootCause": "Skipped hard batch beef browning or lacked savoury yeast/Worcestershire lift.",
+      "immediateFix": "Swirl ½ tsp Marmite or aged soy + dash Worcestershire straight into final warm mince."
+    }
+  ],
+  "chefTips": [
+    "Roughly grinding boneless chuck steak once through a coarse butcher plate gives vastly superior bite over fine supermarket tube mince.",
+    "Chilling assembled dish before oven baking freezes cleanly for quick rainy-evening suppers."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "maris-piper-king-edward",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "High-Heat Beef Mince Colour & Marmite",
+      "tempC": 190,
+      "tempF": 375,
+      "textureCue": "15%-fat beef browns hard in batches before Marmite, Worcestershire, and beef stock build savoury fond.",
+      "imageAvif": "/images/process/cottage-pie-s1.avif",
+      "imageWebp": "/images/process/cottage-pie-s1.webp",
+      "alt": "Cottage Pie Stage 1 (High-Heat Beef Mince Colour & Marmite): 15%-fat beef browns hard in batches before Marmite, Worcestershire, and beef stock build savoury fond."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "4-Min Dried Mash & Sharp Cheddar Scatter",
+      "tempC": 100,
+      "tempF": 212,
+      "textureCue": "Dry-steamed potatoes rice clean with butter and splash of milk, topped with sharp English Cheddar.",
+      "imageAvif": "/images/process/cottage-pie-s2.avif",
+      "imageWebp": "/images/process/cottage-pie-s2.webp",
+      "alt": "Cottage Pie Stage 2 (4-Min Dried Mash & Sharp Cheddar Scatter): Dry-steamed potatoes rice clean with butter and splash of milk, topped with sharp English Cheddar."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "200°C Bronzed Crust & Pan-Margin Bubbling",
+      "tempC": 200,
+      "tempF": 400,
+      "textureCue": "Baked 25 min until cheddar-studded mash peaks blister amber and dark beef gravy thickens beneath.",
+      "imageAvif": "/images/process/cottage-pie-s3.avif",
+      "imageWebp": "/images/process/cottage-pie-s3.webp",
+      "alt": "Cottage Pie Stage 3 (200°C Bronzed Crust & Pan-Margin Bubbling): Baked 25 min until cheddar-studded mash peaks blister amber and dark beef gravy thickens beneath."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "shepherds-pie",
+    "onion-gravy",
+    "cauliflower-cheese"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use 85/15 ground beef chuck with Marmite (or Vegemite/aged mushroom soy) plus Russet-Yukon mash and clothbound Cheddar.",
+    "structuralBreakers": "Never use ultra-lean 93/7 beef mince or jarred spaghetti tomato sauce."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/cottage-pie-16x9.avif",
+    "hero16x9Webp": "/images/recipes/cottage-pie-16x9.webp",
+    "card4x3": "/images/recipes/cottage-pie-4x3.avif",
+    "card4x3Webp": "/images/recipes/cottage-pie-4x3.webp",
+    "square1x1": "/images/recipes/cottage-pie-1x1.webp",
+    "ogCard": "/images/og/cottage-pie.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Cottage Pie plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/cottage-pie",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

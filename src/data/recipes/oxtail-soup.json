@@ -1,0 +1,279 @@
+{
+  "id": "054",
+  "slug": "oxtail-soup",
+  "status": "published",
+  "titleEn": "Rich Oxtail Soup",
+  "titleRegional": "Georgian London Taverns & French Huguenot Spitalfields · Georgian",
+  "pronunciationEn": "[OKS-tayl soop]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Introduced to 17th-century Spitalfields by Huguenot refugees using cheap gelatinous oxtail bones braised deep amber with allspice and sherry.",
+  "spoSummary": "Georgian Tavern Oxtail Soup browns floured segmented oxtail chunks hard in beef dripping batches, deglazes vegetable soffritto, tomato purée, and red wine reduced half, braises gently 3 hours with allspice berries and stock until meat falls cleanly off bone, cools 20 minutes to skim tallow fat, and brightens with dry Oloroso sherry.",
+  "headnote": "Born across Georgian London coaching-inn kitchens following seventeenth-century Spitalfields Huguenot immigrants transforming cheap discarded butcher oxtails into glossy gold broths, genuine homemade Oxtail Soup shames tinned browns through natural bone-marrow collagen richness. Patting meaty sectioned oxtail chunks dry and dusting them with seasoned plain flour prior to fierce batch searing in hot beef dripping builds intensely aromatic dark roast crust without steaming pale grey. Deglazing softened onions, carrots, celery, tomato purée, and sturdy red wine reduced half lifts every caramelised speck cleanly alongside bruised warm whole allspice berries across a patient 3-hour gentle braise. Cooling the strained broth 20 minutes lets rendered bone fat solidify clean off top before finely shredded tender meat returns warmed beside dry Spanish sherry and chopped flat parsley.",
+  "course": "onion-gravies-ale-jus-and-liquor",
+  "legacyCollection": "soups",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "Georgian London Taverns & French Huguenot Spitalfields",
+  "era": "Georgian",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Collagen-Rich",
+    "Make-Ahead"
+  ],
+  "allergens": [
+    "Gluten",
+    "Celery",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 25,
+    "cookMinutes": 210,
+    "passiveMinutes": 20,
+    "restSummary": "20-minute stock cool & fat-skim + shredding oxtail off bone before returning meat to sherry-sharpened broth.",
+    "totalMinutes": 255
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "300 ml generous ladle",
+    "portionSizeUs": "1 1/4 cups ladle",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 1.5,
+          "metricUnit": "kg",
+          "usQty": 3.25,
+          "usUnit": "lb",
+          "item": "Oxtail pieces",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Flour",
+          "prepNote": "seasoned",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Onions",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Carrots",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Celery sticks",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Garlic cloves",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Tomato purée",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Red wine",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1500,
+          "metricUnit": "ml",
+          "usQty": 6.5,
+          "usUnit": "cups",
+          "item": "Beef stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Bay leaves",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "sprigs",
+          "usQty": 3,
+          "usUnit": "sprigs",
+          "item": "Thyme sprigs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Allspice berries",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Sherry, to finish",
+          "prepNote": "Splash",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Chopped parsley",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Floured Oxtail Sear & Red Wine Reduce",
+      "instruction": "Preheat oven or stove low-gentle. Dust dry beef oxtail segments in seasoned plain flour shaking excess, brown fiercely in hot beef dripping batches until dark crisp, lift aside. Soften onions, carrots, celery, and garlic 10 min, cook tomato purée 2 min, pour sturdy red wine scraping fond loose and boil down by half.",
+      "timerMinutes": 30,
+      "sensoryCue": "Dark red wine reduces glossy syrupy smelling intensely savoury roasted beef."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "3-Hr Slow Braise & 20-Min Fat-Skim Cool",
+      "instruction": "Return browned oxtail, add beef stock, bay leaf, thyme sprigs, and lightly crushed whole allspice berries; cover tightly and simmer or oven-braise 3 full hours until rich collagen melts utterly spoon-tender off bone. Lift meat out to cool 20 minutes while straining and letting fat rise clean atop broth.",
+      "timerMinutes": 200,
+      "sensoryCue": "Oxtail segments release velvety slippery marrow easily leaving crystal brown liquor."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Bone Shred, Fat Skim & Oloroso Finish",
+      "instruction": "Skim every clear floating oil pool off broth smoothly. Pull tender dark shredded oxtail cleanly from cooled cartilage bones dropping neat strands straight back into strained hot soup, sharpen briskly with splash medium-dry sherry, season peppery and serve scattered chopped parsley.",
+      "timerMinutes": 12,
+      "sensoryCue": "Mirror-dark unctuous glossy gelatin broth clings softly across delicate sweet-sherry beef strands."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Heavy slick layer of beef tallow grease ruins mouthfeel",
+      "rootCause": "Ladled straight from hot braising pot skipping chill-skim wait.",
+      "immediateFix": "Wait 20 min off boil letting golden oil collect up rim to ladle away—or chill overnight and lift crisp fat lid off solid clean."
+    },
+    {
+      "symptom": "Bitter dry stringy shreds clinging stubbornly onto vertebra",
+      "rootCause": "Pulled braise early under 2 hours before collagen broke into soft gelatine.",
+      "immediateFix": "Return covered pot directly to lowest braising warmth 60 more min until muscle slides clear effortlessly off joint."
+    },
+    {
+      "symptom": "Thin sour wine soup lacking velvety body",
+      "rootCause": "Omitted early seasoned flour dusting on browned meat + rapid red wine half-reduction.",
+      "immediateFix": "Boil strained open broth down crisp 10 min briskly before stirring final dry sherry off boil."
+    }
+  ],
+  "chefTips": [
+    "Making oxtail soup cleanly one full day ahead allows refrigerated tallow fat to set crisp snow-white on top for spotless 100% fat removal.",
+    "Serve alongside thick toasted cheese-on-toast soldiers or crusty sourdough heel."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "beef-ale-casserole",
+    "pea-ham-soup",
+    "onion-gravy"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Ask butchers for segmented whole bone-in beef oxtails (mixing thick tail rounds with medium middle joints) plus dry Amontillado or Oloroso sherry.",
+    "structuralBreakers": "Never substitute boneless beef stewing chuck alone—tail vertebrae supply indispensable marrow collagen."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/oxtail-soup-16x9.avif",
+    "hero16x9Webp": "/images/recipes/oxtail-soup-16x9.webp",
+    "card4x3": "/images/recipes/oxtail-soup-4x3.avif",
+    "card4x3Webp": "/images/recipes/oxtail-soup-4x3.webp",
+    "square1x1": "/images/recipes/oxtail-soup-1x1.webp",
+    "ogCard": "/images/og/oxtail-soup.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Rich Oxtail Soup plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/oxtail-soup",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

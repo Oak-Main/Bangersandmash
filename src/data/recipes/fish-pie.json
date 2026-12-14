@@ -1,0 +1,294 @@
+{
+  "id": "027",
+  "slug": "fish-pie",
+  "status": "published",
+  "titleEn": "Proper Fish Pie",
+  "titleRegional": "English Fishing Ports & Victorian Coastal Towns · Victorian",
+  "pronunciationEn": "[fish py]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Combines undyed oak-smoked haddock, firm white cod, and shellfish bound in infused poaching-milk velouté under Cheddar-kissed mash.",
+  "spoSummary": "Coastal Fish Pie gently poaches undyed smoked haddock and firm cod 5 minutes in bay-scented whole milk, uses that smoky poaching liquor to whisk a silky parsley-cream velouté rested 8 minutes beneath dry-steamed Maris Piper cheddar mash baked crisp at 200 °C.",
+  "headnote": "Coastal Friday nights across Britain lean proudly on smoky white fish poached gently in seasoned dairy rather than hard frying. Simmering undyed smoked haddock and firm meaty cod for just 5 minutes inside bay-and-peppercorn whole milk leaves big pearly flakes barely opaque—knowing they finish cooking softly inside the bubbling oven beneath warm potato mash without turning chalky dry. Reusing that infused smoky poaching milk cleanly inside a classic butter-flour roux folded through chopped parsley, raw sweet king prawns, and quartered hard-boiled eggs eliminates the need for bottled stock entirely. Rest the creamy fish filling 8 minutes while dry-steaming drained floury potatoes for 4 minutes before whisking cheese mash cleanly atop edges and roasting 30 minutes at 200 °C until sizzling bronze.",
+  "course": "potato-mash-architectures",
+  "legacyCollection": "pies",
+  "region": "east-anglia-and-newmarket",
+  "countyOrigin": "English Fishing Ports & Victorian Coastal Towns",
+  "era": "Victorian",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Pescatarian",
+    "Family-Favourite"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Fish",
+    "Crustaceans"
+  ],
+  "timings": {
+    "prepMinutes": 30,
+    "cookMinutes": 40,
+    "passiveMinutes": 12,
+    "restSummary": "8-minute fish & velouté cooling window + 4-minute potato steam-dry before waving mash over top.",
+    "totalMinutes": 82
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "gasMark": "Gas 6",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.5,
+          "usUnit": "oz",
+          "item": "Smoked haddock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.5,
+          "usUnit": "oz",
+          "item": "Cod or hake",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.25,
+          "usUnit": "oz",
+          "item": "Raw king prawns",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 500,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "cups",
+          "item": "Milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Bay leaf",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "pieces",
+          "usQty": 3,
+          "usUnit": "pieces",
+          "item": "Peppercorns",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Hard-boiled eggs",
+          "prepNote": "quartered (optional but traditional)",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "Sauce",
+      "items": [
+        {
+          "metricQty": 75,
+          "metricUnit": "g",
+          "usQty": 2.75,
+          "usUnit": "oz",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 75,
+          "metricUnit": "g",
+          "usQty": 0.5,
+          "usUnit": "cup",
+          "item": "Flour",
+          "prepNote": "the poaching milk",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 25,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "oz",
+          "item": "Chopped parsley",
+          "prepNote": "Generous handful",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Topping",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "kg",
+          "usQty": 2.25,
+          "usUnit": "lb",
+          "item": "Potatoes",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 60,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "oz",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Milk",
+          "prepNote": "Splash",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 40,
+          "metricUnit": "g",
+          "usQty": 1.5,
+          "usUnit": "oz",
+          "item": "Grated cheddar",
+          "prepNote": "",
+          "pantryKey": "glamorgan-caerphilly-expat",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Smoky Milk Infusion & Raw Prawn Fold",
+      "instruction": "Submerge undyed smoked haddock and cod cleanly inside whole milk with bay leaf and peppercorns; bare-simmer 5 minutes only, lift fish gently onto plate to cool and flake big chunks, reserving strained smoky milk.",
+      "timerMinutes": 8,
+      "sensoryCue": "Fish barely separates opaque flakes while poaching milk smells smoky herbal."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Parsley Velouté & 8-Min Cool Set",
+      "instruction": "Melt butter in saucepan, stir flour 2 min pale-sandy, whisk hot reserved milk slowly until creamy thick, then fold chopped flat parsley off heat. Cool sauce 8 minutes before tossing gently with flaked fish, raw prawns, and quartered eggs inside baking dish.",
+      "timerMinutes": 14,
+      "sensoryCue": "Velouté feels smooth glossy without scorching skin while gently warming raw prawns."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "4-Min Potato Dry-Steam & 200°C Bake",
+      "instruction": "Simmer peeled floury potatoes until tender, drain and dry-steam 4 full min, mash smoothly with butter and milk. Spread gently over fish layer, comb crisp fork waves, scatter grated cheddar, and bake at 200 °C / 400 °F (fan 180 °C, gas 6) 25–30 minutes golden bubbling.",
+      "timerMinutes": 35,
+      "sensoryCue": "Amber bubbling cheddar-mash crust seals bubbling silky fish velouté evenly."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Watery clear puddle separates under creamy filling",
+      "rootCause": "Used thawed frozen prawns un-patted wet or skipped boiling raw prawns gently in sauce before baking.",
+      "immediateFix": "Pat thawed prawns crisp bone-dry in clean linen towel and thicken flour roux slightly firmer."
+    },
+    {
+      "symptom": "Dry crumbly chalky white cod shreds",
+      "rootCause": "Over-poached fish 12 minutes in rolling milk before adding 30-minute oven bake.",
+      "immediateFix": "Keep milk barely steaming 4–5 minutes max—oven heat finishes cooking fish seamlessly inside velouté."
+    },
+    {
+      "symptom": "Brown scorched skin sticks on pot bottom during milk sauce",
+      "rootCause": "Added warm milk over roaring burner instead of removing pan briefly to whisk smooth.",
+      "immediateFix": "Whisk initial milk splash cleanly off the burner before returning to low simmer."
+    }
+  ],
+  "chefTips": [
+    "A tiny grating of fresh nutmeg and squeeze of bright lemon lifts smoky haddock cream magically.",
+    "Serve alongside buttered garden peas or lightly steamed buttered English spinach."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "maris-piper-king-edward",
+  "pairedRecipeSlugs": [
+    "fish-and-chips",
+    "fishcakes",
+    "mushy-peas"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose undyed smoked haddock (Finnan Haddie), wild Atlantic cod/pollock, and cold-water shrimp alongside Russet-Yukon mash.",
+    "structuralBreakers": "Never use artificially dyed orange haddock fillets (stained bright chemical yellow-orange sauce) or pre-cooked rubbery shrimp."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/fish-pie-16x9.avif",
+    "hero16x9Webp": "/images/recipes/fish-pie-16x9.webp",
+    "card4x3": "/images/recipes/fish-pie-4x3.avif",
+    "card4x3Webp": "/images/recipes/fish-pie-4x3.webp",
+    "square1x1": "/images/recipes/fish-pie-1x1.webp",
+    "ogCard": "/images/og/fish-pie.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Proper Fish Pie plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/fish-pie",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

@@ -1,0 +1,249 @@
+{
+  "id": "018",
+  "slug": "beef-wellington",
+  "status": "published",
+  "titleEn": "Beef Wellington",
+  "titleRegional": "Regency London & Modern Gastropubs · Regency revival",
+  "pronunciationEn": "[beef WEL-ing-tuhn]",
+  "speechLang": "en-GB",
+  "etymologyNote": "English adaptation of French filet en croûte wrapping dry-aged tenderloin, crisp mushroom duxelles, and Parma ham in butter puff.",
+  "spoSummary": "Beef Wellington pairs pan-seared dry-aged centre-cut beef tenderloin brushed with English mustard and chilled twice—first 30 minutes wrapped tightly in dry mushroom duxelles and cured ham, then 30 minutes sealed inside puff pastry—before roasting at 200 °C to 50 °C (122 °F) medium-rare and resting 15 minutes.",
+  "headnote": "Regency London’s undisputed showstopper dinner-party architecture succeeds entirely on dry surface moisture management and chilling patience rather than complicated knifework. After searing seasoned beef tenderloin fillet briskly across smoking oil to trigger surface Maillard fragrance without cooking inward, painting crisp Colman’s English mustard creates an aromatic seal while chilled duxelles—chestnut mushrooms finely blitzed and fried bone-dry with thyme until zero damp steam rises—form a waterproof shield preventing soggy pastry bottoms. Rolling the meat tight inside thin prosciutto clingfilm coils across two mandatory 30-minute refrigerator chills locks symmetrical cylindrical geometry firmly prior to scoring golden yolk-glazed all-butter puff pastry at 200 °C (400 °F). Confirm 50 °C (122 °F) internal core and enforce a 15-minute resting pause before carving thick serrated slices.",
+  "course": "toad-in-the-hole-bakes-and-pies",
+  "legacyCollection": "roasts",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "Regency London & Modern Gastropubs",
+  "era": "Regency revival",
+  "difficulty": "Involved",
+  "dietaryTags": [
+    "Dinner-Party",
+    "Make-Ahead-Chill"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Mustard",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 45,
+    "cookMinutes": 40,
+    "passiveMinutes": 75,
+    "restSummary": "Two mandatory 30-minute chilling stages (duxelles log + pastry wrap) followed by 15-minute post-bake resting before slicing.",
+    "totalMinutes": 160
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "gasMark": "Gas 6",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 6,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 900,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "lb",
+          "item": "Centre-cut beef fillet",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "English mustard",
+          "prepNote": "",
+          "pantryKey": "english-mustard",
+          "scalable": true
+        },
+        {
+          "metricQty": 8,
+          "metricUnit": "slices",
+          "usQty": 8,
+          "usUnit": "slices",
+          "item": "Prosciutto or Parma ham",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 500,
+          "metricUnit": "g",
+          "usQty": 17.5,
+          "usUnit": "oz",
+          "item": "All-butter puff pastry",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Egg yolks",
+          "prepNote": "beaten, for glazing",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Madeira or red wine gravy",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "Duxelles",
+      "items": [
+        {
+          "metricQty": 750,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "lb",
+          "item": "Chestnut mushrooms",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "sprig",
+          "usQty": 1,
+          "usUnit": "sprig",
+          "item": "Thyme",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Hard Sear, Bone-Dry Duxelles & First Chill",
+      "instruction": "Sear seasoned trimmed fillet 2 minutes per side in smoking oil, brush hot with English mustard, and chill cool. Blitz chestnut mushrooms fine and cook hard in butter and thyme 10 min until steam stops and paste looks dry; cool completely. Wrap fillet tightly in Parma ham and duxelles using clingfilm; chill 30 minutes.",
+      "timerMinutes": 40,
+      "sensoryCue": "Duxelles feels thick chalky-dry like tapenade so zero watery grey fluid bleeds out."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Pastry Wrap & Mandatory Second Chill",
+      "instruction": "Roll cold all-butter puff pastry thin cleanly, unwrap chilled beef log onto centre, fold edges neatly over brushed yolk wash, seal airtight, and chill firm 30 further minutes.",
+      "timerMinutes": 35,
+      "sensoryCue": "Smooth tensioned butter pastry hugs cylinder firmly with neat crimped seams."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "200°C Bake to 50°C & 15-Min Rest",
+      "instruction": "Preheat oven to 200 °C / 400 °F (fan 180 °C, gas 6). Score light lattice cleanly across pastry without piercing through, glaze deeply with beaten egg yolk, and bake 35–40 minutes until puff shines golden amber and digital thermometer reads 50 °C (122 °F) core. Rest 15 minutes before carving with serrated blade.",
+      "timerMinutes": 55,
+      "sensoryCue": "Crisp shattering laminated gold shell cuts cleanly round edge-to-edge rosy beef heart."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Soggy raw pastry puddle collects underneath beef",
+      "rootCause": "Mushrooms held un-evaporated steam moisture or beef was wrapped lukewarm.",
+      "immediateFix": "Always cook duxelles till pan noise stops sizzling completely dry and chill fully 30 minutes twice."
+    },
+    {
+      "symptom": "Puff jacket cracks wide open splitting down back seam",
+      "rootCause": "Cold meat expanded rapidly without light surface lattice score vents or taut seal.",
+      "immediateFix": "Seal overlap neatly underneath base tray and cut crisp decorative vent slits along pastry top."
+    },
+    {
+      "symptom": "Inner beef cooks well-done grey while pastry looks pale",
+      "rootCause": "Pastry rolled double-thick or fillet started lukewarm.",
+      "immediateFix": "Always chill pastry wrap solid cold before slashing into 200 °C preheated metal sheet."
+    }
+  ],
+  "chefTips": [
+    "A crisp pancake/crêpe layered underneath the ham adds traditional protection soaking stray stray mushroom droplets.",
+    "Use a clean razor-sharp bread serrated knife when slicing rested Wellington to stop pushing laminated pastry down into pink fillet."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "sirloin-braising-skirt",
+  "pairedRecipeSlugs": [
+    "roast-potatoes",
+    "cauliflower-cheese",
+    "honey-roast-roots"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose centre-cut Chateaubriand beef tenderloin, cremini/chestnut mushrooms, Parma/prosciutto, and 100% butter frozen puff pastry.",
+    "structuralBreakers": "Never substitute cheap shortening/palm-oil puff pastry (leaves greasy palate coat) or moist button mushrooms raw."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/beef-wellington-16x9.avif",
+    "hero16x9Webp": "/images/recipes/beef-wellington-16x9.webp",
+    "card4x3": "/images/recipes/beef-wellington-4x3.avif",
+    "card4x3Webp": "/images/recipes/beef-wellington-4x3.webp",
+    "square1x1": "/images/recipes/beef-wellington-1x1.webp",
+    "ogCard": "/images/og/beef-wellington.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Beef Wellington plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/beef-wellington",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

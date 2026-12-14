@@ -1,0 +1,238 @@
+{
+  "id": "059",
+  "slug": "cream-mushroom-soup",
+  "status": "published",
+  "titleEn": "Cream of Mushroom Soup",
+  "titleRegional": "Classic British Farmhouse Lunch · Timeless",
+  "pronunciationEn": "[kreem uv MUSH-room soop]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Proves wild-earthy soup depends on hard batch browning until mushroom water boils away completely before stock meets flour.",
+  "spoSummary": "English Cream of Mushroom Soup fries sliced chestnut and wild field mushrooms fiercely dry in batches inside hot butter and oil until browned nutty gold before sweating onion and garlic, simmering 15 minutes in stock, resting 5 minutes, blending three-quarters smooth while preserving chunky sautéed slices, and swirling cold double cream.",
+  "headnote": "Pushing tinned salty brown nursery cans cleanly into memory, genuine English Cream of Mushroom Soup treats common supermarket chestnut and open dark-gilled field mushrooms like seared steak: dry patience precedes everything. Crowding cold wet mushroom slices into lukewarm butter makes fungi weep grey watery broth instantly, steaming bland soggy rubber rather than creating earthy roasted depth. Instead, fry mushrooms across wide blazing skillets in two crisp batches over butter-oil emulsion until weeping water evaporates completely dry and edges bronze dark mahogany before chopped onion, garlic, and toasted plain flour even touch the pan. Resting 5 minutes before pureeing three-quarters smooth with double cream while stirring reserved crisp sliced mushrooms back preserves sumptuous woody aroma alongside buttery sourdough toast.",
+  "course": "pub-sides-peas-and-pickles",
+  "legacyCollection": "soups",
+  "region": "scotland-and-borders",
+  "countyOrigin": "Classic British Farmhouse Lunch",
+  "era": "Timeless",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian Option",
+    "Autumnal"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 30,
+    "passiveMinutes": 5,
+    "restSummary": "5-minute cool settle before partial blending leaves generous seared slices for spoon bite.",
+    "totalMinutes": 50
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "300 ml generous ladle",
+    "portionSizeUs": "1 1/4 cups ladle",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 600,
+          "metricUnit": "g",
+          "usQty": 1.25,
+          "usUnit": "lb",
+          "item": "Mixed mushrooms",
+          "prepNote": "sliced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Onion",
+          "prepNote": "chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Garlic clove",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 900,
+          "metricUnit": "ml",
+          "usQty": 3.75,
+          "usUnit": "cups",
+          "item": "Chicken or vegetable stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Double cream",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "pieces",
+          "usQty": 3,
+          "usUnit": "pieces",
+          "item": "Drops of truffle oil or a grating of nutmeg, optional",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Chives",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Hard Batch Mushroom Dry-Brown",
+      "instruction": "Wipe field and chestnut mushrooms crisp dry cleanly with damp towel (never soak in sink!) and slice evenly 5 mm thick. Melt half butter and splash oil screaming hot across wide pan; fry mushrooms in two un-crowded batches 8 minutes until moisture boils bone-dry and edges sear dark caramel chestnut. Set small crisp spoonful aside.",
+      "timerMinutes": 10,
+      "sensoryCue": "Intense nutty wood-smoke roasted fragrance curls crisply off dark dry browned gills."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Aromatics, Flour Toast & 15-Min Stock Simmer",
+      "instruction": "Lower flame adding remaining butter, minced onion, and crushed garlic; soften 5 minutes absorbing brown mushroom pan crust. Stir plain flour 60s sandy, gradually pour warm stock scrubbing pan spotless clean, and simmer half-lidded 15 minutes rich dark brown; remove off flame resting 5 minutes.",
+      "timerMinutes": 25,
+      "sensoryCue": "Dark nutty coffee-brown mushroom broth thickens pleasantly glossy."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Partial Blend, Double Cream & Chives",
+      "instruction": "Liquidise most of soup ultra-silky while swirling reserved crisp sautéed mushroom ribbons back cleanly through for spoon bite; gently warm through stirring double cream, snappy salt, white pepper, optional truffle whisper, and snipped fresh chives.",
+      "timerMinutes": 5,
+      "sensoryCue": "Silky dark-taupe cream carries rich meaty browned mushroom chew."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Pale chalky insipid mush tasting vaguely wet papery",
+      "rootCause": "Crowded 600 g sliced button mushrooms inside tiny saucepan stewing raw steam.",
+      "immediateFix": "Always use huge flat frying pan firing 2 crisp batches un-salted dry until moisture utterly disappears."
+    },
+    {
+      "symptom": "Unpleasantly bitter earthy grit inside muddy liquor",
+      "rootCause": "Scrubbed mushrooms soaking underwater in colander soaking heavy wet sponge grit.",
+      "immediateFix": "Always brush dry dirt clean quickly off caps using dry pastry brush or damp folded cloth."
+    },
+    {
+      "symptom": "Cream breaks separated curdling round edge",
+      "rootCause": "Hard boiled double cream wildly after blending.",
+      "immediateFix": "Fold chilled cream cleanly off fierce flame raising warmth barely gently steaming."
+    }
+  ],
+  "chefTips": [
+    "Steeping 15 g dried porcini mushrooms neatly inside your warming stock doubles woodsy forest umami invisibly.",
+    "Wait till mushrooms completely turn nutty brown BEFORE dropping table salt—early salting forces raw mushroom water out early."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "leek-potato-soup",
+    "welsh-rarebit",
+    "watercress-soup"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Blend rich dark-gilled open Portobello mushrooms (scraping tough black gills only slightly) with firm cremini/chestnut caps and good vegetable/chicken stock.",
+    "structuralBreakers": "Never build soup cleanly around bland pale washed button mushrooms un-browned."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/cream-mushroom-soup-16x9.avif",
+    "hero16x9Webp": "/images/recipes/cream-mushroom-soup-16x9.webp",
+    "card4x3": "/images/recipes/cream-mushroom-soup-4x3.avif",
+    "card4x3Webp": "/images/recipes/cream-mushroom-soup-4x3.webp",
+    "square1x1": "/images/recipes/cream-mushroom-soup-1x1.webp",
+    "ogCard": "/images/og/cream-mushroom-soup.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Cream of Mushroom Soup plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/cream-mushroom-soup",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

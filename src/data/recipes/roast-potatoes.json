@@ -1,0 +1,225 @@
+{
+  "id": "060",
+  "slug": "roast-potatoes",
+  "status": "published",
+  "titleEn": "Perfect Roast Potatoes",
+  "titleRegional": "Sunday Roast Table Architecture, England · Sunday institution",
+  "pronunciationEn": "[rohst puh-TAY-tohz]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Colloquially called \"roasties\", perfected by rattling steam-dried parboiled Maris Pipers in semolina/flour before dropping into smoking dripping.",
+  "spoSummary": "Shattering Sunday Roast Potatoes start large even Maris Piper or King Edward chunks in cold 1.2% salted water boiled 8 minutes knife-edge tender, steam-dry 4 full minutes off heat before aggressive colander flour-shaking raises thick snowy starch mush crust, and hit smoking 220 °C beef dripping sizzling loud for 55 crisp golden minutes turning once.",
+  "headnote": "More fiercely debated across Britain than prime ministerial reshuffles, perfect Sunday roast potatoes resolve cleanly around floury cultivar physics and ruthless surface desiccation. Only high-dry-matter floury potatoes (UK Maris Piper or King Edward; abroad, Idaho Russet or balanced Yukon blends) hold the loose intracellular starch cells needed cleanly to fluff outward into brittle glass crusts. Boil cut chunks starting strictly in cold salted water so outsides soften chalky over 8 minutes while middles hold shape; drain and leave steaming utterly dry inside the hot saucepan for 4 full minutes before dusting plain flour or coarse semolina and rattling fiercely in a colander to whip up fuzzy mashed edges. Drop roughed chunks carefully straight into smoking 220 °C (425 °F) beef dripping or goose fat turning strictly once.",
+  "course": "potato-mash-architectures",
+  "legacyCollection": "sides",
+  "region": "cumbria-and-northern-fells",
+  "countyOrigin": "Sunday Roast Table Architecture, England",
+  "era": "Sunday institution",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Flagship",
+    "Crisp-Shattering",
+    "Sunday-Roast"
+  ],
+  "allergens": [
+    "Gluten",
+    "Fish"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 60,
+    "passiveMinutes": 5,
+    "restSummary": "4-minute steaming drain and vigorous colander rattle window that builds thick starch slurry crust before oven contact.",
+    "totalMinutes": 80
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 220,
+      "fanCelsius": 200,
+      "fahrenheit": 425,
+      "gasMark": "Gas 7",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 1.5,
+          "metricUnit": "kg",
+          "usQty": 3.25,
+          "usUnit": "lb",
+          "item": "Maris Piper or King Edward potatoes",
+          "prepNote": "peeled, large chunks",
+          "pantryKey": "maris-piper-king-edward",
+          "scalable": true
+        },
+        {
+          "metricQty": 60,
+          "metricUnit": "ml",
+          "usQty": 4,
+          "usUnit": "tbsp",
+          "item": "Beef dripping",
+          "prepNote": "goose fat or sunflower oil",
+          "pantryKey": "beef-dripping-suet",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Plain flour or semolina",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Sea salt",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "pieces",
+          "usQty": 3,
+          "usUnit": "pieces",
+          "item": "Garlic cloves and rosemary (optional)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Cold Salted 8-Min Parboil & 4-Min Dry Steam",
+      "instruction": "Preheat heavy metal roasting tin containing pure clarified beef dripping or goose fat at 220 °C / 425 °F (fan 200 °C, gas 7). Peel and cut Maris Pipers into bold generous 5 cm chunks, submerge inside COLD well-salted water, bring to boil and simmer 8 minutes strictly until knife slides cleanly just into chalky edges. Drain thoroughly, tip back into empty hot pan, and steam-dry bone dry cleanly for 4 full minutes.",
+      "timerMinutes": 18,
+      "sensoryCue": "Rough dull pale outer skins steam chalky matte white with zero damp beads."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Fierce Colander Rattle & Flour Coat",
+      "instruction": "Sprinkle plain flour or fine semolina evenly over dried steaming chunks, shake vigorously inside pan or dry colander 10 sharp tosses until battered outer corners swell into thick shaggy fur-like mash coat.",
+      "timerMinutes": 2,
+      "sensoryCue": "Every sharp chunk wears ragged pale mashed starch fur waiting to fry."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Smoking Dripping Sizzle & Single Turn Bake",
+      "instruction": "Pull blazing metal roasting tray carefully out on stovetop, drop floured dry potatoes gently inside smoking tallow spacing generously apart without crowding—they must spit and sizzle loudly immediately! Spoon hot fat carefully over tops and roast 50–60 minutes flipping cleanly once halfway crisp bronze; toss garlic and rosemary last 10 min only, drain briskly onto hot paper-lined platter, and crust with flaky sea salt.",
+      "timerMinutes": 58,
+      "sensoryCue": "Thick crunchy golden blister skin snaps crisply around pillowy steaming snow-white centres."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Limp pale blister-free greasy wedges sticking tightly to roasting tray",
+      "rootCause": "Crowded wet un-steamed potatoes onto cold tepid tray oil or picked waxy red salad tubers.",
+      "immediateFix": "Always allow 4 full dry-steam minutes off heat + space raw chunks generously in roaring hot pre-heated 220 °C metal tin fat."
+    },
+    {
+      "symptom": "Burnt black bitter rosemary needles and garlic charcoal",
+      "rootCause": "Tossed delicate fresh garlic cloves and woody herbs onto roaring 220 °C tin fat from minute one.",
+      "immediateFix": "Wait strictly until final 10 crisp minutes to drop smashed skin-on garlic and rosemary sprigs into fat."
+    },
+    {
+      "symptom": "Crumbled dry mash mess collapsing across pan floor",
+      "rootCause": "Parboiled furiously past 14 minutes breaking cores raw soft.",
+      "immediateFix": "Stop parboil strictly at 7–8 minutes when thin knife tip enters outer 4 mm flesh effortlessly."
+    }
+  ],
+  "chefTips": [
+    "A tiny sprinkle of coarse golden durum semolina mixed with plain flour produces extraordinarily glassy shattering bakery crust.",
+    "Pure rendered goose fat saved cleanly from Michaelmas goose yields subtle silky richness rivalled solely by pure dry beef tallow."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "maris-piper-king-edward",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "8-Min Salt Parboil & 4-Min Steam-Dry",
+      "tempC": 100,
+      "tempF": 212,
+      "textureCue": "Simmer large floury chunks until outer edges turn chalky tender; steam dry 4 min and rattle hard in colander.",
+      "imageAvif": "/images/process/roast-potatoes-s1.avif",
+      "imageWebp": "/images/process/roast-potatoes-s1.webp",
+      "alt": "Perfect Roast Potatoes Stage 1 (8-Min Salt Parboil & 4-Min Steam-Dry): Simmer large floury chunks until outer edges turn chalky tender; steam dry 4 min and rattle hard in colander."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "220°C Smoking Beef Dripping Bath",
+      "tempC": 220,
+      "tempF": 425,
+      "textureCue": "Preheated metal tray spits and hisses loudly when roughed potato corners coat immediately in hot tallow.",
+      "imageAvif": "/images/process/roast-potatoes-s2.avif",
+      "imageWebp": "/images/process/roast-potatoes-s2.webp",
+      "alt": "Perfect Roast Potatoes Stage 2 (220°C Smoking Beef Dripping Bath): Preheated metal tray spits and hisses loudly when roughed potato corners coat immediately in hot tallow."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Flip Halfway & Shattering Glass Crust",
+      "tempC": 220,
+      "tempF": 425,
+      "textureCue": "60-min roast builds audible brittle crust around snow-white fluffy Maris Piper centre.",
+      "imageAvif": "/images/process/roast-potatoes-s3.avif",
+      "imageWebp": "/images/process/roast-potatoes-s3.webp",
+      "alt": "Perfect Roast Potatoes Stage 3 (Flip Halfway & Shattering Glass Crust): 60-min roast builds audible brittle crust around snow-white fluffy Maris Piper centre."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "roast-beef-yorkshire",
+    "yorkshire-pudding",
+    "onion-gravy",
+    "bangers-and-mash"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose UK Maris Piper / King Edward or US Idaho Russet Burbank (never yellow waxy Yukon alone or small red boiling potatoes) roasted inside pure beef tallow, duck/goose fat, or high-smoke refined sunflower.",
+    "structuralBreakers": "Never bake inside butter (milk solids smoke black acrid inside 8 min), olive oil low grade, or waxy thin-skinned boiling new potatoes."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/roast-potatoes-16x9.avif",
+    "hero16x9Webp": "/images/recipes/roast-potatoes-16x9.webp",
+    "card4x3": "/images/recipes/roast-potatoes-4x3.avif",
+    "card4x3Webp": "/images/recipes/roast-potatoes-4x3.webp",
+    "square1x1": "/images/recipes/roast-potatoes-1x1.webp",
+    "ogCard": "/images/og/roast-potatoes.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Perfect Roast Potatoes plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/roast-potatoes",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

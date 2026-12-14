@@ -1,0 +1,211 @@
+{
+  "id": "090",
+  "slug": "rice-pudding",
+  "status": "published",
+  "titleEn": "Old-Fashioned Baked Rice Pudding",
+  "titleRegional": "Victorian Northern Nursery & Sunday Oven-Residual · Victorian nursery",
+  "pronunciationEn": "[ryss PUD-ing]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Traditional slow-baked pudding taking 2+ hours in a low oven so short-grain rice starch emulsifies whole milk under crisp nutmeg skin.",
+  "spoSummary": "Northern Slow-Baked Rice Pudding pours short-grain pudding rice, whole milk, caster sugar, vanilla, and butter dots inside a buttered shallow ceramic dish showered liberally with freshly grated whole nutmeg baked unhurriedly 2 hours 30 minutes at low 150 °C (stirring twice during hour one to prevent bottom starch clumps) resting 10 minutes beneath its coveted bronzed nutmeg skin.",
+  "headnote": "Deeply anchored in northern English nursery memories—splitting families cleanly into fierce rivals fighting over its bronzed nutmeg skin—genuine Baked Rice Pudding achieves spoon-melting creaminess purely through glacial oven starch release without ever stirring egg yolks or heavy cream inside. Unlike crisp Italian risotto Arborio grains requiring rapid agitation, starchy plump short-grain pudding rice baked low at 150 °C (300 °F) inside sweet vanilla whole milk for 150 slow minutes softens gradually until swollen grains sit suspended cleanly inside thickened velvet dairy emulsion. Gently stirring the whole dish twice solely inside the first 60 minutes prevents pearly rice grains sinking hard onto bottom glaze before leaving the final 90 undisturbed minutes to puff a rich dark gold nutmeg-speckled skin rested 10 brief minutes.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "desserts",
+  "region": "cumbria-and-northern-fells",
+  "countyOrigin": "Victorian Northern Nursery & Sunday Oven-Residual",
+  "era": "Victorian nursery",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Gluten-Free",
+    "Hands-Off"
+  ],
+  "allergens": [
+    "Dairy",
+    "Fish"
+  ],
+  "timings": {
+    "prepMinutes": 5,
+    "cookMinutes": 150,
+    "passiveMinutes": 10,
+    "restSummary": "10-minute post-bake settle letting pearl milk starch firm softly beneath bronzed nutmeg crust.",
+    "totalMinutes": 165
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 150,
+      "fanCelsius": 130,
+      "fahrenheit": 300,
+      "gasMark": "Gas 2",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "Short-grain pudding rice",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1000,
+          "metricUnit": "ml",
+          "usQty": 4.25,
+          "usUnit": "cups",
+          "item": "Whole milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Caster sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 25,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "tbsp",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Vanilla or a strip of lemon peel",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Whole nutmeg",
+          "prepNote": "grated",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Jam or stewed fruit",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Cold Buttered Dish & Nutmeg Blanket",
+      "instruction": "Preheat oven low steady at 150 °C / 300 °F (fan 130 °C, gas 2). Generously butter inside shallow 1.5-litre earthenware or enamel oven dish. Pour dry short-grain pudding rice, caster sugar, whole milk, and natural vanilla extract/lemon strip gently inside stirring cleanly; dot small cold butter flakes atop surface and grate generous snow blanket fresh whole nutmeg across top.",
+      "timerMinutes": 8,
+      "sensoryCue": "Pale liquid milk carries floating yellow butter dots and speckled warm fragrant nutmeg."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "150-Min Slow Bake with Hour-One Twin Stir",
+      "instruction": "Slide steadily onto middle rack baking 2 hours to 2 hours 30 minutes calm slow. Precisely twice—at 30 minutes and again at 60 minutes—stir gently folding top early film neatly down redistributing rice evenly, then leave UTTERLY undisturbed across final 90 minutes so dramatic dark mahogany-gold crispy skin builds proud across thickened cream.",
+      "timerMinutes": 150,
+      "sensoryCue": "Bubbling edges simmer pale cream thick around deeply burnished brown-gold spiced crust."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "10-Min Rest & Ruby Jam Swirl",
+      "instruction": "Lift carefully onto warm wood board resting calmly 10 minutes so thickened dairy cools gently below scalding without turning gluey solid; scoop deep straight down through coveted crisp crust flooding warm bowls alongside spoonfuls bright strawberry or plum jam.",
+      "timerMinutes": 10,
+      "sensoryCue": "Tender melting rice pearls sit glossy inside rich cream tucked below crisp fragrant skin."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Dry solid hard stodgy porridge paste soaking bone dry",
+      "rootCause": "Poured half extra rice weight or pushed oven roaring hot above 180 °C boiling away milk early.",
+      "immediateFix": "Observe strict 100 g dry rice per 1 full litre whole milk holding calm 150 °C gentle heat—stir splash warm milk smoothly in if serving thick leftover."
+    },
+    {
+      "symptom": "Uncooked crunchy gritty chalk kernels buried under burnt black roof",
+      "rootCause": "Picked long-grain basmati rice instead of starchy short-grain pudding rice or forgot hour-one twin stir.",
+      "immediateFix": "Always choose short round pudding rice or Italian Arborio/Sushi short-grain stirring carefully gently twice during hour one."
+    },
+    {
+      "symptom": "Skinless soggy milky broth refusing to bronze golden atop",
+      "rootCause": "Cooked in cramped deep narrow tall jar or lowered temp under 125 °C.",
+      "immediateFix": "Pick wide open shallow gratin dish creating generous surface evaporation cleanly under warm nutmeg."
+    }
+  ],
+  "chefTips": [
+    "Dropping crisp wide curl of unwaxed fresh lemon peel straight inside milk infuses gentle bright Victorian citrus elegance cleanly.",
+    "Reheat chilled pudding leftover smoothly on hob with 3 tbsp whole milk splashes."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "bread-butter-pudding",
+    "jam-roly-poly",
+    "spotted-dick"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose UK short-grain pudding rice (or US short-grain Calrose/sushi rice or plump Italian Arborio) + full-fat 3.8%+ whole milk + fresh whole nutmeg seed.",
+    "structuralBreakers": "Never bake thin basmati, jasmine, or quick-cook parboiled long rice."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/rice-pudding-16x9.avif",
+    "hero16x9Webp": "/images/recipes/rice-pudding-16x9.webp",
+    "card4x3": "/images/recipes/rice-pudding-4x3.avif",
+    "card4x3Webp": "/images/recipes/rice-pudding-4x3.webp",
+    "square1x1": "/images/recipes/rice-pudding-1x1.webp",
+    "ogCard": "/images/og/rice-pudding.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Old-Fashioned Baked Rice Pudding plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/rice-pudding",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

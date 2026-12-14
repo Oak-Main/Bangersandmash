@@ -1,0 +1,241 @@
+{
+  "id": "075",
+  "slug": "lemon-drizzle",
+  "status": "published",
+  "titleEn": "Lemon Drizzle Cake",
+  "titleRegional": "1960s British Home Baking Revival · Modern classic",
+  "pronunciationEn": "[LEM-uhn DRIZ-uhl kayk]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Modern WI favourite built on soaking warm citrus pound sponge straight in the tin with crisp caster sugar suspended in raw lemon juice.",
+  "spoSummary": "Britain’s favourite tea-loaf Lemon Drizzle Cake creams soft salted butter, fine caster sugar, and fresh grated lemon zest before folding eggs and self-raising flour smoothly, baking golden 48 minutes at 180 °C, piercing hot crumb right across tin, slowly spooning crisp lemon-sugar glaze straight in, and resting 30 minutes until crunch crystallises clean.",
+  "headnote": "Standing undefeated atop British home-baking polls year after year, crisp-crusted Lemon Drizzle Cake transforms ordinary pound loaf entirely through scorching hot sugar-acid crystallisation timing rather than soggy buttercream frostings. Beating pure unwaxed grated lemon zest directly into room-temp soft butter and fine caster sugar releases fragrant citrus oils deep across fat emulsions before folding free-range eggs and self-raising flour smoothly into a lined 900 g loaf tin. Crucially, NEVER let baked cake wait to cool before glazing: lifting the golden loaf piping hot straight out at 180 °C (350 °F), piercing forty neat wooden skewer tunnels straight into cake floor, and pouring un-dissolved caster sugar suspended briskly in fresh sour lemon juice forms crisp crackly white crystals right along crust while syrup saturates tender crumb evenly across a full 30-minute tin cool.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "baking",
+  "region": "west-country-and-gloucester",
+  "countyOrigin": "1960s British Home Baking Revival",
+  "era": "Modern classic",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Freezes-Cleanly"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 20,
+    "cookMinutes": 45,
+    "passiveMinutes": 30,
+    "restSummary": "30-minute complete tin cool after skewering so lemon-sugar glaze crystallises into crisp top crunch.",
+    "totalMinutes": 95
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 180,
+      "fanCelsius": 160,
+      "fahrenheit": 350,
+      "gasMark": "Gas 4",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 8,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 225,
+          "metricUnit": "g",
+          "usQty": 8,
+          "usUnit": "oz",
+          "item": "Soft butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 225,
+          "metricUnit": "g",
+          "usQty": 1.25,
+          "usUnit": "cups",
+          "item": "Caster sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "whole",
+          "usQty": 4,
+          "usUnit": "whole",
+          "item": "Eggs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 225,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "cups",
+          "item": "Self-raising flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Lemons",
+          "prepNote": "Finely grated zest",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Drizzle",
+      "items": [
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Lemons",
+          "prepNote": "Fresh juice",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 85,
+          "metricUnit": "g",
+          "usQty": 0.5,
+          "usUnit": "cup",
+          "item": "Caster sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Icing (optional)",
+      "items": [
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 0.5,
+          "usUnit": "cup",
+          "item": "Icing sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Lemon juice",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Zest-Butter Cream & 48-Min Loaf Bake",
+      "instruction": "Preheat oven to 180 °C / 350 °F (fan 160 °C, gas 4); grease and parchment-sling line a 900 g loaf tin cleanly. Cream soft butter, caster sugar, and finely grated unwaxed lemon zest pale light, beat free-range eggs one at a time chasing flour spoonfuls, fold remaining self-raising flour smoothly, spoon level, and bake 45–50 minutes deeply gold until skewer pulls dry clean.",
+      "timerMinutes": 55,
+      "sensoryCue": "Tall cracked golden dome springs clean under thumb smelling freshly crisp orchard lemon."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Hot Skewer Piercing & Crisp Sugar Drizzle",
+      "instruction": "Pull hot loaf immediately onto wire trivet leaving squarely INSIDE warm tin. Mix un-heated fresh squeezed lemon juice quickly with crisp crunchy caster sugar (never boil dissolve completely!), jab forty clean fine bamboo skewer holes evenly top-to-bottom across cake, and slowly spoon zingy gritty citrus glaze steadily over hot crown.",
+      "timerMinutes": 5,
+      "sensoryCue": "Steaming loaf sponge drinks sharp translucent juice downward leaving crackling frosted sugar grains sparkling across roof."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Mandatory 30-Min In-Tin Cool Set",
+      "instruction": "Leave glazed cake cooling completely undisturbed inside loaf tin for 30+ full minutes so saturated sugar crystals set glassy brittle along crown before lifting sling parchment neatly onto wooden board for thick crisp slices.",
+      "timerMinutes": 30,
+      "sensoryCue": "Tender moist buttery yellow interior snaps through crisp sugary lemon crust ceiling cleanly."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Watery soggy bottom puddle leaking syrup flat out tray",
+      "rootCause": "Skipped leaving hot cake safely tucked INSIDE parchment tin cooling 30+ min or boiled sugar syrup watery.",
+      "immediateFix": "Leave strictly inside lined tin cooling completely and use raw caster sugar barely stirred into cold raw juice (never cooked thin!)."
+    },
+    {
+      "symptom": "Lumpy gummy collapsed grey centre streak",
+      "rootCause": "Over-whipped heavy cold flour batter or pulled early out oven at 35 min before skewer ran clean.",
+      "immediateFix": "Check central crack cleanly with warm long thin metal skewer deep into bottom crumb before killing heat."
+    },
+    {
+      "symptom": "Flat weak yellow cake with zero sugar crackle crust",
+      "rootCause": "Glazed cooled stone-cold cake or swapped fine sticky liquid icing syrup entirely.",
+      "immediateFix": "Remember: un-dissolved crunchy caster sugar hits piping hot cake straight out of oven."
+    }
+  ],
+  "chefTips": [
+    "Always grate crisp unwaxed yellow citrus skins using fine Microplane cleanly skipping bitter pithy white.",
+    "Freezes impeccably slice-wrapped or whole loaf cleanly up to 3 months keeping tangy citrus snap intact."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "victoria-sponge",
+    "dorset-apple-cake",
+    "scones-clotted-cream"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose crisp unwaxed fresh Meyer or Eureka lemons, fine caster (superfine) sugar, 82% European butter, and sifted self-raising pastry flour.",
+    "structuralBreakers": "Never warm and melt drizzle sugar inside saucepan boiling away authentic gritty crisp sugar crunch."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/lemon-drizzle-16x9.avif",
+    "hero16x9Webp": "/images/recipes/lemon-drizzle-16x9.webp",
+    "card4x3": "/images/recipes/lemon-drizzle-4x3.avif",
+    "card4x3Webp": "/images/recipes/lemon-drizzle-4x3.webp",
+    "square1x1": "/images/recipes/lemon-drizzle-1x1.webp",
+    "ogCard": "/images/og/lemon-drizzle.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Lemon Drizzle Cake plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/lemon-drizzle",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

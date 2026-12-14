@@ -1,0 +1,273 @@
+{
+  "id": "033",
+  "slug": "scotch-egg",
+  "status": "published",
+  "titleEn": "Scotch Eggs",
+  "titleRegional": "Piccadilly, London · Georgian",
+  "pronunciationEn": "[skoch eg]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Created in 1738 by Fortnum & Mason on Piccadilly for wealthy carriage travellers as a portable sausage-wrapped hard/soft egg snack.",
+  "spoSummary": "Fortnum & Mason’s 1738 picnic Scotch Egg boils eggs precisely 6 minutes before a 5-minute iced shell shock, encases them seamlessly in sage-mace pork sausagemeat double-crumbed in panko, deep-fries at 170 °C for 8 minutes until sausage holds 75 °C (167 °F), and rests 5 minutes.",
+  "headnote": "Created in 1738 by Piccadilly grocer Fortnum & Mason as an edible protein snack wrapped safely for bumpy carriage journeys, the Scotch Egg hinges on contrasting molten jammy egg yolk against thoroughly safe browned pork sausagemeat. Dropping fridge-cold eggs neatly into barely simmering water for an exact 6 minutes followed instantaneously by a 5-minute iced water bath shrinks the inner white cleanly off the membrane so soft eggs peel smoothly unbroken. Dusting peeled whites lightly in flour helps seasoned Cumberland/Lincolnshire sausagemeat hug the oval smoothly without trapping air pockets that split in oil, while double-dipping egg wash and coarse breadcrumbs builds crisp oil armour fried steadily at 170 °C (340 °F) until outer sausage cores verify 75 °C (167 °F) over 30s and rest 5 minutes.",
+  "course": "classic-bangers-and-regional-sausages",
+  "legacyCollection": "pub",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "Piccadilly, London (Fortnum & Mason, 1738)",
+  "era": "Georgian",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Picnic",
+    "UK FSA Verified",
+    "Flagship"
+  ],
+  "allergens": [
+    "Gluten",
+    "Eggs",
+    "Mustard"
+  ],
+  "timings": {
+    "prepMinutes": 25,
+    "cookMinutes": 15,
+    "passiveMinutes": 15,
+    "restSummary": "5-minute ice-water shell shock on 6-minute eggs, 5-min chilled firming, plus 5-minute post-fry rack rest after verifying 75°C sausage core.",
+    "totalMinutes": 55
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Sausage & Pudding Core Target",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Confirm centre core reaches 75 °C (167 °F) for 30s (or 70 °C held 2 min); start bangers slow at 155 °C (310 °F) unpricked."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "pieces",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 5,
+          "metricUnit": "whole",
+          "usQty": 5,
+          "usUnit": "whole",
+          "item": "Large eggs (4 for wrapping",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Beaten for coating)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14,
+          "usUnit": "oz",
+          "item": "Pork sausagemeat",
+          "prepNote": "",
+          "pantryKey": "cumberland-pgi-coil",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Chopped sage",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Mustard powder",
+          "prepNote": "",
+          "pantryKey": "english-mustard",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "tsp",
+          "item": "Mace",
+          "prepNote": "Pinch",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Plain flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Panko breadcrumbs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Sunflower oil",
+          "prepNote": "for deep-frying",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Piccalilli",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Exact 6-Min Boil & Ice Shock Peel",
+      "instruction": "Lower 4 large eggs carefully into briskly simmering water for exactly 6 minutes, lift straight into icy bowl for 5 minutes until stone cool, and peel carefully under water keeping delicate soft whites intact.",
+      "timerMinutes": 11,
+      "sensoryCue": "Supple cushioned whites feel slightly bouncy around liquid interior yolk."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Uniform Meat Seam & Double Crumb",
+      "instruction": "Knead sage, English mustard powder, and mace evenly into seasoned pork sausagemeat; divide into 4 flat ovals, lightly flour boiled eggs so meat bonds tight, wrap seamlessly squeezing out trapped air pockets, chill 5 min, then coat twice through flour, beaten egg, and crispy crumbs.",
+      "timerMinutes": 15,
+      "sensoryCue": "Tidy round torpedo seams grip cleanly without cracking open round equator."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "170°C Crisp Fry, 75°C Core & 5-Min Rest",
+      "instruction": "Lower carefully into 170 °C (340 °F) clean frying oil and turn gently 7–8 minutes until deep crunchy bronze and meat shell verifies UK FSA 75 °C (167 °F) for 30s without overheating centre yolk. Drain onto wire rack resting 5 full minutes before slicing beside yellow piccalilli.",
+      "timerMinutes": 13,
+      "sensoryCue": "Crunchy golden panko breaks neatly revealing sage meat ring around vivid runny yolk."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Meat sleeve slides cleanly off smooth wet peeled egg",
+      "rootCause": "Wrapped sausage around slick damp egg without rolling gently in dry plain flour first.",
+      "immediateFix": "Pat peeled boiled eggs paper-dry and dust thin coating of dry seasoned flour before wrapping."
+    },
+    {
+      "symptom": "Deep cracks split equator leaking raw juice oil",
+      "rootCause": "Air pockets stayed trapped between meat and egg or fryer oil roared past 190 °C charring crumbs early.",
+      "immediateFix": "Hold frying temperature gently at 165–170 °C so outer pork sets uniformly without bursting."
+    },
+    {
+      "symptom": "Chalky solid hard grey egg yolk rim",
+      "rootCause": "Eggs simmered 9 minutes then hot-rested un-cooled or sat deep inside boiling 190 °C oil.",
+      "immediateFix": "Observe strict 6-minute simmer + iced shock + crisp 170 °C steady fry for max 7.5 min."
+    }
+  ],
+  "chefTips": [
+    "Swapping dry pork links for half coarse pork mince + half crumbled Bury black pudding builds sensational pub Manchester Eggs.",
+    "Wait full 5 minutes out of frying bath so crisp outer crust sets crunchy instead of steaming wet inside paper."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": true,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "UK FSA Pork & Sausage Standard: probe sausage or pork core to >= 75 °C (167 °F) for 30s (or 70 °C / 2 min) with zero pink juices, then honour rest window.",
+    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+  },
+  "butcherSpecKey": "cumberland-pgi-coil",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "6-Min Egg Boil & Ice Shock Peeling",
+      "tempC": 100,
+      "tempF": 212,
+      "textureCue": "Exact 6-minute simmer dropped straight into iced bath gives clean shell separation around molten amber yolk.",
+      "imageAvif": "/images/process/scotch-egg-s1.avif",
+      "imageWebp": "/images/process/scotch-egg-s1.webp",
+      "alt": "Scotch Eggs Stage 1 (6-Min Egg Boil & Ice Shock Peeling): Exact 6-minute simmer dropped straight into iced bath gives clean shell separation around molten amber yolk."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Uniform Sausage Seam & Double-Crumb",
+      "tempC": 170,
+      "tempF": 340,
+      "textureCue": "Seasoned pork mince pressed 5 mm even without air gaps, flour-egg-panko dipped twice for tight crust.",
+      "imageAvif": "/images/process/scotch-egg-s2.avif",
+      "imageWebp": "/images/process/scotch-egg-s2.webp",
+      "alt": "Scotch Eggs Stage 2 (Uniform Sausage Seam & Double-Crumb): Seasoned pork mince pressed 5 mm even without air gaps, flour-egg-panko dipped twice for tight crust."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "170°C Fry, 75°C Meat Core & 5-Min Rest",
+      "tempC": 75,
+      "tempF": 167,
+      "textureCue": "Fry 7–8 min at 170°C so sausage meat cooks safely to 75°C while inner yolk holds custard-soft jam.",
+      "imageAvif": "/images/process/scotch-egg-s3.avif",
+      "imageWebp": "/images/process/scotch-egg-s3.webp",
+      "alt": "Scotch Eggs Stage 3 (170°C Fry, 75°C Meat Core & 5-Min Rest): Fry 7–8 min at 170°C so sausage meat cooks safely to 75°C while inner yolk holds custard-soft jam."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "piccalilli",
+    "pork-pie",
+    "ploughmans-lunch"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use coarse freshly minced unsmoked pork shoulder (20% fat) mixed with 10% soaked white breadcrumb, fresh rubbed sage, and mace.",
+    "structuralBreakers": "Never wrap sweet American maple breakfast chubs or hard-boiled 12-minute rubbery yolk eggs."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/scotch-egg-16x9.avif",
+    "hero16x9Webp": "/images/recipes/scotch-egg-16x9.webp",
+    "card4x3": "/images/recipes/scotch-egg-4x3.avif",
+    "card4x3Webp": "/images/recipes/scotch-egg-4x3.webp",
+    "square1x1": "/images/recipes/scotch-egg-1x1.webp",
+    "ogCard": "/images/og/scotch-egg.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Scotch Eggs plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/scotch-egg",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

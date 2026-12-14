@@ -1,0 +1,261 @@
+{
+  "id": "077",
+  "slug": "egg-custard-tart",
+  "status": "published",
+  "titleEn": "Egg Custard Tart",
+  "titleRegional": "Plantagenet Banquet \"Daryols\" & Bakery Counters · Medieval",
+  "pronunciationEn": "[eg KUS-tuhd taht]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Descended from King Richard II’s 1390 court custard \"daryols\", balancing crisp blind-baked pastry under quivering nutmeg-grated cream custard.",
+  "spoSummary": "Bakery Egg Custard Tart chills crisp egg-yolk shortcrust pastry 30 minutes inside a deep flan tin, blind-bakes crisp at 180 °C before dropping oven fiercely down to gentle 140 °C, strains scalded vanilla milk-cream smoothly into lightly whisked egg yolks and sugar poured brimming into hot shell dusted heavily with freshly grated nutmeg, baking 35 minutes strictly until delicate outer wobble sets followed by 30-minute cooling.",
+  "headnote": "Served continuously across English banquet tables from King Richard II’s 1390 \"daryols\" right to corner bakery shelves today, immaculate Egg Custard Tart hinges entirely on gentle thermal custard physics preventing scrambled wet curd and shrunk wet pastry walls. Rolling crisp egg-yolk shortcrust tightly up deep fluted flan rings chilled full 30 minutes before dry-bean blind baking at 180 °C (350 °F) protects shells cleanly from weeping dairy moisture—before cooling the oven fiercely right down to calm 140 °C (285 °F) BEFORE custard hits tin. Whisking cold yolks gently cleanly (never beating frothy bubbles!) with warmed milk-cream and pouring clean strained into still-warm pre-baked crust topped generously with dark freshly grated whole nutmeg bakes silky trembling satin across 35 minutes cooled patiently 30 minutes before cutting wedges.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "baking",
+  "region": "west-country-and-gloucester",
+  "countyOrigin": "Plantagenet Banquet \"Daryols\" & Bakery Counters",
+  "era": "Medieval",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Vegetarian",
+    "Bakery-Icon"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 30,
+    "cookMinutes": 40,
+    "passiveMinutes": 60,
+    "restSummary": "30-minute pastry tin chill + 30-minute complete cooling before slicing clean nutmeg custard wedges.",
+    "totalMinutes": 130
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 180,
+      "fanCelsius": 160,
+      "fahrenheit": 350,
+      "gasMark": "Gas 4",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 8,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Shortcrust",
+      "items": [
+        {
+          "metricQty": 225,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "cups",
+          "item": "Plain flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 110,
+          "metricUnit": "g",
+          "usQty": 4,
+          "usUnit": "oz",
+          "item": "Cold butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Icing sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Egg yolk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Cold water",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Custard",
+      "items": [
+        {
+          "metricQty": 300,
+          "metricUnit": "ml",
+          "usQty": 1.25,
+          "usUnit": "cups",
+          "item": "Whole milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Double cream",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "whole",
+          "usQty": 4,
+          "usUnit": "whole",
+          "item": "Egg yolks",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 60,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "cup",
+          "item": "Caster sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Vanilla",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Whole nutmeg",
+          "prepNote": "for grating",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "30-Min Tin Chill & Blind-Bake Moisture Seal",
+      "instruction": "Rub cold butter crisp into plain flour and icing sugar, bind smoothly using yolk and cool water drop, gently line deep 20 cm fluted tart ring trimming edges proud and chilling solid 30 full minutes. Preheat oven 180 °C / 350 °F (fan 160 °C, gas 4), line cold pastry with beans, bake 15 min, lift paper and crispen 5 min sealing pores dry (brush light whisked egg white hot if sealing extra crispy!). Drop oven swiftly down to 140 °C / 285 °F (fan 120 °C, gas 1).",
+      "timerMinutes": 55,
+      "sensoryCue": "Golden crisp dry flaky case stands ready without cracked seams."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Strain Warm Custard & Whole Nutmeg Grate",
+      "instruction": "Gently heat whole milk, double cream, and vanilla nearly simmering cleanly off heat. Whisk yolks and fine caster sugar cleanly without making airy bubbles; gradually stream warm dairy steadily whisking gentle smooth, then pass via fine sieve into pour jug clearing air foam.",
+      "timerMinutes": 6,
+      "sensoryCue": "Velvety rich pale cream flows slick free of foamy white bubbles."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Gentle 140°C Bake & 30-Min Wedge Set",
+      "instruction": "Leave pre-baked crust standing directly on drawn oven shelf, pour strained custard cleanly right up near pastry rim, grate bold snow coat fresh whole nutmeg straight over skinless top, and slide gently baking 30–35 minutes until edges hold firm and crisp central 5 cm holds subtle jelly wobble. Cool wire-rack 30+ full minutes complete setting cleanly before slicing.",
+      "timerMinutes": 65,
+      "sensoryCue": "Aromatic nutmeg speckle blankets shimmering silky satin custard cutting clean flawless triangles."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Curdled weeping scrambled holes leaking liquid watery curd",
+      "rootCause": "Baked above 160 °C or ignored oven cooldown drop before sliding tart inside.",
+      "immediateFix": "Always allow oven time cooling firmly down to 140 °C (fan 120 °C) baking gently until soft jelly central wobble holds."
+    },
+    {
+      "symptom": "Unsightly foamy spongy bubbling white pores scarring top face",
+      "rootCause": "Vigorously whipped cold yolks frothy before pouring raw un-strained directly into tart shell.",
+      "immediateFix": "Stir gently slowly rather than beating high air, strain via fine sieve, and leave foam settled cleanly back inside pitcher."
+    },
+    {
+      "symptom": "Tart edges burn crisp black shrinking below cream line",
+      "rootCause": "Trimmed cold raw pastry tight flush to tin rim without chilling 30 min.",
+      "immediateFix": "Leave slight 3 mm proud overhanging pastry edge trimming level ONLY after blind-bake crisp."
+    }
+  ],
+  "chefTips": [
+    "Pouring custard gently directly inside shell ALREADY balancing on pulled-out oven rack eliminates messy tragic spills across kitchen tiles.",
+    "Whole grated fragrant West Indian nutmeg nutmeg beats powdery pre-jarred spice by dramatic floral margins."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "bakewell-tart",
+    "treacle-tart",
+    "manchester-tart"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose cultured high-fat butter, rich fresh egg yolks, double/heavy whipping cream, and freshly grated nutmeg seeds.",
+    "structuralBreakers": "Never mix bright synthetic cornflour custard powder thickeners inside genuine baked English egg custard tart."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/egg-custard-tart-16x9.avif",
+    "hero16x9Webp": "/images/recipes/egg-custard-tart-16x9.webp",
+    "card4x3": "/images/recipes/egg-custard-tart-4x3.avif",
+    "card4x3Webp": "/images/recipes/egg-custard-tart-4x3.webp",
+    "square1x1": "/images/recipes/egg-custard-tart-1x1.webp",
+    "ogCard": "/images/og/egg-custard-tart.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Egg Custard Tart plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/egg-custard-tart",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

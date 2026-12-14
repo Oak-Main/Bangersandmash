@@ -1,0 +1,262 @@
+{
+  "id": "036",
+  "slug": "beef-ale-casserole",
+  "status": "published",
+  "titleEn": "Beef in Ale Casserole",
+  "titleRegional": "British Coaching Inns · Coaching inn",
+  "pronunciationEn": "[beef in ayl KAS-uh-rohl]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Three-century English innkeeper stew simmering tough chuck and pearl barley in dark non-citrus bitter until broth glazes the back of a spoon.",
+  "spoSummary": "Traditional coaching-inn Beef in Ale Casserole sears floured forequarter chuck hard in dripping batches, deglazes dark bitter ale over root mirepoix and pearl barley, slow-braises lidded 2.5 hours at 160 °C until spoon-tender, and rests 15 minutes before ladling over mash or dumplings.",
+  "headnote": "Warming cold travellers beside English coaching-inn hearths for over three centuries, proper Beef in Ale Casserole relies on collagen-dense cuts meeting gentle oven heat inside non-citrus dark ale rather than acidic modern IPAs. Heavy marble-veined UK braising steak (chuck blade or ox cheek) dusted cleanly in seasoned flour and seared hard across sizzling beef dripping builds crisp dark Maillard crust that turns pan broth mahogany. Adding pearl barley mid-braise releases velvety natural cereal starch softening bitter English ale or brown mild into luxurious clinging sauce across 150 slow minutes at 160 °C (320 °F). Equally critical is a calm 15-minute lidded resting pause straight off heat so puffed collagen strands absorb resting gravy instead of turning dry next to riced mash or steamed suet dumplings.",
+  "course": "onion-gravies-ale-jus-and-liquor",
+  "legacyCollection": "pub",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "British Coaching Inns",
+  "era": "Coaching inn",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Make-Ahead",
+    "Freezer-Friendly"
+  ],
+  "allergens": [
+    "Gluten",
+    "Celery",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 20,
+    "cookMinutes": 160,
+    "passiveMinutes": 15,
+    "restSummary": "15-minute Dutch-oven off-heat rest so blistered chuck fibres reabsorb glossy bitter-ale collagen gravy.",
+    "totalMinutes": 195
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 160,
+      "fanCelsius": 140,
+      "fahrenheit": 320,
+      "gasMark": "Gas 3",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 900,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "lb",
+          "item": "Braising steak",
+          "prepNote": "large chunks",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Seasoned flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Onions",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "whole",
+          "usQty": 3,
+          "usUnit": "whole",
+          "item": "Carrots",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Celery sticks",
+          "prepNote": "chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 500,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "cups",
+          "item": "Dark ale",
+          "prepNote": "",
+          "pantryKey": "malty-english-ale",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "ml",
+          "usQty": 1.25,
+          "usUnit": "cups",
+          "item": "Beef stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 75,
+          "metricUnit": "g",
+          "usQty": 2.75,
+          "usUnit": "oz",
+          "item": "Pearl barley (optional)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Tomato purée",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Bay leaves",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "sprigs",
+          "usQty": 3,
+          "usUnit": "sprigs",
+          "item": "Thyme sprigs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Horseradish dumplings",
+          "prepNote": "if you’re going properly to town",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Seasoned Flour Dust & Batch Sear",
+      "instruction": "Preheat oven to 160 °C / 320 °F (fan 140 °C, gas 3). Cut marbled chuck into bold 4 cm chunks, pat dry, dredge thinly in seasoned flour shaking excess, and sear thoroughly in hot dripping batches until deeply crusted; remove neatly.",
+      "timerMinutes": 15,
+      "sensoryCue": "Dark nutty meat crusts develop rich browned bits along casserole base."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Mirepoix Sweat & Dark Ale Deglaze",
+      "instruction": "In the same pan soften onions, thick carrot rounds, and chopped celery 8 min; stir tomato purée cleanly 60s, then pour in low-hopped dark bitter ale scraping every crispy bottom fond loose before adding rich beef stock, optional pearl barley, bay, and thyme.",
+      "timerMinutes": 12,
+      "sensoryCue": "Malty savoury steam thickens immediately as hot ale meets toasted meat flour."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "2.5-Hr Braise & 15-Min Covered Rest",
+      "instruction": "Return beef and tray juices cleanly, clamp tight oven lid shut, and braise gently 2.5 hours until meat parts effortlessly with butter knife and barley plumps soft. Pull out onto trivet resting 15 minutes lidded before plating with creamy mash.",
+      "timerMinutes": 165,
+      "sensoryCue": "Dark satin mirror gravy hugs melting beef shoulders cleanly without grease float."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Dry crumbly fibres sitting flat in bitter gravy",
+      "rootCause": "Picked lean silverside/topside or used crisp hoppy IPA ale.",
+      "immediateFix": "Choose heavy-marbled chuck steak only and pick malty low-IBU ale (Nut Brown/London Pride); stir tsp redcurrant jelly if bitter."
+    },
+    {
+      "symptom": "Pale thin broth refusing to glaze mash",
+      "rootCause": "Skipped floured crust browning or cooked wide pot uncovered boiling rapidly.",
+      "immediateFix": "Mix 1 tbsp flour + 1 tbsp cold soft butter (beurre manié) whisking cleanly into open simmering juices."
+    },
+    {
+      "symptom": "Hard glassy raw pearl barley bites",
+      "rootCause": "Pot simmered short of liquid before barley fully absorbed stock.",
+      "immediateFix": "Stir 100 ml hot stock cleanly and return to covered 160 °C heat for 25 more min."
+    }
+  ],
+  "chefTips": [
+    "Like most British collagen stews, overnight chilling and gentle slow stovetop reheat makes this casserole taste twice as harmonious next day.",
+    "Drop suet-herb dumplings straight atop simmering stew for last 20 uncovered minutes crisp."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "british-bitter-ale-malt",
+  "pairedRecipeSlugs": [
+    "steak-ale-pie",
+    "roast-potatoes",
+    "braised-red-cabbage"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use marbled US beef chuck shoulder roast cut chunky + traditional British brown ale or Guinness Stout.",
+    "structuralBreakers": "Never cook with West-Coast double IPA beer (concentrates intensely harsh resin) or lean round steak cuts."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/beef-ale-casserole-16x9.avif",
+    "hero16x9Webp": "/images/recipes/beef-ale-casserole-16x9.webp",
+    "card4x3": "/images/recipes/beef-ale-casserole-4x3.avif",
+    "card4x3Webp": "/images/recipes/beef-ale-casserole-4x3.webp",
+    "square1x1": "/images/recipes/beef-ale-casserole-1x1.webp",
+    "ogCard": "/images/og/beef-ale-casserole.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Beef in Ale Casserole plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/beef-ale-casserole",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

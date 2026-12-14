@@ -1,0 +1,246 @@
+{
+  "id": "083",
+  "slug": "bread-butter-pudding",
+  "status": "published",
+  "titleEn": "Bread & Butter Pudding",
+  "titleRegional": "Georgian Zero-Waste Kitchens · Georgian thrift",
+  "pronunciationEn": "[bred uhn BUT-uh PUD-ing]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Earliest \"whitepot\" pudding recipes transformed stale loaf heels soaked in nutmeg-cream egg custard under crisping butter triangles.",
+  "spoSummary": "Georgian Bread & Butter Pudding layers buttered triangles of day-old firm white bread dotted with plump sultanas inside whole-milk-and-double-cream vanilla nutmeg custard steeped mandatorily 30 minutes so loaf absorbs liquid thoroughly prior to baking 40 minutes at 180 °C beneath crunchy demerara resting 10 minutes before warm pouring cream.",
+  "headnote": "Elevated from medieval thrift rescuing stale dried loaf heels into a quintessential winter Sunday sanctuary pudding, genuine Bread & Butter Pudding relies strictly on soak patience and custard fat richness rather than spongy wet cake slices. Cutting crusts slightly trimmed off thick firm day-old white bread spread solidly with cold salted butter ensures every crisp angled point standing proud above golden nutmeg custard turns shattering crunchy caramelised bronze beneath demerara sugar while soaked interiors collapse into velvety baked crème caramel custard. Crucially, resting pressed buttered triangles submerged gently across creamy egg-vanilla custard for 30 full cold minutes BEFORE opening the oven latch prevents soggy baked layers sitting raw next to watery scrambled fluid. Bake crisp at 180 °C (350 °F) and rest 10 minutes before eating warm.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "desserts",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "Georgian Zero-Waste Kitchens",
+  "era": "Georgian thrift",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Zero-Waste"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 20,
+    "cookMinutes": 40,
+    "passiveMinutes": 40,
+    "restSummary": "Mandatory 30-minute custard-absorption soak on buttered bread + 10-minute oven rest so sliced wedge holds custard cleanly.",
+    "totalMinutes": 100
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 180,
+      "fanCelsius": 160,
+      "fahrenheit": 350,
+      "gasMark": "Gas 4",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 6,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 9,
+          "metricUnit": "slices",
+          "usQty": 9,
+          "usUnit": "slices",
+          "item": "Day-old white bread",
+          "prepNote": "buttered",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 75,
+          "metricUnit": "g",
+          "usQty": 2.75,
+          "usUnit": "oz",
+          "item": "Sultanas",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Grated nutmeg",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Demerara sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Extra custard or cream",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "Custard",
+      "items": [
+        {
+          "metricQty": 500,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "cups",
+          "item": "Whole milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "ml",
+          "usQty": 0.5,
+          "usUnit": "cup",
+          "item": "Double cream",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "whole",
+          "usQty": 3,
+          "usUnit": "whole",
+          "item": "Eggs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 75,
+          "metricUnit": "g",
+          "usQty": 0.5,
+          "usUnit": "cup",
+          "item": "Caster sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Vanilla",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Buttered Triangles & 30-Min Custard Soak",
+      "instruction": "Grease deep 1.2-litre ceramic baking dish richly with soft butter. Butter day-old slightly stale white slices generously cleanly out to corners and slice diagonally into crisp neat triangles. Lay half triangles neatly overlapping across dish base, scatter sweet sultanas evenly, shingle remaining crust-up points neatly overlapping atop. Whisk whole milk, double cream, free-range eggs, fine caster sugar, and vanilla cleanly smooth, ladle evenly across pressing tops softly below surface and rest 30 full minutes undisturbed.",
+      "timerMinutes": 45,
+      "sensoryCue": "Porous buttered white loaf absorbs sweet yellow egg cream completely swelling supple cleanly."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Nutmeg-Demerara Top & 180°C Bake",
+      "instruction": "Preheat oven to 180 °C / 350 °F (fan 160 °C, gas 4). Grate generous fragrant whole nutmeg across swollen bread tops and sprinkle crisp sparkling demerara crystals over pointed tips; bake gently 35–40 minutes until swollen dramatic golden puff crust sets softly wobbling cleanly beneath crisp caramelized corners.",
+      "timerMinutes": 40,
+      "sensoryCue": "Pointed crisp toast corners blister nutty bronze framing rich bubbling cinnamon-nutmeg cream."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "10-Min Oven Rest & Warm Pouring Cream",
+      "instruction": "Pull baked dish carefully onto wire trivet resting 10 full minutes so molten interior cream stabilizes slightly cleanly before scooping hefty warm spoonfuls alongside pouring double cream or extra hot custard.",
+      "timerMinutes": 10,
+      "sensoryCue": "Soft creamy vanilla wobble contrasts crisp butter-toast crunch evenly."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Watery scrambled egg custard swimming separated around tough dry top crusts",
+      "rootCause": "Baked straight out after assembling skipping 30-minute soak, or baked aggressively past 210 °C.",
+      "immediateFix": "Always allow patient 30-min pre-soak soaking cold slices deeply before calm 180 °C bake."
+    },
+    {
+      "symptom": "Slimy limp pale gluey bread mush missing crisp corners",
+      "rootCause": "Used ultra-soft ultra-fresh cotton-soft bread completely drowned buried flat.",
+      "immediateFix": "Use sturdy firm day-old farmhouse bread resting proud corner triangles slightly above custard surface crisp."
+    },
+    {
+      "symptom": "Dry burnt shrunken bitter black sultanas popping on top",
+      "rootCause": "Scattered dried fruits sitting bare exposed atop top toast points.",
+      "immediateFix": "Tuck plump soaked dried sultanas gently UNDER top shingled layer protecting fruits moist cleanly."
+    }
+  ],
+  "chefTips": [
+    "Spreading tangy thick-cut bitter Seville orange marmalade cleanly underneath butter atop half triangles gives astonishingly bright Regency warmth.",
+    "Soaking dry sultanas 15 minutes inside warm dark rum or spiced tea swells fruit effortlessly beforehand."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "spotted-dick",
+    "rice-pudding",
+    "treacle-tart"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose slightly stale crusty Italian or rich brioche-free Pullman white farmhouse bread, 82% salted butter, whole heavy cream, and fresh grated nutmeg.",
+    "structuralBreakers": "Never soak crisp soft pre-sliced spongy wholemeal health bread turning grey muddy."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/bread-butter-pudding-16x9.avif",
+    "hero16x9Webp": "/images/recipes/bread-butter-pudding-16x9.webp",
+    "card4x3": "/images/recipes/bread-butter-pudding-4x3.avif",
+    "card4x3Webp": "/images/recipes/bread-butter-pudding-4x3.webp",
+    "square1x1": "/images/recipes/bread-butter-pudding-1x1.webp",
+    "ogCard": "/images/og/bread-butter-pudding.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Bread & Butter Pudding plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/bread-butter-pudding",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

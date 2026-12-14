@@ -1,0 +1,241 @@
+{
+  "id": "076",
+  "slug": "yorkshire-parkin",
+  "status": "published",
+  "titleEn": "Yorkshire Parkin",
+  "titleRegional": "Yorkshire West Riding · Bonfire night tradition",
+  "pronunciationEn": "[YAWK-shuh PAH-kin]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Northern oat-and-treacle bonfire ginger cake baked before 5 November so oatmeal softens over days wrapped airtight in the cake tin.",
+  "spoSummary": "Bonfire-Night Yorkshire Parkin melts butter, golden syrup, dark black treacle, and soft dark brown sugar gently together before beating smoothly into spicy medium ground oatmeal, self-raising flour, ground ginger, eggs, and milk baked low 60 minutes at 150 °C, cooled 30 minutes and matured wrapped 3–7 days airtight until sticky fudge.",
+  "headnote": "Honouring northern West Riding Bonfire Night traditions around 5 November for centuries, dense peppery-warm Yorkshire Parkin relies uniquely on medium stoneground oatmeal hydration over patience rather than soft instant flour crumb. Gently melting butter, amber golden syrup, intensely bittersweet black treacle, and dark muscovado sugar completely smooth before beating cleanly through flour, oats, double fiery ginger, mixed spice, eggs, and milk yields dark wet liquid batter baked low at 150 °C (300 °F) for an unhurried hour. Coming cleanly out of oven, Parkin feels deceptive slightly dry and biscuit-crumbly like spiced flapjack—requiring a calm 30-minute cool wrap strictly sealed inside parchment and airtight tin for 3–7 full days while hygroscopic treacle sugars pull moisture straight into coarse oats turning every square gloriously sticky dense fudge.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "baking",
+  "region": "cumbria-and-northern-fells",
+  "countyOrigin": "Yorkshire West Riding (5 November Bonfire Night)",
+  "era": "Bonfire night tradition",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Make-Ahead-Ages"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 60,
+    "passiveMinutes": 30,
+    "restSummary": "30-minute wire cool (ideally matured 3–7 days airtight in greaseproof) until oatmeal turns sticky-fudge.",
+    "totalMinutes": 105
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 150,
+      "fanCelsius": 130,
+      "fahrenheit": 300,
+      "gasMark": "Gas 2",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 12,
+    "unitLabel": "squares",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7,
+          "usUnit": "oz",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7,
+          "usUnit": "oz",
+          "item": "Golden syrup",
+          "prepNote": "",
+          "pantryKey": "golden-syrup-treacle",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "Black treacle",
+          "prepNote": "",
+          "pantryKey": "golden-syrup-treacle",
+          "scalable": true
+        },
+        {
+          "metricQty": 120,
+          "metricUnit": "g",
+          "usQty": 0.5,
+          "usUnit": "cup",
+          "item": "Soft dark sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "cups",
+          "item": "Self-raising flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Medium oatmeal",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Ground ginger",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Mixed spice",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Eggs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Gentle Treacle Melt & Spice-Oat Mix",
+      "instruction": "Preheat oven gently at 150 °C / 300 °F (fan 130 °C, gas 2); grease and parchment-line deep 20 cm square tin cleanly. Melt salted butter, Lyle’s golden syrup, dark black treacle, and dark muscovado sugar slowly inside wide pan with gentle warm stir until liquid glossy; cool briefly 5 minutes off heat. Whisk self-raising flour, medium pinhead/stoneground oatmeal, ground ginger, and mixed spice neatly together.",
+      "timerMinutes": 15,
+      "sensoryCue": "Dark shiny molasses butter flows aromatic caramel-ginger smoothly."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Wet Pour & 60-Min Low Slow Bake",
+      "instruction": "Beat melted warm syrup cleanly through oatmeal spice dry blend alongside whisked eggs and milk splash into dense smooth glossy pouring batter; tip level cleanly into lined square tin and bake steadily 50–60 minutes until middle looks firm gently springing lightly under thumb.",
+      "timerMinutes": 60,
+      "sensoryCue": "Warm rich dark gingerbread ginger-spice scent fills home deeply."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "30-Min Cool & Airtight Aging Maturation",
+      "instruction": "Cool carefully inside tin resting 30 minutes complete onto wire rack. Wrap tightly cleanly inside fresh baking paper inside sealed biscuit tin holding cool dark spot minimum 3 days (up to 7 days crisp!) letting oatmeal hydrate soft sticky before slicing neat generous bonfire squares.",
+      "timerMinutes": 30,
+      "sensoryCue": "Crisp ginger-oat slab transforms silky sticky-damp dark molasses chew after tin age."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Dry crumbly flaky flapjack falling apart dry when cut",
+      "rootCause": "Ate freshly baked same day skipping airtight tin maturation hydration days.",
+      "immediateFix": "Wrap cooled slab cleanly tight inside sealed airtight container 3–5 days—hygroscopic treacle cures crunch automatically into sticky moist."
+    },
+    {
+      "symptom": "Hard burnt dark crusty crisp edges tasting acrid charred",
+      "rootCause": "Baked high past 180 °C scorching heavy treacle sugar early.",
+      "immediateFix": "Maintain strictly slow gentle 150 °C (300 °F) oven shielding lightly with paper top if edges brown swiftly."
+    },
+    {
+      "symptom": "Sunken flat puddle crater caved in centre",
+      "rootCause": "Pulled half-baked early out oven or dumped scorching boiling treacle straight onto raw eggs.",
+      "immediateFix": "Always allow melted sticky syrups 5 min gentle cooling before adding eggs and test firm springy set cleanly."
+    }
+  ],
+  "chefTips": [
+    "Medium stoneground oatmeal supplies classic textured bite—combine 50% medium oatmeal + 50% rolled oats cleanly if medium grits scarce.",
+    "Serve warm fireside with butter smear or rich creamy custard splash."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "eccles-cakes",
+    "sticky-toffee-pudding",
+    "treacle-tart"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use pure Lyle’s Golden Syrup, genuine British Black Treacle (or blackstrap molasses blended cleanly 1:1 mild sorghum syrup), medium Scottish oats, and pungent fresh ground ginger.",
+    "structuralBreakers": "Never swap whole oats with soft rolled instant porridge powder or omit bitter black treacle."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/yorkshire-parkin-16x9.avif",
+    "hero16x9Webp": "/images/recipes/yorkshire-parkin-16x9.webp",
+    "card4x3": "/images/recipes/yorkshire-parkin-4x3.avif",
+    "card4x3Webp": "/images/recipes/yorkshire-parkin-4x3.webp",
+    "square1x1": "/images/recipes/yorkshire-parkin-1x1.webp",
+    "ogCard": "/images/og/yorkshire-parkin.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Yorkshire Parkin plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-parkin",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

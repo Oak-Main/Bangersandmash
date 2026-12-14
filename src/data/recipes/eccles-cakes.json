@@ -1,0 +1,227 @@
+{
+  "id": "071",
+  "slug": "eccles-cakes",
+  "status": "published",
+  "titleEn": "Eccles Cakes",
+  "titleRegional": "Eccles, Lancashire · Georgian (1793)",
+  "pronunciationEn": "[EK-uhlz kayks]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Sold commercially by James Birch opposite Eccles parish church in 1793—flaky puff ovals enclosing buttery Zante currants and candied spice.",
+  "spoSummary": "Lancashire Eccles Cakes enclose buttery brown-sugar Zante currants spiced richly with mixed spice and grated orange zest inside crisp all-butter puff pastry rounds flipped seam-down, flattened slightly till fruit peaks out, slashed cleanly three times, glazed crisp with egg white and crunchy demerara, baked soaring 18 minutes at 220 °C, and cooled 10 minutes on wire rack.",
+  "headnote": "Baked continuously opposite Eccles parish church in Lancashire since James Birch’s 1793 pastry shop—surviving Puritan disapproval—authentic Eccles Cakes celebrate buttery crisp flakiness around dark chewy spiced currant pockets. Unlike thick baked fruit mince pies, genuine Lancashire Eccles cakes use crisp unrolled cold all-butter puff pastry enclosing pure dried black Zante currants tossed solely in melted butter, muscovado brown sugar, mixed spice, and bright orange zest (never heavy chopped peel or suet). Sealing pastry neatly gathered underneath, flattening lightly under wooden pin just until plump currants push faintly through skin, cutting three iconic parallel steam vents, and painting frothy egg white beneath coarse sparkling demerara crystals sends puff crisp gold in 18 minutes at 220 °C before cooling 10 crisp minutes.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "baking",
+  "region": "cumbria-and-northern-fells",
+  "countyOrigin": "Eccles, Lancashire (1793 Bradberry Bakery)",
+  "era": "Georgian (1793)",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Vegetarian",
+    "Lancashire-Classic"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 30,
+    "cookMinutes": 18,
+    "passiveMinutes": 10,
+    "restSummary": "10-minute wire-rack cool while demerara caramel sets crunchy over puffed pastry slashes.",
+    "totalMinutes": 58
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 220,
+      "fanCelsius": 200,
+      "fahrenheit": 425,
+      "gasMark": "Gas 7",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 10,
+    "unitLabel": "pieces",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 500,
+          "metricUnit": "g",
+          "usQty": 17.5,
+          "usUnit": "oz",
+          "item": "All-butter puff pastry",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Egg white",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Demerara sugar",
+          "prepNote": "to finish",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Filling",
+      "items": [
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.25,
+          "usUnit": "oz",
+          "item": "Currants",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 75,
+          "metricUnit": "g",
+          "usQty": 0.5,
+          "usUnit": "cup",
+          "item": "Soft brown sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Melted butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Mixed spice",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Orange",
+          "prepNote": "Finely grated zest",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Butter-Spiced Currant Filling & Puff Rounds",
+      "instruction": "Preheat oven blazing hot at 220 °C / 425 °F (fan 200 °C, gas 7). Toss Zante currants cleanly with soft dark brown sugar, melted salted butter, mixed spice, and orange zest. Roll chilled all-butter puff pastry neatly 3 mm thin cutting ten tidy 12 cm round discs.",
+      "timerMinutes": 12,
+      "sensoryCue": "Fragrant spiced currants glisten dark bronze coating cold pastry discs."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Gather-Seal, Pin Press & 3-Slash Vents",
+      "instruction": "Pile spoonful currant mix neatly centre each round, brush edges gently water, draw edges together gathering tight money-bag pinch firmly seam-side DOWN onto parchment-lined baking tray. Roll lightly gently flat with pin till dark currants just press shadows through top skin; cut 3 clean sharp diagonal vent slashes across crown.",
+      "timerMinutes": 12,
+      "sensoryCue": "Oval flat pillows show dark fruit hints underneath sleek pale puff pockets."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Egg-White Demerara Crisp & 10-Min Cool",
+      "instruction": "Brush lightly whisked egg white briskly over tops, scatter coarse crunchy demerara sugar crystals liberally, and bake 15–18 minutes until dramatically puffed dark amber caramelised. Lift carefully onto wire rack cooling 10 full minutes so molten sugar crisp hardens without scalding tongue.",
+      "timerMinutes": 28,
+      "sensoryCue": "Glistening glassy caramel sugar shell cracks fragile over warm tart spiced fruit."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Syrupy burnt black sugar volcano pools bubbling out bottom seams",
+      "rootCause": "Slashed overly deep cuts piercing bottom layer or failed to pinch dough bundle tightly shut seam-down.",
+      "immediateFix": "Pinch neat wet dough pleat firmly closed pressing gently downward and slash ONLY top thin skin surface lightly."
+    },
+    {
+      "symptom": "Soggy gummy flat oily pastry wafers",
+      "rootCause": "Baked below 190 °C or bought shortening puff pastry lacking cold butter lamination.",
+      "immediateFix": "Use true 100% butter puff chilled crisp before firing strictly inside blazing 220 °C heat."
+    },
+    {
+      "symptom": "Hard dry bitter burned currants poking naked through holes",
+      "rootCause": "Rolled pastry heavily ripping surface tears exposing naked dry fruit directly.",
+      "immediateFix": "Stop pressing light pin roll the second gentle dark bumps silhouette beneath intact pastry."
+    }
+  ],
+  "chefTips": [
+    "A venerable Lancashire pub tradition serves warm Eccles cakes wedged alongside crumbly tangy Tasty Lancashire cheese slices.",
+    "Freeze assembled unbaked cakes cleanly tray-flat up to 8 weeks baking frozen 20 minutes straight at 220 °C."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "glamorgan-caerphilly-expat",
+  "pairedRecipeSlugs": [
+    "manchester-tart",
+    "cheese-onion-pie",
+    "yorkshire-parkin"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose pure black tiny Zante currants (not huge golden raisins), all-butter chilled puff sheets, dark muscovado sugar, and coarse raw turbinado/demerara sugar.",
+    "structuralBreakers": "Never substitute cheap salted fat-shortening puff or sweet jarred mincemeat pudding filling."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/eccles-cakes-16x9.avif",
+    "hero16x9Webp": "/images/recipes/eccles-cakes-16x9.webp",
+    "card4x3": "/images/recipes/eccles-cakes-4x3.avif",
+    "card4x3Webp": "/images/recipes/eccles-cakes-4x3.webp",
+    "square1x1": "/images/recipes/eccles-cakes-1x1.webp",
+    "ogCard": "/images/og/eccles-cakes.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Eccles Cakes plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/eccles-cakes",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

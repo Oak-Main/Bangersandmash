@@ -1,0 +1,209 @@
+{
+  "id": "046",
+  "slug": "dover-sole",
+  "status": "published",
+  "titleEn": "Dover Sole Meunière",
+  "titleRegional": "Dover Strait & Edwardian London Grill Rooms · Edwardian grill room",
+  "pronunciationEn": "[DOH-vuh sohl mern-YAIR]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Caught along the chalk-sand Dover Strait and cooked à la meunière in Edwardian London grill rooms with foaming brown-butter lemon.",
+  "spoSummary": "Grillroom Dover Sole Meunière dusts bone-dry skinned whole flatfish thinly in plain seasoned flour, pan-fries crisp 3.5 minutes per side inside foaming butter-oil emulsion, rests gently 2 minutes on preheated bone china while residual pan butter chars nutty brown noisette exploding cleanly with bright lemon juice and parsley.",
+  "headnote": "Priced cleanly at the pinnacle of classic English coastal grill rooms from Dover piers to St James’s dining clubs, wild whole black Dover sole (Solea solea) delivers meaty sweet collagen-rich fillets uniquely designed to cook whole directly on the bone. Frying the flat oval whole protects firm pearly meat moisture cleanly from direct steel heat while gelatin leaching quietly off dorsal fins thickens pan butter magically. Two precise techniques seal restaurant perfection: dust dry fillets lightly in seasoned flour shaking off excess clumps before landing inside sizzling foaming butter and neutral oil so crisp gold skin forms cleanly over 3–4 minutes per face; then lift fish onto preheated 2-minute rest plates, wipe dark crumbs cleanly out of skillet, and brown fresh butter to hazelnut noisette right before shocking foaming lemon juice and flat parsley straight over fish.",
+  "course": "pub-sides-peas-and-pickles",
+  "legacyCollection": "seafood",
+  "region": "east-anglia-and-newmarket",
+  "countyOrigin": "Dover Strait & Edwardian London Grill Rooms",
+  "era": "Edwardian grill room",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "25-Minute",
+    "Pescatarian"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Fish"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 10,
+    "passiveMinutes": 2,
+    "restSummary": "2-minute resting on preheated bone-china plates while pan butter foams nutty hazelnut brown.",
+    "totalMinutes": 22
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Whole Dover sole (about 350g each)",
+          "prepNote": "skinned",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 36,
+          "metricUnit": "g",
+          "usQty": 3,
+          "usUnit": "tbsp",
+          "item": "Seasoned flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 75,
+          "metricUnit": "g",
+          "usQty": 2.75,
+          "usUnit": "oz",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Lemon",
+          "prepNote": "Fresh juice",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Chopped parsley",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 160,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "New potatoes and green beans",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Dry Flour Dust & Foaming Butter Sear",
+      "instruction": "Pat skinned whole Dover sole bone-dry on linen towel, season lightly inside out, and dust through thin plain flour shaking off every trace excess dust. Heat half salted butter and neutral oil inside wide fish pan until briskly foaming; fry sole 3.5 minutes per side golden crisp flipping gently once cleanly.",
+      "timerMinutes": 8,
+      "sensoryCue": "Crisp delicate butter-flour lace glistens amber along whole oval dorsal bone."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "2-Min Rest on Warm Plates & Pan Wipe",
+      "instruction": "Slide cooked flatfish delicately onto preheated dining plates resting warm 2 minutes while tipping spent pan fat out and wiping dark browned flour crumbs spotless clean with crumpled kitchen paper.",
+      "timerMinutes": 2,
+      "sensoryCue": "Warm fish relaxes smoothly shedding sweet briny juice onto hot porcelain rim."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Beurre Noisette Foam & Immediate Service",
+      "instruction": "Drop remaining chilled butter cubes briskly into clean hot skillet swirling continuously until sizzling milk solids toast nutty hazelnut amber; squeeze whole fresh lemon straight in causing dramatic white foam, toss chopped flat parsley, and rush sizzling over fish.",
+      "timerMinutes": 2,
+      "sensoryCue": "Fragrant brown hazelnut-butter lemon foam glazes glistening flaky white meat right at table."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Sole breaks collapsed shredded along middle when turned",
+      "rootCause": "Flipped prematurely before flour-butter crust sealed bottom skin or lifted with narrow fork.",
+      "immediateFix": "Wait crisp full 3.5 min per first face and slide two long flat palette knives cleanly under spine."
+    },
+    {
+      "symptom": "Black bitter acrid charred specks in finishing butter sauce",
+      "rootCause": "Browned finishing butter inside un-wiped frying pan full of burnt flour dregs.",
+      "immediateFix": "Always dump first fry butter and wipe skillet completely clean before building fresh beurre noisette."
+    },
+    {
+      "symptom": "Gummy limp soggy flour paste coating",
+      "rootCause": "Caked heavy flour onto wet slimy raw fish dipping into tepid pan fat.",
+      "immediateFix": "Press fillets thoroughly crisp dry inside paper towel and fry strictly in lively foaming oil-butter heat."
+    }
+  ],
+  "chefTips": [
+    "Always order skinned whole Dover sole on-the-bone from your fishmonger rather than skinny pre-sliced side fillets.",
+    "Serve alongside simple minted boiled Jersey Royal new potatoes and steamed tender French beans."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Keep fresh fish/shellfish chilled <= 4 °C prior to cooking or shucking; serve dressed shellfish immediately over ice and verify cooked reheated fish reaches >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "dressed-crab",
+    "oysters-shallot-vinegar",
+    "potted-shrimps"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Ask quality fishmongers for true European wild Dover Sole (Solea solea), large wild Pacific Petrale sole, or whole bone-in Lemon Sole.",
+    "structuralBreakers": "Never substitute cheap thin thawed tilapia, flounder scraps, or boneless pangasius fillets."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/dover-sole-16x9.avif",
+    "hero16x9Webp": "/images/recipes/dover-sole-16x9.webp",
+    "card4x3": "/images/recipes/dover-sole-4x3.avif",
+    "card4x3Webp": "/images/recipes/dover-sole-4x3.webp",
+    "square1x1": "/images/recipes/dover-sole-1x1.webp",
+    "ogCard": "/images/og/dover-sole.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Dover Sole Meunière plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/dover-sole",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

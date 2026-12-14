@@ -1,0 +1,257 @@
+{
+  "id": "028",
+  "slug": "cheese-onion-pie",
+  "status": "published",
+  "titleEn": "Cheese & Onion Pie",
+  "titleRegional": "Lancashire Chippy Counters & Wartime Kitchens · Wartime classic",
+  "pronunciationEn": "[cheez uhnd UN-yuhn py]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Ration-book northern classic created in Lancashire towns pairing slow butter-sweated onions with crumbly Tasty Lancashire cheddar.",
+  "spoSummary": "Northern Cheese & Onion Pie sweats thin onion ribbons gently in butter 20 minutes without browning, binds sharp Lancashire or mature cheddar with whole egg, chills shortcrust 30 minutes, bakes 35 minutes at 200 °C, and rests 15 minutes so custard sets cleanly for chippy slices.",
+  "headnote": "Born across northern wartime rationing kitchens when butcher joints grew scarce, Lancashire Cheese & Onion Pie proves butter-sweated onions and crumbly aged cheese deliver deeper savoury satisfaction than many meat pies. The structural trap catches hasty cooks: frying sliced onions over fierce heat turns them sweet dark brown or stringy wet, whereas gentle covered butter-sweating for 20 full minutes breaks pungent sharpness into clean pale-gold softness that absorbs sharp crumbly Tasty Lancashire or extra-mature clothbound cheddar cleanly. Chilling shortcrust pastry 30 minutes prevents shrinking rims, while folding one beaten egg binds loose melted dairy fats together—provided you enforce the critical 15-minute post-oven resting pause so molten egg-cheese custard sets neatly for chip-shop wedges.",
+  "course": "toad-in-the-hole-bakes-and-pies",
+  "legacyCollection": "pies",
+  "region": "cumbria-and-northern-fells",
+  "countyOrigin": "Lancashire Chippy Counters & Wartime Kitchens",
+  "era": "Wartime classic",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Vegetarian",
+    "Wartime-Heritage"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 25,
+    "cookMinutes": 55,
+    "passiveMinutes": 45,
+    "restSummary": "30-minute chilled pastry rest before lining tin plus mandatory 15-minute post-bake setting window for clean slices.",
+    "totalMinutes": 125
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "gasMark": "Gas 6",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 6,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Shortcrust",
+      "items": [
+        {
+          "metricQty": 350,
+          "metricUnit": "g",
+          "usQty": 2.75,
+          "usUnit": "cups",
+          "item": "Plain flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 175,
+          "metricUnit": "g",
+          "usQty": 6,
+          "usUnit": "oz",
+          "item": "Cold butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "tsp",
+          "item": "Salt",
+          "prepNote": "Pinch",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Cold water",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 4,
+          "metricUnit": "whole",
+          "usQty": 4,
+          "usUnit": "whole",
+          "item": "Large onions",
+          "prepNote": "thinly sliced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 40,
+          "metricUnit": "g",
+          "usQty": 2.75,
+          "usUnit": "tbsp",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.5,
+          "usUnit": "oz",
+          "item": "Sharp Lancashire or mature cheddar",
+          "prepNote": "grated",
+          "pantryKey": "glamorgan-caerphilly-expat",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Egg",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "White pepper",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Beaten egg",
+          "prepNote": "to glaze",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "30-Min Pastry Chill & 20-Min Slow Onion Sweat",
+      "instruction": "Rub cold butter into plain flour and pinch salt cleanly, bring together with icy water, wrap tightly and chill 30 minutes. Meanwhile melt butter over low heat and sweat thinly sliced onions gently 20 minutes until translucent soft with zero brown caramel colour; cool.",
+      "timerMinutes": 35,
+      "sensoryCue": "Onions slump silky sweet-pale without crisp crispness or wet water."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Lancashire Cheese Bind & Lid Seal",
+      "instruction": "Roll half chilled pastry to line a 23 cm pie plate cleanly. Fold grated sharp Lancashire or mature cheddar evenly through cooled onions with beaten whole egg, milk splash, white pepper, and crisp salt. Pile inside shell, brush egg trim, top with pastry disc, crimp, cut steam vent, and glaze top.",
+      "timerMinutes": 15,
+      "sensoryCue": "Dense savoury cheese-onion dome supports clean pastry top seam cleanly."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "200°C Bake & Mandatory 15-Min Slice Set",
+      "instruction": "Bake cleanly at 200 °C / 400 °F (fan 180 °C, gas 6) for 30–35 minutes until golden bronze; pull onto wire cooling rack and rest 15 full minutes before cutting into tidy northern wedges.",
+      "timerMinutes": 45,
+      "sensoryCue": "Crisp shortcrust encloses lush sliceable golden cheese custard without oil leaks."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Oily grease separates weeping across pastry base",
+      "rootCause": "Baked straight into molten plate and cut steaming piping hot before resting 15 minutes.",
+      "immediateFix": "Wait strictly 15 min off oven heat—egg custard rebinds rendered cheddar fat cleanly as it drops toward warm-serve."
+    },
+    {
+      "symptom": "Raw crunchy bitter onion strings inside soft pie",
+      "rootCause": "Added half-cooked onions after 5 minutes sweating instead of 20 gentle min.",
+      "immediateFix": "Patience makes the pie: onions must collapse utterly pale soft before touching cheese."
+    },
+    {
+      "symptom": "Mild tasteless filling lacking northern punch",
+      "rootCause": "Used bland mild block supermarket cheddar.",
+      "immediateFix": "Use genuinely aged Tasty Lancashire or extra-mature crumbly clothbound cheddar boosted with pinch cayenne or English mustard."
+    }
+  ],
+  "chefTips": [
+    "Serving hot wedges straight next to steaming northern mushy peas, fat chippy chips, and sharp malt vinegar hits pure pub comfort.",
+    "Pre-shredding cold whole block cheese freshly prevents starchy bagged anti-caking dust from dulling texture."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "glamorgan-caerphilly-expat",
+  "pairedRecipeSlugs": [
+    "mushy-peas",
+    "piccalilli",
+    "welsh-rarebit"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Abroad, blend 70% aged sharp English/Vermont white cheddar with 30% crumbly tangy feta or dry Monterey Jack for Lancashire tang.",
+    "structuralBreakers": "Never use mild bagged pre-shredded yellow mozzarella blends (gluey rubber) or caramelised brown French soup onions."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/cheese-onion-pie-16x9.avif",
+    "hero16x9Webp": "/images/recipes/cheese-onion-pie-16x9.webp",
+    "card4x3": "/images/recipes/cheese-onion-pie-4x3.avif",
+    "card4x3Webp": "/images/recipes/cheese-onion-pie-4x3.webp",
+    "square1x1": "/images/recipes/cheese-onion-pie-1x1.webp",
+    "ogCard": "/images/og/cheese-onion-pie.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Cheese & Onion Pie plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/cheese-onion-pie",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

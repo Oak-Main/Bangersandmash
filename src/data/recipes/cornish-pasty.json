@@ -1,0 +1,304 @@
+{
+  "id": "025",
+  "slug": "cornish-pasty",
+  "status": "published",
+  "titleEn": "The Cornish Pasty",
+  "titleRegional": "Cornwall · Medieval / PGI protected",
+  "pronunciationEn": "[KAW-nish PAS-tee]",
+  "speechLang": "en-GB",
+  "etymologyNote": "EU/UK PGI protected tin-miner pastry whose sturdy hand-crimped rope edge functioned as a discardable clean handle for arsenic-dusted hands.",
+  "spoSummary": "Authentic PGI-style Cornish Pasty rests butter-and-lard shortcrust 30 minutes, packs strictly raw chopped beef skirt, potato, swede, and onion heavily seasoned with black pepper inside a side-crimped D-shape, bakes 50 minutes at 180 °C, and rests 10 minutes before serving.",
+  "headnote": "Protected under strict UK/EU Geographical Indication rules tracing back to Cornish copper and tin mines, genuine Cornish pasties rely on raw-ingredient steaming physics and traditional heavy rope crimping. Rolling a slightly higher-protein strong bread flour dough enriched equally with cold butter and pig lard creates a robust yet flaky crust sturdy enough to withstand handheld carrying after a mandatory 30-minute gluten rest. Crucially, beef skirt (never minced burger beef!), finely diced floury potato, yellow swede, and onion must enter strictly RAW heavily salted and black-peppered—slowly stewing inside sealed pastry over 50 minutes at 180 °C (350 °F) until meats melt into aromatic natural pepper broth. Always fold along the curved D-side crimp and rest 10 minutes to prevent scalding gravy.",
+  "course": "toad-in-the-hole-bakes-and-pies",
+  "legacyCollection": "pies",
+  "region": "west-country-and-gloucester",
+  "countyOrigin": "Cornwall (EU/UK PGI Protected Heritage)",
+  "era": "Medieval / PGI protected",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "PGI-Protected",
+    "Handheld"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 40,
+    "cookMinutes": 50,
+    "passiveMinutes": 40,
+    "restSummary": "30-minute pastry gluten rest before rolling discs plus 10-minute baked resting so internal steam settles.",
+    "totalMinutes": 130
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 180,
+      "fanCelsius": 160,
+      "fahrenheit": 350,
+      "gasMark": "Gas 4",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "pasties",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Pastry",
+      "items": [
+        {
+          "metricQty": 500,
+          "metricUnit": "g",
+          "usQty": 4,
+          "usUnit": "cups",
+          "item": "Strong bread flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 120,
+          "metricUnit": "g",
+          "usQty": 4.25,
+          "usUnit": "oz",
+          "item": "Cold butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 120,
+          "metricUnit": "g",
+          "usQty": 4.25,
+          "usUnit": "oz",
+          "item": "Lard",
+          "prepNote": "",
+          "pantryKey": "beef-dripping-suet",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 175,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Cold water",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Filling",
+      "items": [
+        {
+          "metricQty": 450,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "lb",
+          "item": "Beef skirt",
+          "prepNote": "finely chopped",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Large potato",
+          "prepNote": "small dice",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Swede",
+          "prepNote": "small dice",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Onion",
+          "prepNote": "finely chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Butter per pasty",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Salt and lots of black pepper",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Egg",
+          "prepNote": "beaten",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Strong-Flour Pastry & 30-Min Rest",
+      "instruction": "Rub cold salted butter and chilled lard smoothly into strong white bread flour until coarse crumbs form, bring cleanly together with cold water, knead briefly till smooth, wrap tightly and rest cool 30 minutes.",
+      "timerMinutes": 35,
+      "sensoryCue": "Firm supple pastry dough releases cleanly with matte lard sheen."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Raw Skirt Dice & Curved Side Crimp",
+      "instruction": "Toss strictly RAW finely chopped beef skirt (never browned!), raw diced potato, raw diced swede, chopped onion, aggressive sea salt, and cracked black pepper together. Roll dough into four 22 cm discs, mound raw mix onto half of each, dot butter atop, damp edges, fold, and twist 20-pinch rope crimp neatly up curved side.",
+      "timerMinutes": 15,
+      "sensoryCue": "Robust pleated crescent rim stands upright along curved perimeter rather than top spine."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "180°C Slow Internal Steam & 10-Min Rest",
+      "instruction": "Brush pasties cleanly with beaten egg, prick two clean steam holes along top shoulder, and bake at 180 °C / 350 °F (fan 160 °C, gas 4) for 45–50 minutes deep mahogany gold. Rest 10 minutes on cooling wire before eating hand-warm.",
+      "timerMinutes": 60,
+      "sensoryCue": "Internal peppered beef-and-swede steam cooks velvety soft inside self-thickened gravy crust."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Pastry side seam splits leaking raw gravy onto baking tray",
+      "rootCause": "Wet raw filling sat directly on dough edge without dry damp press or small top steam hole cut.",
+      "immediateFix": "Leave clear 2 cm rim around raw pile, brush water lightly on seam, and pierce crisp vent slits aloft."
+    },
+    {
+      "symptom": "Pale dry crumbly beef filling tasting baked not juicy",
+      "rootCause": "Precooked leftover roast beef or low-fat ground mince used instead of raw marbled skirt.",
+      "immediateFix": "Only put RAW marbled skirt/chuck diced 8 mm + 15 g knob butter inside every pasty."
+    },
+    {
+      "symptom": "Hard undercooked crunchy swede chunks",
+      "rootCause": "Cut chunky 2 cm cubes instead of matchbox 6 mm neat dice.",
+      "immediateFix": "Dice dense swede/rutabaga finely (~6 mm) slightly smaller than softer potato bits."
+    }
+  ],
+  "chefTips": [
+    "A classic Cornish rule checks: never boil potatoes or roast meat first—everything raw turns pastry cavity into pressure cooker.",
+    "Hold strictly by the thick crunchy rope handle—miners historically discarded the thumb-held crust rim back to knockers underground."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "sirloin-braising-skirt",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Butter-Lard Pastry & Raw Skirt Dice",
+      "tempC": 18,
+      "tempF": 64,
+      "textureCue": "Rested strong-flour dough holds moisture while strictly RAW diced skirt steak, potato, and swede hydrate inside.",
+      "imageAvif": "/images/process/cornish-pasty-s1.avif",
+      "imageWebp": "/images/process/cornish-pasty-s1.webp",
+      "alt": "The Cornish Pasty Stage 1 (Butter-Lard Pastry & Raw Skirt Dice): Rested strong-flour dough holds moisture while strictly RAW diced skirt steak, potato, and swede hydrate inside."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "20-Pinch Rope Side-Crimp & Top Vent",
+      "tempC": 180,
+      "tempF": 350,
+      "textureCue": "Crimp edges along curved side (never top ridge like Devon pasties) and poke neat steam vents.",
+      "imageAvif": "/images/process/cornish-pasty-s2.avif",
+      "imageWebp": "/images/process/cornish-pasty-s2.webp",
+      "alt": "The Cornish Pasty Stage 2 (20-Pinch Rope Side-Crimp & Top Vent): Crimp edges along curved side (never top ridge like Devon pasties) and poke neat steam vents."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "10-Min Post-Bake Resting & Self-Gravy",
+      "tempC": 180,
+      "tempF": 350,
+      "textureCue": "45-min bake cooks meat & veg gently into natural black-pepper gravy; rest 10 min before biting.",
+      "imageAvif": "/images/process/cornish-pasty-s3.avif",
+      "imageWebp": "/images/process/cornish-pasty-s3.webp",
+      "alt": "The Cornish Pasty Stage 3 (10-Min Post-Bake Resting & Self-Gravy): 45-min bake cooks meat & veg gently into natural black-pepper gravy; rest 10 min before biting."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "scones-clotted-cream",
+    "dorset-apple-cake",
+    "piccalilli"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, buy beef outside-skirt or marbled chuck blade (never ground beef), yellow-flesh rutabaga (\"swede\"), and unbleached bread flour + leaf lard.",
+    "structuralBreakers": "Adding carrots, peas, cooked mince, or pie pastry tops turns an authentic Cornish Pasty instantly into an unrecognised pasty pie."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/cornish-pasty-16x9.avif",
+    "hero16x9Webp": "/images/recipes/cornish-pasty-16x9.webp",
+    "card4x3": "/images/recipes/cornish-pasty-4x3.avif",
+    "card4x3Webp": "/images/recipes/cornish-pasty-4x3.webp",
+    "square1x1": "/images/recipes/cornish-pasty-1x1.webp",
+    "ogCard": "/images/og/cornish-pasty.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "The Cornish Pasty plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/cornish-pasty",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

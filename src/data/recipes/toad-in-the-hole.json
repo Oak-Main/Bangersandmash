@@ -1,0 +1,311 @@
+{
+  "id": "016",
+  "slug": "toad-in-the-hole",
+  "status": "published",
+  "titleEn": "Toad in the Hole",
+  "titleRegional": "Lincolnshire & Northern Coaching Inns · Victorian",
+  "pronunciationEn": "[tohd in thuh hohl]",
+  "speechLang": "en-GB",
+  "etymologyNote": "First printed in 1747 as \"Pigeon in a Hole\" before thrifty pork sausages peeking out of puffed Yorkshire batter earned the Victorian toad nickname.",
+  "spoSummary": "Rested Yorkshire batter hydrates smooth for 30 minutes before hitting eight Lincolnshire pork sausages pre-sizzled 10 minutes in 220 °C smoking beef dripping, rising untouched into golden crags until sausage cores hit 75 °C (167 °F) and rest 5 minutes under slow onion gravy.",
+  "headnote": "Named delightfully by mid-18th-century bakers noticing coarse pork sausages poking like bumpy amphibians through crisp blistered Yorkshire pudding hollows, Toad in the Hole relies on two strict rules of kitchen thermal timing. First, whisk flour, eggs, milk, and salt thoroughly early so the batter hydrates bubble-free across a mandatory 30-minute rest—unrested batter rises tight and tough instead of lacy. Second, pre-brown unpricked coarse Lincolnshire or Cumberland sausages directly inside a smoking-hot 220 °C (425 °F) beef-dripping roasting tin for 10 minutes first so oil hits flash point right as rested batter floods smoothly around them without pooling soggy beneath cold skins. Keep the oven door clamped shut for 28 minutes, probe bangers to 75 °C (167 °F), rest 5 minutes on a trivet, and crown generously with glossy 35-minute amber onion gravy.",
+  "course": "toad-in-the-hole-bakes-and-pies",
+  "legacyCollection": "roasts",
+  "region": "lincolnshire-and-midlands",
+  "countyOrigin": "Lincolnshire & Northern Coaching Inns",
+  "era": "Victorian",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Pub-Classic",
+    "UK FSA Verified"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 35,
+    "passiveMinutes": 35,
+    "restSummary": "30-minute flour-starch hydration rest on the Yorkshire batter plus 5-minute trivet rest after 75°C sausage core check.",
+    "totalMinutes": 85
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 220,
+      "fanCelsius": 200,
+      "fahrenheit": 425,
+      "gasMark": "Gas 7",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    },
+    {
+      "label": "UK FSA Pork Sausage & Pudding Core Target",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Confirm centre core reaches 75 °C (167 °F) for 30s (or 70 °C held 2 min); start bangers slow at 155 °C (310 °F) unpricked."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 8,
+          "metricUnit": "whole",
+          "usQty": 8,
+          "usUnit": "whole",
+          "item": "Good pork sausages",
+          "prepNote": "",
+          "pantryKey": "cumberland-pgi-coil",
+          "scalable": true
+        },
+        {
+          "metricQty": 45,
+          "metricUnit": "ml",
+          "usQty": 3,
+          "usUnit": "tbsp",
+          "item": "Dripping or sunflower oil",
+          "prepNote": "",
+          "pantryKey": "beef-dripping-suet",
+          "scalable": true
+        },
+        {
+          "metricQty": 140,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Plain flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "whole",
+          "usQty": 4,
+          "usUnit": "whole",
+          "item": "Eggs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "tsp",
+          "item": "Salt",
+          "prepNote": "Pinch",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Onion gravy",
+      "items": [
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Sliced onions",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 25,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "tbsp",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 400,
+          "metricUnit": "ml",
+          "usQty": 1.75,
+          "usUnit": "cups",
+          "item": "Beef stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Balsamic vinegar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "30-Min Yorkshire Batter Rest",
+      "instruction": "Whisk plain flour, whole eggs, milk, and salt smoothly until textured like single cream and leave covered at room temperature to hydrate 30 minutes while slicing onions thinly for dark pub gravy.",
+      "timerMinutes": 30,
+      "sensoryCue": "Batter sits silky and uniform with dissolved starch sheen."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Smoking-Hot Sausage Pre-Sear",
+      "instruction": "Preheat oven to 220 °C / 425 °F (fan 200 °C, gas 7). Place generous beef dripping or rapeseed oil and unpricked Lincolnshire sausages inside roasting tin; heat 10 minutes until dripping smokes gently and sausage skins start blushing gold.",
+      "timerMinutes": 10,
+      "sensoryCue": "Dripping shimmers crisp blue-hot around tight taut pork links."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Zero-Peek Oven Spring & 75°C Rest",
+      "instruction": "Give rested batter one crisp stir, pour swiftly round sizzling bangers, return immediately to oven and bake untouched 26–30 minutes until craggy bronze and sausage core probes 75 °C (167 °F) for 30s. Rest 5 min while finishing balsamic onion gravy.",
+      "timerMinutes": 30,
+      "sensoryCue": "Crisp bubbly golden Yorkshire ridges climb proudly round juicy unsplit bangers."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Pale flat eggy pancake sits soggy underneath meat",
+      "rootCause": "Oven opened prematurely inside first 20 min, or tin dripping wasn’t smoking hot before pouring batter.",
+      "immediateFix": "Preheat tin cleanly for full 10 min with fat already bubbling around sausages—and never crack door early."
+    },
+    {
+      "symptom": "Raw dough rim hugs top of thick sausages",
+      "rootCause": "Roasting tin held oversized sausages crowded close without open pouring wells.",
+      "immediateFix": "Use roomy 30x22 cm shallow metal tin giving links 3 cm breathing channel all around."
+    },
+    {
+      "symptom": "Bangers burst dry splitting batter crust",
+      "rootCause": "Cheaper watery sausages or pricked skins boiled juice inside pudding.",
+      "immediateFix": "Source coarse >=80% pork hog-casing links with pinhead rusk and never prick skins."
+    }
+  ],
+  "chefTips": [
+    "A dark coated carbon-steel roasting tray conducts fierce floor heat far quicker than thick ceramic casserole dishes.",
+    "Stirring 1 tsp hot Colman’s English mustard powder smoothly into dry batter spices crisp edges magnificently."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": true,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "UK FSA Pork & Sausage Standard: probe sausage or pork core to >= 75 °C (167 °F) for 30s (or 70 °C / 2 min) with zero pink juices, then honour rest window.",
+    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+  },
+  "plateSystem": {
+    "anchorRole": "Sage-laced pork bangers baked inside soaring dripping-kissed Yorkshire pudding batter.",
+    "mashSlug": "roast-potatoes",
+    "mashNote": "Creamy Maris Piper mash or buttered colcannon sits alongside to mop dark onion gravy.",
+    "gravySlug": "onion-gravy",
+    "gravyNote": "35-minute amber balsamic onion gravy poured generously across crisp pastry hollows.",
+    "sideCutSlug": "braised-red-cabbage",
+    "sideCutNote": "Buttered garden peas or spiced pickled cabbage cuts fat from sausage drippings cleanly.",
+    "combinedPrepOrder": [
+      "Whisk Toad batter first and leave hydrating for 30 minutes while slicing gravy onions.",
+      "Start onions slowly on low flame 30 minutes before oven bake finishes.",
+      "Heat dripping + sausages 10 min at 220°C until shimmering, then pour batter quickly and shut door 28 min.",
+      "Confirm >=75°C inside centre bangers, rest 5 min, carve squares, and flood with glossy onion gravy."
+    ]
+  },
+  "butcherSpecKey": "lincolnshire-sage-bangers",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "30-Min Hydrated Batter & Cold Links",
+      "tempC": 20,
+      "tempF": 68,
+      "textureCue": "Smooth single-cream batter rests 30+ min so starch granules absorb egg and milk evenly before baking.",
+      "imageAvif": "/images/process/toad-in-the-hole-s1.avif",
+      "imageWebp": "/images/process/toad-in-the-hole-s1.webp",
+      "alt": "Toad in the Hole Stage 1 (30-Min Hydrated Batter & Cold Links): Smooth single-cream batter rests 30+ min so starch granules absorb egg and milk evenly before baking."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Smoking-Hot Dripping Pre-Sear in Tin",
+      "tempC": 220,
+      "tempF": 425,
+      "textureCue": "Unpricked Lincolnshire links blast 10 min in beef dripping until pan shimmers pale blue before batter hits.",
+      "imageAvif": "/images/process/toad-in-the-hole-s2.avif",
+      "imageWebp": "/images/process/toad-in-the-hole-s2.webp",
+      "alt": "Toad in the Hole Stage 2 (Smoking-Hot Dripping Pre-Sear in Tin): Unpricked Lincolnshire links blast 10 min in beef dripping until pan shimmers pale blue before batter hits."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Zero-Peek Rise & 75°C Sausage Core",
+      "tempC": 75,
+      "tempF": 167,
+      "textureCue": "Batter climbs tall golden crags untouched for 28 min; probe sausage core >=75°C and flood with onion gravy.",
+      "imageAvif": "/images/process/toad-in-the-hole-s3.avif",
+      "imageWebp": "/images/process/toad-in-the-hole-s3.webp",
+      "alt": "Toad in the Hole Stage 3 (Zero-Peek Rise & 75°C Sausage Core): Batter climbs tall golden crags untouched for 28 min; probe sausage core >=75°C and flood with onion gravy."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "onion-gravy",
+    "bangers-and-mash",
+    "mushy-peas"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose coarse unlinked or thick hog-casing Lincolnshire/sage pork sausages and pure beef tallow or high-heat sunflower oil.",
+    "structuralBreakers": "Never bake inside thick cold stoneware ceramic—thermal lag ruins batter oven-spring completely."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/toad-in-the-hole-16x9.avif",
+    "hero16x9Webp": "/images/recipes/toad-in-the-hole-16x9.webp",
+    "card4x3": "/images/recipes/toad-in-the-hole-4x3.avif",
+    "card4x3Webp": "/images/recipes/toad-in-the-hole-4x3.webp",
+    "square1x1": "/images/recipes/toad-in-the-hole-1x1.webp",
+    "ogCard": "/images/og/toad-in-the-hole.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Toad in the Hole plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/toad-in-the-hole",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

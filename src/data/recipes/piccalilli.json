@@ -1,0 +1,250 @@
+{
+  "id": "067",
+  "slug": "piccalilli",
+  "status": "published",
+  "titleEn": "Piccalilli",
+  "titleRegional": "18th-Century Anglo-Indian Pantry · Georgian",
+  "pronunciationEn": "[pik-uh-LIL-ee]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Mentioned in 1758 by Hannah Glasse as \"Indian Pickle\", translating spiced brine preserves into crisp English cauliflower in yellow turmeric mustard.",
+  "spoSummary": "Anglo-Indian Piccalilli packs crisp cauliflower florets, green beans, and chopped onions inside an 8-hour overnight dry-salt brine to expel moisture before rinsing clean, simmering 5 minutes crisp inside pure malt vinegar, thickening smoothly with turmeric, English mustard powder, ginger, and sugar, and potting airtight for a 2-week cellar mature.",
+  "headnote": "Recorded clearly in Hannah Glasse’s 1758 domestic bible simply as crisp \"Indian Pickle\", vibrant turmeric-yellow Piccalilli channels Britain’s long spice heritage directly onto Ploughman’s boards, Pork Pies, and cold Boxing Day gammon. Crisp crunch forms the singular rule separating genuine pub pickle from soggy mushy jar chutney: heavily salting miniature diced cauliflower buds, French green beans, and crunchy onion cubes across a mandatory overnight 8-to-12 hour brine pulls water straight out by osmosis so vegetable cell walls toughen tight against boiling malt vinegar. Draining thoroughly clean before giving veggies barely a brief 5-minute vinegar shock preserves sharp audible snap cleanly inside a satin yellow spice-mustard starch gloss left sealed 2 weeks to mellow smoothly.",
+  "course": "onion-gravies-ale-jus-and-liquor",
+  "legacyCollection": "sides",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "18th-Century Anglo-Indian Pantry (\"Indian Pickle\")",
+  "era": "Georgian",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Vegan",
+    "Preserve",
+    "Make-Ahead"
+  ],
+  "allergens": [
+    "Gluten",
+    "Mustard",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 30,
+    "cookMinutes": 20,
+    "passiveMinutes": 480,
+    "restSummary": "Overnight 12-hour dry-salt vegetable brining drawing bitter sap out so bottled florets stay crisp inside sharp vinegar.",
+    "totalMinutes": 530
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "jars",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Small cauliflower",
+          "prepNote": "tiny florets",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Onions",
+          "prepNote": "chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7,
+          "usUnit": "oz",
+          "item": "Green beans",
+          "prepNote": "sliced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "Salt (for brining)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 500,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "cups",
+          "item": "Malt vinegar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Mustard powder",
+          "prepNote": "",
+          "pantryKey": "english-mustard",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Turmeric",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 0.5,
+          "usUnit": "cup",
+          "item": "Sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Mustard seeds",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Ground ginger",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Overnight 8–12 Hr Dry-Salt Veg Brine",
+      "instruction": "Break cauliflower tightly into crisp pea-sized buds alongside finely sliced French green beans and neat onion dice. Toss generously with coarse kitchen salt inside clean bowl submerged under cold water (or layered dry salt overnight) resting cool 8–12 hours, then drain and rinse briskly twice cold.",
+      "timerMinutes": 480,
+      "sensoryCue": "Crisp dense vegetables shrink subtly tough feeling intensely bright clean crisp."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "5-Min Brisk Malt Vinegar Shock",
+      "instruction": "Bring half the brewed malt vinegar to brisk clean boil inside stainless steel/enamelled pan (never reactive aluminium!), toss rinsed drained crisp veggies gently in, and simmer strictly 4–5 minutes only—vegetables must keep assertive crunchy resistance.",
+      "timerMinutes": 6,
+      "sensoryCue": "Cauliflower florets keep crunchy snap absorbing crisp tangy barley malt vinegar."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Turmeric-Mustard Emulsion & Hot Seal",
+      "instruction": "Whisk spicy mustard powder, vibrant golden turmeric, plain flour, yellow mustard seeds, ground ginger, and caster sugar utterly smooth inside remaining cold vinegar; stir briskly into simmering vinegar veg pot boiling steadily 5 minutes until glossy satin yellow sauce coats vegetables cleanly. Funnel into hot sterilised glass jars and rest 2 weeks to cure.",
+      "timerMinutes": 14,
+      "sensoryCue": "Radiant bright saffron-gold velvety mustard sauce locks crisp multi-textured green-white confetti cleanly."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Soft mushy sloppy cooked vegetables mushing completely",
+      "rootCause": "Skipped overnight osmosis brine or boiled delicate small cauliflower florets past 12 minutes.",
+      "immediateFix": "Wait strictly overnight brine first and keep vinegar shock crisp at barely 4–5 min max."
+    },
+    {
+      "symptom": "Fiercely sharp eye-watering vinegar burn biting palate",
+      "rootCause": "Opened fresh hot bottle straight away without allowing 14-day curing meld.",
+      "immediateFix": "Store tightly sealed in cool dark pantry minimum 2 weeks so sugar, mustard, and vinegar marry gently."
+    },
+    {
+      "symptom": "Separated wet clear puddle floating beneath yellow flour paste",
+      "rootCause": "Vegetables weren’t cleanly rinsed/drained or boiled too short after flour paste hit.",
+      "immediateFix": "Always allow 5 steady boiling bubbling minutes once spiced flour paste enters so wheat starch hydrates completely crisp."
+    }
+  ],
+  "chefTips": [
+    "A tiny dice of crisp cucumber or sweet marrow chunks tossed into brine makes an authentic nostalgic Norfolk garden twist.",
+    "Once opened cleanly after 2 weeks rest, keep jar stored chilly inside refrigerator crisp for six months."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "pork-pie",
+    "scotch-egg",
+    "ploughmans-lunch"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose crisp sweet cauliflower, French green beans, British barley malt vinegar (Sarson’s), pure Colman’s mustard powder, and bright golden turmeric.",
+    "structuralBreakers": "Never simmer inside aluminium/copper pots (vinegar leaches metallic taste cleanly) or skip overnight osmotic salt stage."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/piccalilli-16x9.avif",
+    "hero16x9Webp": "/images/recipes/piccalilli-16x9.webp",
+    "card4x3": "/images/recipes/piccalilli-4x3.avif",
+    "card4x3Webp": "/images/recipes/piccalilli-4x3.webp",
+    "square1x1": "/images/recipes/piccalilli-1x1.webp",
+    "ogCard": "/images/og/piccalilli.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Piccalilli plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/piccalilli",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

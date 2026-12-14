@@ -1,0 +1,213 @@
+{
+  "id": "009",
+  "slug": "staffordshire-oatcakes",
+  "status": "published",
+  "titleEn": "Staffordshire Oatcakes",
+  "titleRegional": "Stoke-on-Trent & The Potteries, Staffordshire · Industrial heritage",
+  "pronunciationEn": "[STAF-uhd-shuh OHT-kayks]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Born in North Staffordshire kiln towns where oat-and-yeast batter cooked over flat potters batts to wrap cheese and bacon for shift workers.",
+  "spoSummary": "Authentic North Staffordshire oatcakes ferment a 50/50 fine oatmeal and plain wheat batter with yeast for 45 minutes until bubbly, then griddle thin lacy crepes ready to wrap bubbling aged cheddar, smoky bacon, and sautéed mushrooms.",
+  "headnote": "Nothing connects Stoke-on-Trent potters and industrial Midlands families like savoury yeasted oatcakes—completely unrelated to Scottish biscuit snaps. Pairing fine stoneground oatmeal with equal weight plain white flour gives smoky nutty warmth alongside flexible, tear-proof elasticity once the yeast sponge ferments full of tiny carbon bubbles over a mandatory 45-minute rest. Ladled thinly across a lightly oiled cast-iron skillet or baking stone, warm yeast gas pops into miniature dimpled pores inside 2 minutes, catching melted cheese cleanly when folded piping hot. Wrap baked rounds in a damp tea towel as they stack so every flexible pancake folds neatly round crispy dry-cured bacon, aged Cheddar, and fried eggs. Abroad, blend rolled oats finely in a dry spice grinder.",
+  "course": "classic-bangers-and-regional-sausages",
+  "legacyCollection": "breakfast",
+  "region": "lincolnshire-and-midlands",
+  "countyOrigin": "Stoke-on-Trent & The Potteries, Staffordshire",
+  "era": "Industrial heritage",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Make-Ahead Batter",
+    "High-Fibre"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "passiveMinutes": 45,
+    "restSummary": "45-minute bubbly yeast batter proof prior to ladling lacy paper-thin pancakes.",
+    "totalMinutes": 75
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 6,
+    "unitLabel": "pieces",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 1.5,
+          "usUnit": "cups",
+          "item": "Fine oatmeal",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 1.25,
+          "usUnit": "cups",
+          "item": "Plain flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 7,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "oz",
+          "item": "Sachet fast-action yeast",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.5,
+          "usUnit": "tsp",
+          "item": "Salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 450,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "cups",
+          "item": "Warm milk and water mixed",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Fillings",
+      "items": [
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Grated cheddar",
+          "prepNote": "bacon rashers, mushrooms",
+          "pantryKey": "glamorgan-caerphilly-expat",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "45-Min Bubbly Yeast Batter Rest",
+      "instruction": "Whisk fine oatmeal, plain flour, yeast, salt, sugar, and warm milk-and-water into smooth double-cream batter; cover tightly and leave in a warm spot for 45 minutes until lively frothy foam forms.",
+      "timerMinutes": 45,
+      "sensoryCue": "Earthy warm toasted oat scent rises beneath fine yeast pin-bubbles."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Hot Thin Swirl Griddle",
+      "instruction": "Lightly swipe oiled heavy frying pan over medium heat. Give batter crisp stir and ladle thin film, tilting briskly like a French crêpe; cook 2.5 minutes until golden dimples freckle underneath.",
+      "timerMinutes": 3,
+      "sensoryCue": "Upper surface turns matte-spotted with tiny dry craters ready for one swift flip."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Stack Warm & Cheese-Bacon Fold",
+      "instruction": "Flip for 90 seconds, slide into dampened clean tea towel while batch finishes, then pile mature cheddar and hot bacon across one half and fold warm back onto the skillet 60 seconds to melt cleanly.",
+      "timerMinutes": 5,
+      "sensoryCue": "Cheddar pools silky inside pliable, nutty, freckled oatmeal wraps."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Oatcake tears stiffly when folding round cheese",
+      "rootCause": "Oatmeal was over-thickened or fried cakes cooled bare in open air.",
+      "immediateFix": "Wrap stack promptly inside warm clean tea towel so residual steam softens pliable fold."
+    },
+    {
+      "symptom": "Gritty raw mealy oat texture on palate",
+      "rootCause": "Steel-cut coarse oats used instead of flour-fine oatmeal or resting cut under 20 min.",
+      "immediateFix": "Whiz coarse porridge oats briskly in dry spice/coffee mill before soaking batter full 45 min."
+    },
+    {
+      "symptom": "Gummy doughy thick pancake",
+      "rootCause": "Too much batter poured per pan without quick circular tilting.",
+      "immediateFix": "Pour barely 60 ml ladle per 22 cm pan and thin batter slightly with 2 tbsp warm milk."
+    }
+  ],
+  "chefTips": [
+    "A classic Potteries market order layers fried dry-cured back bacon, mushrooms, mature cheddar, and baked beans.",
+    "Reheat chilled stacked oatcakes cleanly inside lightly damp foil or directly under melting cheese grill."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "crumpets-butter",
+    "bacon-butty",
+    "welsh-rarebit"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use organic fine Scottish oatmeal (or freshly milled quick oats sieved fine) + standard all-purpose flour.",
+    "structuralBreakers": "Never use whole coarse steel-cut groats un-milled—they stay raw and shatter thin crepes cleanly."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/staffordshire-oatcakes-16x9.avif",
+    "hero16x9Webp": "/images/recipes/staffordshire-oatcakes-16x9.webp",
+    "card4x3": "/images/recipes/staffordshire-oatcakes-4x3.avif",
+    "card4x3Webp": "/images/recipes/staffordshire-oatcakes-4x3.webp",
+    "square1x1": "/images/recipes/staffordshire-oatcakes-1x1.webp",
+    "ogCard": "/images/og/staffordshire-oatcakes.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Staffordshire Oatcakes plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/staffordshire-oatcakes",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

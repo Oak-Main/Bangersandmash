@@ -1,0 +1,311 @@
+{
+  "id": "022",
+  "slug": "steak-ale-pie",
+  "status": "published",
+  "titleEn": "Steak & Ale Pie",
+  "titleRegional": "English Coaching Inns & Gastropub Dining Rooms · Victorian",
+  "pronunciationEn": "[stayk uhnd ayl py]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Pairs tough collagen-rich forequarter chuck slow-braised in dark English bitter with a shattering all-butter pastry roof.",
+  "spoSummary": "Gastropub Steak & Ale Pie braids marbled chuck blade slowly in dark low-IBU English bitter ale for 2 hours, chills the gelatinous stew completely for 30+ minutes so shortcrust pastry stays crisp, and rests baked wedges 10 minutes so thickened gravy holds neatly.",
+  "headnote": "Every honest British pub lives or dies on the crispness and richness of its Steak & Ale Pie—a dish built by pairing tough forequarter chuck blade collagen with slow low-hopped dark English bitter. Two structural physics rules distinguish authentic pub craftsmanship from soggy supermarket pies: first, simmer marbled 4 cm chuck chunks with English mustard and tomato purée in dark bitter/porter—never sharp grapefruit IPA hops that concentrate bitter—for 2 slow hours at 160 °C (320 °F); second, cool the finished ragout completely for at least 30 minutes (or overnight) before laying cold all-butter shortcrust pastry across the dish. Cold filling firms gelatin so pastry butter never melts raw inside steam before blazing 200 °C baking. Rest 10 minutes post-oven before cutting.",
+  "course": "toad-in-the-hole-bakes-and-pies",
+  "legacyCollection": "pies",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "English Coaching Inns & Gastropub Dining Rooms",
+  "era": "Victorian",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Pub-Icon",
+    "Day-Before-Fill"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Mustard",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 30,
+    "cookMinutes": 150,
+    "passiveMinutes": 40,
+    "restSummary": "30-minute chilled cooling on the braised beef-and-ale filling before lidding plus mandatory 10-minute post-bake pie rest.",
+    "totalMinutes": 220
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 180,
+      "fanCelsius": 160,
+      "fahrenheit": 350,
+      "gasMark": "Gas 4",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 900,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "lb",
+          "item": "Braising steak",
+          "prepNote": "cut into 4cm chunks",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Seasoned flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Onions",
+          "prepNote": "chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Carrots",
+          "prepNote": "chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 9,
+          "usUnit": "oz",
+          "item": "Chestnut mushrooms",
+          "prepNote": "halved",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 500,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "cups",
+          "item": "Dark ale (a bitter or porter)",
+          "prepNote": "",
+          "pantryKey": "malty-english-ale",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Beef stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Tomato purée",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "English mustard",
+          "prepNote": "",
+          "pantryKey": "english-mustard",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Bay leaf",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 320,
+          "metricUnit": "g",
+          "usQty": 11.5,
+          "usUnit": "oz",
+          "item": "Sheet all-butter shortcrust pastry",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Egg",
+          "prepNote": "beaten",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Chuck Maillard Sear & Bitter Ale Deglaze",
+      "instruction": "Toss dry chuck cubes neatly in seasoned flour and sear deep mahogany in hot beef dripping batches; transfer to casserole. Sweat onions, carrots, and halved chestnut mushrooms 8 min, add tomato purée and English mustard, then pour dark ale scraping every fond speck cleanly; add beef stock and bay.",
+      "timerMinutes": 25,
+      "sensoryCue": "Ale fizz lifts dark roasted crust from cast iron into thick aromatic gravy."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "2-Hr Slow Braise & Mandatory 30-Min Cool",
+      "instruction": "Cover tightly and braise at 160 °C / 320 °F (fan 140 °C, gas 3) for 2 hours until chuck tears cleanly with a blunt spoon. Lift casserole out and chill filling completely for 30+ minutes so gravy thickens firm.",
+      "timerMinutes": 150,
+      "sensoryCue": "Chilled stew settles thick and gleaming dark ruby-brown like warm gelatine."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Shortcrust Lid, Steam Vent & 10-Min Rest",
+      "instruction": "Spoon cold filling inside pie dish over central funnel if desired, drape chilled all-butter shortcrust sheet smoothly, trim, crimp, slash steam vent, and brush egg wash. Bake at 200 °C / 400 °F (fan 180 °C, gas 6) 30–35 minutes deep bronze gold; rest 10 min before slicing.",
+      "timerMinutes": 45,
+      "sensoryCue": "Crisp flaky buttery rim resists shattering cleanly over hot velvet beef ale gravy."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Pastry lid sags raw and pale grey underneath",
+      "rootCause": "Laid dough directly atop hot steaming beef filling.",
+      "immediateFix": "Always allow braised stew minimum 30 min cooling (overnight ideal) before closing pastry top."
+    },
+    {
+      "symptom": "Pie gravy tastes unexpectedly harsh and bitter",
+      "rootCause": "Cooked with heavily dry-hopped modern IPA beer instead of malty English brown/bitter ale.",
+      "immediateFix": "Whisk 1 tbsp dark brown sugar or redcurrant jelly smoothly into cooled ale base before baking."
+    },
+    {
+      "symptom": "Tough dry chewy beef cubes despite 2 hrs bake",
+      "rootCause": "Supermarket topside/round steak chosen rather than well-marbled forequarter chuck or shin.",
+      "immediateFix": "Continue braising covered 45 further minutes—collagen breaks slow under wet 160 °C heat."
+    }
+  ],
+  "chefTips": [
+    "A classic china pie funnel standing centre-dish vents steam straight upward cleanly while lifting pastry domes proud.",
+    "Serve generously next to silk riced Maris Piper mash and overnight marrowfat mushy peas."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "plateSystem": {
+    "anchorRole": "Slow-braised marbled chuck blade in dark English bitter ale gravy under crisp shortcrust.",
+    "mashSlug": "roast-potatoes",
+    "mashNote": "Silk-riced Maris Piper butter mash or twice-cooked pub chips to catch overflowing ale gravy.",
+    "gravySlug": "onion-gravy",
+    "gravyNote": "Self-saucing gelatinous chuck-and-ale ragout enriched by tomato purée & English mustard.",
+    "sideCutSlug": "mushy-peas",
+    "sideCutNote": "Chippy-style overnight marrowfat mushy peas or crisp buttered savoy greens.",
+    "combinedPrepOrder": [
+      "Braise chuck cubes in dark ale 2 hours and chill completely (ideally overnight).",
+      "Tip cold filling into deep dish, cover with cold shortcrust, vent centre, and glaze.",
+      "Bake 35 minutes at 200°C while simmering Maris Pipers for dry-steamed riced mash.",
+      "Rest pie 10 minutes on counter while whipping warm mash so wedge cuts cleanly hot."
+    ]
+  },
+  "butcherSpecKey": "sirloin-braising-skirt",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Chuck Blade Maillard & Bitter Ale Deglaze",
+      "tempC": 160,
+      "tempF": 320,
+      "textureCue": "4 cm marble-chuck cubes browned evenly before low-IBU dark bitter ale lifts pan fond.",
+      "imageAvif": "/images/process/steak-ale-pie-s1.avif",
+      "imageWebp": "/images/process/steak-ale-pie-s1.webp",
+      "alt": "Steak & Ale Pie Stage 1 (Chuck Blade Maillard & Bitter Ale Deglaze): 4 cm marble-chuck cubes browned evenly before low-IBU dark bitter ale lifts pan fond."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Mandatory Cold Filling Before Lidding",
+      "tempC": 12,
+      "tempF": 54,
+      "textureCue": "NEVER lay raw pastry over hot stew; fully chilled jelly-thick filling keeps shortcrust butter crisp.",
+      "imageAvif": "/images/process/steak-ale-pie-s2.avif",
+      "imageWebp": "/images/process/steak-ale-pie-s2.webp",
+      "alt": "Steak & Ale Pie Stage 2 (Mandatory Cold Filling Before Lidding): NEVER lay raw pastry over hot stew; fully chilled jelly-thick filling keeps shortcrust butter crisp."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Steam-Vented Glaze & 10-Min Pie Rest",
+      "tempC": 200,
+      "tempF": 400,
+      "textureCue": "Baked 35 min until mahogany gold, resting 10 full min so hot ale gravy settles without soaking mash.",
+      "imageAvif": "/images/process/steak-ale-pie-s3.avif",
+      "imageWebp": "/images/process/steak-ale-pie-s3.webp",
+      "alt": "Steak & Ale Pie Stage 3 (Steam-Vented Glaze & 10-Min Pie Rest): Baked 35 min until mahogany gold, resting 10 full min so hot ale gravy settles without soaking mash."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "bangers-and-mash",
+    "mushy-peas",
+    "roast-potatoes"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use marbled beef chuck roast (blade), Samuel Smith’s Nut Brown / Fuller’s London Pride / Guinness, and cold European-style 82% butter shortcrust.",
+    "structuralBreakers": "Never use American craft IPA beers or lean sirloin steak chunks (fibres turn chalky dry after long wet braising)."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/steak-ale-pie-16x9.avif",
+    "hero16x9Webp": "/images/recipes/steak-ale-pie-16x9.webp",
+    "card4x3": "/images/recipes/steak-ale-pie-4x3.avif",
+    "card4x3Webp": "/images/recipes/steak-ale-pie-4x3.webp",
+    "square1x1": "/images/recipes/steak-ale-pie-1x1.webp",
+    "ogCard": "/images/og/steak-ale-pie.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Steak & Ale Pie plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/steak-ale-pie",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

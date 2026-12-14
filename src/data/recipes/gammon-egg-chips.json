@@ -1,0 +1,219 @@
+{
+  "id": "038",
+  "slug": "gammon-egg-chips",
+  "status": "published",
+  "titleEn": "Gammon, Egg & Chips",
+  "titleRegional": "Post-War British Transport Cafés & Pub Grills · Post-war grill room",
+  "pronunciationEn": "[GAM-uhn eg uhn chips]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Classic post-war grillroom plate pairing dry-cured cured ham steak glazed in English mustard and demerara with twice-fried chips.",
+  "spoSummary": "Grillroom Gammon, Egg & Chips snips outer fat rind to stop curling, brushes steaks with spicy English mustard-demerara glaze before griddling 5 minutes per side to 75 °C (167 °F) while double-frying Maris Piper chips rested 10 minutes between 130 °C blanch and 190 °C crisp finish, resting steaks 5 minutes.",
+  "headnote": "Stepping straight out of post-war British transport cafés and coaching grill rooms, Gammon, Egg & Chips delivers sweet-savoury contrast when two common kitchen pitfalls are cleanly bypassed. First, dry-cured gammon collar steaks possess tough perimeter rind that shrinks brutally faster than central pink muscle on hot steel, bowing whole steaks skyward like saucers while raw centres steam lukewarm; making four crisp 1 cm perpendicular snips right through outer rind every 4 cm keeps steaks dead-flat in sizzling butter-mustard crust. Second, frying Maris Piper batons twice—6 minutes gentle pale blanch at 130 °C (265 °F), 10-minute steaming rack rest, and 4 minutes crisp crackle at 190 °C—yields proper chippy crunch alongside hot mustard-glazed steak rested 5 minutes under silky fried eggs.",
+  "course": "classic-bangers-and-regional-sausages",
+  "legacyCollection": "pub",
+  "region": "east-anglia-and-newmarket",
+  "countyOrigin": "Post-War British Transport Cafés & Pub Grills",
+  "era": "Post-war grill room",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Pub-Grill",
+    "UK FSA Verified"
+  ],
+  "allergens": [
+    "Eggs",
+    "Mustard"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "passiveMinutes": 15,
+    "restSummary": "10-minute chip resting drain between 130°C blanch and 190°C refry + 5-minute ham rest before landing eggs.",
+    "totalMinutes": 50
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Sausage & Pudding Core Target",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Confirm centre core reaches 75 °C (167 °F) for 30s (or 70 °C held 2 min); start bangers slow at 155 °C (310 °F) unpricked."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Gammon steaks (about 225g each)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Large eggs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 800,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "lb",
+          "item": "Potatoes",
+          "prepNote": "cut into chips",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Oil or dripping for frying",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "beef-dripping-suet",
+          "scalable": false
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "English mustard",
+          "prepNote": "",
+          "pantryKey": "english-mustard",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Brown sugar (for glazing)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Pineapple rings",
+          "prepNote": "optional",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 160,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Peas",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Snip Gammon Rind & 130°C Chip Blanch",
+      "instruction": "Slice Maris Piper chips chunky, soak cold 5 min, dry crisply, blanch 6 min at 130 °C (265 °F) soft and pale, then rest cooling 10 minutes on open tray. Meanwhile make 4 sharp scissor snips perpendicularly into outer gammon fat rind so steaks lie dead flat.",
+      "timerMinutes": 16,
+      "sensoryCue": "Pale blanched potato batons cool stiff slightly matte; steak lies utterly flat."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Mustard-Sugar Glaze & 75°C Steak Sear",
+      "instruction": "Stir English mustard and brown sugar smooth. Heat oiled heavy grill pan medium-high, sear steaks 4–5 minutes per side brushing mustard glaze last 2 minutes per face until burnished caramelised brown and internal pork core hits UK FSA 75 °C (167 °F); lift onto warm plates to rest 5 minutes.",
+      "timerMinutes": 15,
+      "sensoryCue": "Caramelised mustard crust shines deep amber without burning black."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "190°C Crisp Chips & Lacy-Edged Eggs",
+      "instruction": "Fry rested chips crisp 3–4 minutes at 190 °C (375 °F) golden brown while simultaneously sizzling two free-range eggs sunny-side up in butter. Drain chips, salt generously, land hot eggs across rested steaks, and plate beside steamed peas.",
+      "timerMinutes": 6,
+      "sensoryCue": "Shattering crisp chips meet salty cured caramel ham flooded with warm egg yolk."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Gammon bows arched high leaving pale steamed unbrowned centre",
+      "rootCause": "Forgot crisp perpendicular scissor snips along outer fat rind edge.",
+      "immediateFix": "Press meat edge swiftly with fish slice and immediately cut 4 clean vertical slits along fat collar."
+    },
+    {
+      "symptom": "Over-salty dry tough cured steak",
+      "rootCause": "Heavy dry-cure butcher steak fried continuously too fast over 12 minutes.",
+      "immediateFix": "Rinse cured slices briskly under cold water patting crisp dry first and pull strictly as core clears 75 °C."
+    },
+    {
+      "symptom": "Sugar mustard glaze chars bitter black tar early",
+      "rootCause": "Glazed raw steak before placing onto hot iron grill.",
+      "immediateFix": "Always brush sugary glaze over seared browned steak strictly during final 90s per face."
+    }
+  ],
+  "chefTips": [
+    "A charred half pineapple ring lightly griddled 90 seconds per face remains nostalgic 1980s pub orthodoxy—acid slices salty cure remarkably well.",
+    "Serve malt vinegar bottle directly alongside crispy chips."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": true,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "UK FSA Pork & Sausage Standard: probe sausage or pork core to >= 75 °C (167 °F) for 30s (or 70 °C / 2 min) with zero pink juices, then honour rest window.",
+    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+  },
+  "butcherSpecKey": "maris-piper-king-edward",
+  "pairedRecipeSlugs": [
+    "ham-egg-chips",
+    "honey-glazed-gammon",
+    "mushy-peas"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose raw thick-cut uncured/mild-cured ham steaks (2 cm thick uncooked pork leg slice) + Russet potatoes.",
+    "structuralBreakers": "Never boil thin 5 mm pre-cooked spiral breakfast ham slices—they shrivel leathery dry in 2 minutes."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/gammon-egg-chips-16x9.avif",
+    "hero16x9Webp": "/images/recipes/gammon-egg-chips-16x9.webp",
+    "card4x3": "/images/recipes/gammon-egg-chips-4x3.avif",
+    "card4x3Webp": "/images/recipes/gammon-egg-chips-4x3.webp",
+    "square1x1": "/images/recipes/gammon-egg-chips-1x1.webp",
+    "ogCard": "/images/og/gammon-egg-chips.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Gammon, Egg & Chips plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/gammon-egg-chips",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

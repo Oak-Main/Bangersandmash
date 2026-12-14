@@ -1,0 +1,198 @@
+{
+  "id": "058",
+  "slug": "watercress-soup",
+  "status": "published",
+  "titleEn": "Watercress Soup",
+  "titleRegional": "Hampshire & Dorset Chalk-Stream Beds · Victorian",
+  "pronunciationEn": "[WAW-tuh-kres soop]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Celebrates Victorian Alresford spring-fed watercress beds—blanched for barely 120 seconds so vivid chlorophyll green stays peppery and bright.",
+  "spoSummary": "Hampshire Watercress Soup sweats chopped onion softly in butter 8 minutes before simmering floury potato cubes 12 minutes in light stock, plunging vibrant fresh chalk-stream watercress cleanly inside strictly for 2 final simmering minutes before resting 5 minutes and liquidising brilliant spring green with single cream.",
+  "headnote": "Celebrating crisp mineral beds fed continuously by clean chalk springs around Alresford in Hampshire since the nineteenth century, lively green Watercress Soup showcases chlorophyll timing science in thirty short minutes. Simmering onion gently in butter and boiling floury diced potatoes 12 full minutes first creates the full starchy base BEFORE green herbs even leave your basket—allowing peppery crisp leaves and juicy stems of washed Hampshire watercress to hit simmering broth for strictly 120 seconds just as heat turns off. Over-boiling watercress longer than 3 minutes ruptures delicate plant vacuoles releasing brown organic acids that kill luminous emerald chlorophyll instantly into drab army grey. Cooling 5 brief minutes before fast stick-blending and gently swirling single cream retains radiant green spring sparkle.",
+  "course": "pub-sides-peas-and-pickles",
+  "legacyCollection": "soups",
+  "region": "west-country-and-gloucester",
+  "countyOrigin": "Hampshire & Dorset Chalk-Stream Beds",
+  "era": "Victorian",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian Option",
+    "35-Minute",
+    "Spring-Green"
+  ],
+  "allergens": [
+    "Dairy"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "passiveMinutes": 5,
+    "restSummary": "5-minute partial cool before liquidising delicate watercress chlorophyll clean green.",
+    "totalMinutes": 35
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "300 ml generous ladle",
+    "portionSizeUs": "1 1/4 cups ladle",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 2,
+          "metricUnit": "bunches",
+          "usQty": 2,
+          "usUnit": "bunches",
+          "item": "Watercress (about 200g)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Onion",
+          "prepNote": "chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 9,
+          "usUnit": "oz",
+          "item": "Potato",
+          "prepNote": "diced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 25,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "tbsp",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 900,
+          "metricUnit": "ml",
+          "usQty": 3.75,
+          "usUnit": "cups",
+          "item": "Vegetable or light chicken stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "ml",
+          "usQty": 0.5,
+          "usUnit": "cup",
+          "item": "Single cream",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Soft Onion Sweat & Potato Starch Base",
+      "instruction": "Melt salted butter cleanly in deep saucepan over medium-low heat; sweat finely chopped onion 8 minutes until sweet glossy without colouring brown. Tip peeled diced floury potato and light vegetable or chicken stock in, simmering uncovered 12 minutes until potato dice mash completely easily.",
+      "timerMinutes": 20,
+      "sensoryCue": "Tender melting potatoes cloud hot simmering pale broth lightly."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Strict 2-Min Emerald Watercress Flash",
+      "instruction": "Reserve a few pretty delicate watercress leaf tips for garnish; throw remaining stems and leaves straight into boiling potato broth pushing down quickly and simmering strictly 2 minutes until barely wilted bright emerald green. Pull immediately off flame resting 5 minutes.",
+      "timerMinutes": 7,
+      "sensoryCue": "Intense fresh mustard-pepper spring aroma bursts up vivid green."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "High-Speed Blend & Single Cream Swirl",
+      "instruction": "Liquidise swiftly until glass-smooth brilliant jade green (cool 2 min if pouring inside vented blender lid). Gently fold cold single cream cleanly leaving glossy light sheen, season assertively salt and black pepper, ladle piping hot, and float reserved raw watercress tops.",
+      "timerMinutes": 5,
+      "sensoryCue": "Luminous vivid bright green velvet soup sparkles cleanly against ivory cream ribbons."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Muddy brown olive-green dishwater tint instead of spring bright green",
+      "rootCause": "Boiled crisp delicate watercress together with potatoes from cold minute one for 20 minutes.",
+      "immediateFix": "Always cook starch potatoes first completely tender, then blanch washed watercress strictly 2 minutes max at finish."
+    },
+    {
+      "symptom": "Stringy fibrous stems tangling round spoon blade",
+      "rootCause": "Left coarse thick old woody stalks un-blended after sluggish stick pulse.",
+      "immediateFix": "Blitz thoroughly inside high-speed jug blender or strain neatly quickly via wide coarse sieve."
+    },
+    {
+      "symptom": "Flat grassy pond-water taste lacking peppery kick",
+      "rootCause": "Bought limp faded greenhouse bag sprouts missing real mustard oil punch.",
+      "immediateFix": "Pair fresh chalk-stream bunches with crisp dash lemon squeeze or pinch white cayenne brightening spice cleanly."
+    }
+  ],
+  "chefTips": [
+    "Plunging raw watercress straight into hot soup right before pouring over an ice-bath bowl yields astonishing electric chilled summer green too.",
+    "Serve piping hot crowned cleanly with poached eggs or crumbly salty goat-curd croutons."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "leek-potato-soup",
+    "cream-mushroom-soup",
+    "scones-clotted-cream"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Seek fresh crisp living/bunched watercress bundles (with crisp stems still attached) or blend 75% watercress + 25% wild arugula/rocket for pepper snap.",
+    "structuralBreakers": "Never substitute soggy boiled spinach alone (chalky metallic taste) or frozen cooked greens."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/watercress-soup-16x9.avif",
+    "hero16x9Webp": "/images/recipes/watercress-soup-16x9.webp",
+    "card4x3": "/images/recipes/watercress-soup-4x3.avif",
+    "card4x3Webp": "/images/recipes/watercress-soup-4x3.webp",
+    "square1x1": "/images/recipes/watercress-soup-1x1.webp",
+    "ogCard": "/images/og/watercress-soup.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Watercress Soup plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/watercress-soup",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

@@ -1,0 +1,340 @@
+{
+  "id": "035",
+  "slug": "chicken-tikka-masala",
+  "status": "published",
+  "titleEn": "Chicken Tikka Masala",
+  "titleRegional": "Glasgow & British-Asian Curry Houses · 1970s curry house",
+  "pronunciationEn": "[CHIK-in TIK-uh muh-SAH-luh]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Celebrated British-Asian restaurant creation credited to 1970s Glasgow kitchens smoothing charred tandoori chicken thighs into spiced tomato cream.",
+  "spoSummary": "Britain’s iconic Glasgow curry-house Chicken Tikka Masala marinates boneless chicken thighs in tangy lemon-yogurt tandoori spices for 2+ hours, chars them under fierce 240 °C grill heat until probing >= 74 °C (165 °F), and folds resting juices into velvety butter-tomato cream scented with dried kasuri methi.",
+  "headnote": "Adopted proudly into modern British pub and high-street dining since 1970s Glasgow kitchens smoothly transformed charred tandoori skewers into creamy orange sauce, authentic Chicken Tikka Masala relies on bone-free dark thighs plus smoky dried fenugreek leaf finish rather than sugary ketchup. Marinating thighs inside thick salted Greek yogurt, lemon juice, and warm tandoori spices across a mandatory 2-hour chill relaxes protein fibres so edges blister crisp mahogany black under blazing 240 °C (465 °F) overhead grill elements until internal thickest thighs hit UK FSA safe 74 °C (165 °F). Meanwhile tempering soft buttered onions 15 minutes before grinding ginger, garlic, tomato passata, and garam masala into velvet smoothness—scented finally with crumbled kasuri methi and cream—creates balanced smoky depth eaten happily beside basmati and naan.",
+  "course": "onion-gravies-ale-jus-and-liquor",
+  "legacyCollection": "pub",
+  "region": "scotland-and-borders",
+  "countyOrigin": "Glasgow & British-Asian Curry Houses (1970s)",
+  "era": "1970s curry house",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Flagship",
+    "UK FSA Verified",
+    "Gluten-Free"
+  ],
+  "allergens": [
+    "Dairy"
+  ],
+  "timings": {
+    "prepMinutes": 30,
+    "cookMinutes": 40,
+    "passiveMinutes": 120,
+    "restSummary": "Minimum 120-minute (up to overnight) lemon-yogurt spice marinade tenderising chicken thighs before grilling to 74°C (165°F) core.",
+    "totalMinutes": 190
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Poultry Safety Target",
+      "celsius": 74,
+      "fahrenheit": 165,
+      "note": "Confirm deepest poultry muscle clear of bone reaches 74 °C (165 °F) before resting."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Tikka",
+      "items": [
+        {
+          "metricQty": 700,
+          "metricUnit": "g",
+          "usQty": 1.5,
+          "usUnit": "lb",
+          "item": "Chicken thighs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.25,
+          "usUnit": "oz",
+          "item": "Greek yogurt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Tandoori masala",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 0.5,
+          "metricUnit": "whole",
+          "usQty": 0.5,
+          "usUnit": "whole",
+          "item": "Lemon",
+          "prepNote": "Fresh juice",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Sauce",
+      "items": [
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Onions",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "whole",
+          "usQty": 4,
+          "usUnit": "whole",
+          "item": "Garlic cloves",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 20,
+          "metricUnit": "g",
+          "usQty": 0.75,
+          "usUnit": "oz",
+          "item": "Ginger",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Butter and 1 tbsp oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Tomato purée",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Garam masala",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Each cumin",
+          "prepNote": "coriander, smoked paprika",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14,
+          "usUnit": "oz",
+          "item": "Passata",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Double cream",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Fenugreek leaves if you can find them",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 160,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Basmati rice and naan",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "2-Hr Lemon Yogurt Marinade & 240°C Char",
+      "instruction": "Toss cut boneless chicken thighs thoroughly in Greek yogurt, lemon juice, and tandoori masala; cover and marinate chilled minimum 2 hours (or overnight). Set skewers/racks cleanly beneath blistering 240 °C / 465 °F grill for 12–15 minutes turning once until deeply charred at edges and thickest thighs verify >= 74 °C (165 °F) internal core. Rest warm.",
+      "timerMinutes": 135,
+      "sensoryCue": "Dark blackened spice blisters contrast crisp against tender succulent thigh meat."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "15-Min Butter Onion Base & Brick-Red Masala",
+      "instruction": "Melt salted butter and neutral oil over medium-low heat, softening thinly sliced onions gently 15 minutes until deep light amber. Add crushed garlic, grated ginger, cumin, coriander, smoked paprika, and garam masala stirring 2 minutes fragrant, then simmer tomato purée and passata 10 minutes into dense glossy paste.",
+      "timerMinutes": 25,
+      "sensoryCue": "Oil droplets glisten brick-red around thick intensely fragrant spice purée."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Velvet Cream Emulsion & Kasuri Finish",
+      "instruction": "Blend hot tomato onion sauce silk-smooth, return cleanly to low simmer pan, stir in double cream, pinch sugar, and rubbed dried fenugreek leaves (kasuri methi) 5 min, then fold rested charred tikka chicken and plate juices 5 further minutes.",
+      "timerMinutes": 10,
+      "sensoryCue": "Glossy flame-amber masala clings velvet round juicy charred poultry."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Dry tough white meat fibres chewing stringy",
+      "rootCause": "Swapped boneless chicken breasts for thighs and blasted 25 minutes.",
+      "immediateFix": "Stick strictly to rich thigh meat and stop grill the moment meat probes 74 °C."
+    },
+    {
+      "symptom": "Sauce tastes thin acidic pizza-marinara rather than curry house lush",
+      "rootCause": "Rushed raw onion sweat under 5 min and omitted smoky dried fenugreek leaf finish.",
+      "immediateFix": "Sweat onions patiently full 15 min golden and finish sauce with pinched dry kasuri methi + butter knob."
+    },
+    {
+      "symptom": "Yogurt sauce splits into grainy pale curds",
+      "rootCause": "Boiled cold creamy mixture wildly on high burner.",
+      "immediateFix": "Drop burner straight down to low simmer and whisk 1 tbsp warm butter gently off-flame."
+    }
+  ],
+  "chefTips": [
+    "A classic restaurant dhungar (smoking a drop of ghee over lit natural charcoal briefly under closed lid) adds unmistakable tandoor depth.",
+    "Always pour resting meat platter juices directly into the simmering masala pot."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": true,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "UK FSA & food-safety standard: probe thickest poultry muscle away from bone to >= 74 °C (165 °F) / 75 °C prior to resting and serving.",
+    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+  },
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "2-Hr Acidic Yogurt-Tandoori Tenderise",
+      "tempC": 4,
+      "tempF": 39,
+      "textureCue": "Lactic acid and lemon relax thigh proteins evenly so spices penetrate prior to fierce high-heat grilling.",
+      "imageAvif": "/images/process/chicken-tikka-masala-s1.avif",
+      "imageWebp": "/images/process/chicken-tikka-masala-s1.webp",
+      "alt": "Chicken Tikka Masala Stage 1 (2-Hr Acidic Yogurt-Tandoori Tenderise): Lactic acid and lemon relax thigh proteins evenly so spices penetrate prior to fierce high-heat grilling."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "240°C Blistered Char & 74°C Core Verify",
+      "tempC": 240,
+      "tempF": 465,
+      "textureCue": "Grill thighs 14 min for authentic dark edge char while probing thickest muscle reaches at least 74°C.",
+      "imageAvif": "/images/process/chicken-tikka-masala-s2.avif",
+      "imageWebp": "/images/process/chicken-tikka-masala-s2.webp",
+      "alt": "Chicken Tikka Masala Stage 2 (240°C Blistered Char & 74°C Core Verify): Grill thighs 14 min for authentic dark edge char while probing thickest muscle reaches at least 74°C."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Brick-Red Spiced Passata & Kasuri Simmer",
+      "tempC": 92,
+      "tempF": 198,
+      "textureCue": "Blend butter-softened onion masala silk smooth before folding cream, dried fenugreek, and rested meat.",
+      "imageAvif": "/images/process/chicken-tikka-masala-s3.avif",
+      "imageWebp": "/images/process/chicken-tikka-masala-s3.webp",
+      "alt": "Chicken Tikka Masala Stage 3 (Brick-Red Spiced Passata & Kasuri Simmer): Blend butter-softened onion masala silk smooth before folding cream, dried fenugreek, and rested meat."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "mulligatawny",
+    "kedgeree",
+    "bread-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use boneless skinless chicken thighs, full-fat Greek yogurt, plain strained tomato passata, and Indian grocery dried kasuri methi leaves.",
+    "structuralBreakers": "Never substitute bottled sweet Thai chili/ketchup tomato mixes or low-fat watery dairy substitutes."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/chicken-tikka-masala-16x9.avif",
+    "hero16x9Webp": "/images/recipes/chicken-tikka-masala-16x9.webp",
+    "card4x3": "/images/recipes/chicken-tikka-masala-4x3.avif",
+    "card4x3Webp": "/images/recipes/chicken-tikka-masala-4x3.webp",
+    "square1x1": "/images/recipes/chicken-tikka-masala-1x1.webp",
+    "ogCard": "/images/og/chicken-tikka-masala.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Chicken Tikka Masala plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/chicken-tikka-masala",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

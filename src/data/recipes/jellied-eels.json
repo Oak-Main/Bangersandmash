@@ -1,0 +1,218 @@
+{
+  "id": "048",
+  "slug": "jellied-eels",
+  "status": "published",
+  "titleEn": "Jellied Eels",
+  "titleRegional": "Lower Thames & East End Pie-and-Mash Counters · Georgian",
+  "pronunciationEn": "[JEL-eed eelz]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Centuries-old working-class Thames food harvested right off London wharves, where natural eel collagen sets poached cuts into tart broth jelly.",
+  "spoSummary": "Authentic East End Jellied Eels simmers skinned Thames-style eel cuts gently 15 minutes inside spiced onion-clove-vinegar fish broth, ladles tender white chunks into bowls beneath reduced collagen liquor (boosted gently with leaf gelatine if needed), and chills 8 hours overnight until softly shimmering before serving cold under malt vinegar.",
+  "headnote": "Enduring across centuries of East London wharfside pie-and-mash culture right back to Tudor Thames eels feeding packed working quarters, true Jellied Eels celebrate intense mineral simplicity and crisp vinegar cutting natural marine fat. Because eel bones and thick skins teem uniquely with natural gelatin collagen, simmering fresh skinned chunks very gently for barely 12–15 minutes inside salted onion, clove, bay, and crisp white wine vinegar extracts velvety broth strong enough to quiver cool overnight into translucent clear savoury aspic. Modern trimmed eels frequently need two extra bloomed gelatine leaves supporting soft set cleanly without turning rubbery jelly bricks. Enforce an unbroken 8-hour refrigerator chill overnight so chilled white chunks flake gracefully off central bones beneath snowy white pepper and chilli vinegar.",
+  "course": "pub-sides-peas-and-pickles",
+  "legacyCollection": "seafood",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "Lower Thames & East End Pie-and-Mash Counters",
+  "era": "Georgian",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Make-Ahead",
+    "East-End-Heritage"
+  ],
+  "allergens": [
+    "Fish",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 20,
+    "cookMinutes": 20,
+    "passiveMinutes": 480,
+    "restSummary": "Overnight 8-hour refrigerator chill until natural spiced fish stock sets around eel bones into clean jelly.",
+    "totalMinutes": 520
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 800,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "lb",
+          "item": "Fresh eels",
+          "prepNote": "skinned and cut into 5cm pieces",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 600,
+          "metricUnit": "ml",
+          "usQty": 2.5,
+          "usUnit": "cups",
+          "item": "Fish stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Onion",
+          "prepNote": "studded with 2 cloves",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Bay leaf",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "White wine vinegar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Squeeze of lemon",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "leaves",
+          "usQty": 2,
+          "usUnit": "leaves",
+          "item": "Gelatine (if the natural jelly needs help)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Malt vinegar",
+          "prepNote": "white pepper and chilli vinegar, to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Spiced Vinegar Stock & Gentle 15-Min Poach",
+      "instruction": "Simmer clean fish stock or water gently 10 minutes with onion studded whole cloves, bay leaf, white wine vinegar, and squeeze lemon. Lower cut 5 cm skinned fresh eel chunks softly inside bare-simmering broth for 12–15 minutes only until pale tender flesh yields gently at backbone edge.",
+      "timerMinutes": 25,
+      "sensoryCue": "Clean spiced stock smells brisk vinegary aromatic while eel fins turn milky white."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Broth Reduction & Optional Gelatine Insurance",
+      "instruction": "Lift tender warm eel cuts gently into deep earthenware or glass serving bowls. Strain stock cleanly, boil down lightly for richness tasting assertively salted and lightly tart; if unsure of natural eel collagen strength, whisk two cold-water-bloomed gelatine leaves off heat until clear dissolved.",
+      "timerMinutes": 10,
+      "sensoryCue": "Clear glossy amber-pale seasoned liquor coats spoon cleanly."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Overnight 8-Hr Chill & East End Table Vinegar",
+      "instruction": "Pour warm seasoned broth softly right over arranged eel pieces completely submerging bones; cool room temp before refrigerating undisturbed 8 hours overnight until softly wobbly set. Serve stone-cold flooded with barley malt vinegar, East End fiery chilli vinegar, and fine white pepper.",
+      "timerMinutes": 480,
+      "sensoryCue": "Translucent quivering cool broth melts softly cleanly off silky cold eel flakes."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Broth stays watery runny soup next morning with zero wobble",
+      "rootCause": "Eels arrived ultra-cleaned trimmed of spine/fins or cooked too fast without leaf gelatine backup.",
+      "immediateFix": "Briefly warm liquid off fish, whisk in 2 bloomed gelatine leaves clean, pour back and chill 4 hours."
+    },
+    {
+      "symptom": "Rock-solid rubber gelatine cube slicing like elastic candy",
+      "rootCause": "Added far too much powdered/packet gelatine.",
+      "immediateFix": "Traditional aspic must \"tremble softly\" lightly just holding spoon shape (~2 leaves per 600 ml broth max)."
+    },
+    {
+      "symptom": "Eel flesh shreds dry tough cotton off spine",
+      "rootCause": "Violently boiled pieces 35 minutes disintegrating skin.",
+      "immediateFix": "Hold poached pot barely below rolling boil 12–15 min checking gentle flank pull cleanly."
+    }
+  ],
+  "chefTips": [
+    "Traditional East London counters serve jellied eels exclusively ice-cold with fiery red chilli-infused malt vinegar.",
+    "Hold central eel backbone cleanly between clean thumb and forefinger stripping tender white meat side-to-side effortlessly."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Keep fresh fish/shellfish chilled <= 4 °C prior to cooking or shucking; serve dressed shellfish immediately over ice and verify cooked reheated fish reaches >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "pie-and-mash",
+    "oysters-shallot-vinegar",
+    "potted-shrimps"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Order sustainably caught wild live/fresh European/American silver river eels from specialist coastal fishmongers.",
+    "structuralBreakers": "Never substitute unagi smoked sweetened Japanese eel—completely wrong cuisine and sweet sticky glaze ruins clean East End jellied brine."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/jellied-eels-16x9.avif",
+    "hero16x9Webp": "/images/recipes/jellied-eels-16x9.webp",
+    "card4x3": "/images/recipes/jellied-eels-4x3.avif",
+    "card4x3Webp": "/images/recipes/jellied-eels-4x3.webp",
+    "square1x1": "/images/recipes/jellied-eels-1x1.webp",
+    "ogCard": "/images/og/jellied-eels.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Jellied Eels plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/jellied-eels",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

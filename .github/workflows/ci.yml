@@ -13,18 +13,15 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  worker-safety:
-    runs-on: ubuntu-latest
+  build-and-safety:
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      # Gates worker/test.mjs, which carries the pierced lamb roast
-      # food-safety checks added in PR #11 alongside the existing Worker
-      # route, security-header and Recipe JSON-LD checks.
-      # The worker package has no dependencies and no lockfile, so no
-      # install step is required.
-      - name: Worker route and food-safety tests
-        run: npm test --prefix worker
+      - name: Install dependencies cleanly cross-platform
+        run: npm install --no-audit --no-fund
+      - name: Run full Gate 1-3 build, UK FSA & Worker tests, and AEO lint
+        run: npm run check

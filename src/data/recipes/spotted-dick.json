@@ -1,0 +1,255 @@
+{
+  "id": "082",
+  "slug": "spotted-dick",
+  "status": "published",
+  "titleEn": "Spotted Dick with Custard",
+  "titleRegional": "Victorian Naval & Nursery Repertoire · Victorian",
+  "pronunciationEn": "[SPOT-id dik]",
+  "speechLang": "en-GB",
+  "etymologyNote": "First recorded in Alexis Soyer’s 1849 cookbook—\"dick\" comes from 19th-century dialect for \"pudding\" or \"dough\" studded with black currants.",
+  "spoSummary": "Steamed Suet Spotted Dick combines self-raising flour, dry shredded beef kidney suet, caster sugar, black Zante currants, and bright lemon zest with whole milk into pillowy dough shaped loosely inside pleated buttered foil wrapped string-tight, steaming continuously 90 minutes until fluffy light and resting 5 minutes prior to cutting chunky slices flooded under vanilla custard.",
+  "headnote": "Recorded faithfully inside Alexis Soyer’s 1849 London recipe collection (\"dick\" borrowing crisp regional English dialect for boiled flour \"dough\"), timeless Spotted Dick shows why dry shredded kidney suet pastry cannot be replicated cleanly with butter. Because tiny hard rice-grain suet pellets coated in flour remain solid until prolonged boiling water steam strikes past 75 °C, dough expands upward delicately round sweet tart black currants and bright lemon zest creating airy tender sponge lightness instead of slumped greasy flour cake. Crucially, folding wide expansion pleats lengthwise down buttered foil wrappers leaves plenty of breathing slack inside bubbling pots across 90 unbroken minutes before a brief 5-minute unwrapping pause lands sliced rounds buried generously inside warm custard.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "desserts",
+  "region": "lincolnshire-and-midlands",
+  "countyOrigin": "Victorian Naval & Nursery Repertoire (1849)",
+  "era": "Victorian",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Heritage-Steamed",
+    "Winter-Warmer"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 20,
+    "cookMinutes": 90,
+    "passiveMinutes": 5,
+    "restSummary": "5-minute counter unwind before unwrapping pleated foil log and pouring hot vanilla egg custard.",
+    "totalMinutes": 115
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 6,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "cups",
+          "item": "Self-raising flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 125,
+          "metricUnit": "g",
+          "usQty": 4.5,
+          "usUnit": "oz",
+          "item": "Shredded suet",
+          "prepNote": "",
+          "pantryKey": "beef-dripping-suet",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 0.5,
+          "usUnit": "cup",
+          "item": "Caster sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.25,
+          "usUnit": "oz",
+          "item": "Currants",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Lemon",
+          "prepNote": "Finely grated zest",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "tsp",
+          "item": "Salt",
+          "prepNote": "Pinch",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Proper custard",
+      "items": [
+        {
+          "metricQty": 500,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "cups",
+          "item": "Milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "whole",
+          "usQty": 4,
+          "usUnit": "whole",
+          "item": "Yolks",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Vanilla",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Suet Currant Dough & Pleated Foil Parcel",
+      "instruction": "Toss self-raising flour cleanly with dry shredded beef suet, fine caster sugar, crisp Zante black currants, finely grated lemon zest, and flaky salt pinch. Pour whole milk gradually binding gently with table knife into soft cohesive non-sticky dough shaped gently into plump neat cylinder log. Lay large double sheet parchment topped foil brushed generously with butter; fold sharp central lengthwise pleat up middle allowing massive steam swell, twist parcel ends airtight leaving expansion clearance neatly.",
+      "timerMinutes": 20,
+      "sensoryCue": "Plump speckled dough log sits comfortable cleanly inside slack pleated metal cradle."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "90-Min Steady Water-Bath Steam",
+      "instruction": "Rest foil-wrapped log gently onto saucer or trivet inside big lidded steamer pot above 3 cm continuously simmering water (check hourly topping off with fresh boiling kettle water!). Steam tightly covered 1 hour 30 minutes until sprung plump light firm to gentle knuckle tap.",
+      "timerMinutes": 90,
+      "sensoryCue": "Parcel swells tightly against foil pleat filling room with tart citrus-currant aroma."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Vanilla Custard & 5-Min Unwrap Rest",
+      "instruction": "Meanwhile scald whole milk gently nearly boiling, whisk smoothly over egg yolks, caster sugar, and vanilla seed returning to lowest heat gently stirring continuously with wooden spoon until silky thickening cleanly across spoon back (never boil curdle!). Pull steamed pudding off heat resting 5 minutes calm before opening hot foil cleanly to slice chunky rounds submerged deep inside custard.",
+      "timerMinutes": 12,
+      "sensoryCue": "Tender airy pale currant sponge floats rich under satin vanilla custard."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Collapsed soggy dense grey suet brick soaked greasy flat",
+      "rootCause": "Swapped genuine shredded kidney suet cleanly with melted cold salted butter.",
+      "immediateFix": "Always bake boiled puddings exclusively with dry shredded cold beef kidney suet (or vegetable suet equivalent abroad)."
+    },
+    {
+      "symptom": "Pudding bursts foil seams turning soggy split dough in pot",
+      "rootCause": "Wrapped shiny foil tightly flush around cylinder skipping wide vertical expansion fold pleat.",
+      "immediateFix": "Always tuck crisp 3 cm standing fold crease straight along baking parchment+foil back leaving swell room cleanly."
+    },
+    {
+      "symptom": "Scrambled lumpy grainy egg curds inside warm custard",
+      "rootCause": "Boiled egg yolks rapidly on roaring stove heat after scalding milk.",
+      "immediateFix": "Stir gently continuously over strictly bare lowest flame removing instant it coats wooden spoon cleanly."
+    }
+  ],
+  "chefTips": [
+    "A classic traditional bakery trick brushes melted golden syrup generously inside buttered ceramic pudding bowl steaming upright cleanly instead of slicing rolled logs.",
+    "Reheat chilled leftover steamed slices crisp cleanly wrapped inside foil 15 minutes over boiling kettle pot."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "beef-dripping-roasting",
+  "pairedRecipeSlugs": [
+    "jam-roly-poly",
+    "sticky-toffee-pudding",
+    "rice-pudding"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Order genuine dry shredded Atora suet (beef or vegetarian dry-pellet vegetable suet) alongside small dried Zante currants and natural whole vanilla.",
+    "structuralBreakers": "Never bake wet oil margarine or sweet butter blocks attempting traditional English boiled suet light crust."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/spotted-dick-16x9.avif",
+    "hero16x9Webp": "/images/recipes/spotted-dick-16x9.webp",
+    "card4x3": "/images/recipes/spotted-dick-4x3.avif",
+    "card4x3Webp": "/images/recipes/spotted-dick-4x3.webp",
+    "square1x1": "/images/recipes/spotted-dick-1x1.webp",
+    "ogCard": "/images/og/spotted-dick.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Spotted Dick with Custard plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/spotted-dick",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

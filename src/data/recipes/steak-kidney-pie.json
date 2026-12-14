@@ -1,0 +1,251 @@
+{
+  "id": "023",
+  "slug": "steak-kidney-pie",
+  "status": "published",
+  "titleEn": "Steak & Kidney Pie",
+  "titleRegional": "Victorian London Chop-Houses · Victorian",
+  "pronunciationEn": "[stayk uhnd KID-nee py]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Victorian chop-house classic binding gelatinous ox kidney and marbled chuck inside stout gravy beneath a pie-funnel supported puff lid.",
+  "spoSummary": "Victorian chop-house Steak & Kidney Pie browns beef chuck and trimmed cubed ox kidney hard in dripping, braises gently in stout and Worcestershire for 110 minutes until chilling firm, and bakes under egg-glazed puff pastry before a 10-minute rest.",
+  "headnote": "From Dickensian Fleet Street chop-houses to classic English club tables, Steak & Kidney Pie relies on marrying deep beef collagen with mineral richness of trimmed ox or lamb kidney simmered slowly inside stout gravy. Trimming white tough fibrous cores neatly out of fresh kidney ensures tender juicy chunks free of chewy veins, while browning meat pieces dry-dusted with seasoned flour builds thick mahogany fond prior to adding dry stout, Worcestershire, mustard powder, and hot stock. After slow 160 °C (320 °F) braising yields tender rich meat, probe to confirm cooked meat core >= 70 °C held 2 min on kidney pieces, then cool the rich stew 25+ minutes before resting butter puff pastry across a supportive pie funnel. Allow a calm 10-minute stand post-oven.",
+  "course": "toad-in-the-hole-bakes-and-pies",
+  "legacyCollection": "pies",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "Victorian London Chop-Houses",
+  "era": "Victorian",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Make-Ahead-Fill",
+    "UK FSA Verified"
+  ],
+  "allergens": [
+    "Gluten",
+    "Eggs",
+    "Mustard",
+    "Fish",
+    "Sulphites",
+    "Offal (Consume Cooked >= 70 °C/2 min)"
+  ],
+  "timings": {
+    "prepMinutes": 30,
+    "cookMinutes": 150,
+    "passiveMinutes": 35,
+    "restSummary": "25-minute filling chill before laying puff pastry plus 10-minute stand after oven pull.",
+    "totalMinutes": 215
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 180,
+      "fanCelsius": 160,
+      "fahrenheit": 350,
+      "gasMark": "Gas 4",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    },
+    {
+      "label": "UK FSA Safe Offal & Liver Core Hold",
+      "celsius": 70,
+      "fahrenheit": 158,
+      "note": "Verify thickest core holds at least 70 °C (158 °F) for 2 full minutes using a clean food thermometer."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 700,
+          "metricUnit": "g",
+          "usQty": 1.5,
+          "usUnit": "lb",
+          "item": "Braising steak",
+          "prepNote": "cubed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 9,
+          "usUnit": "oz",
+          "item": "Ox or lamb’s kidneys",
+          "prepNote": "trimmed and cubed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Onions",
+          "prepNote": "chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Seasoned flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 400,
+          "metricUnit": "ml",
+          "usQty": 1.75,
+          "usUnit": "cups",
+          "item": "Beef stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Stout",
+          "prepNote": "",
+          "pantryKey": "malty-english-ale",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Worcestershire sauce",
+          "prepNote": "",
+          "pantryKey": "worcestershire-mushroom",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Mustard powder",
+          "prepNote": "",
+          "pantryKey": "english-mustard",
+          "scalable": true
+        },
+        {
+          "metricQty": 225,
+          "metricUnit": "g",
+          "usQty": 8,
+          "usUnit": "oz",
+          "item": "Puff or shortcrust pastry",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Egg",
+          "prepNote": "beaten",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Core Trim, Dripping Sear & Stout Braise",
+      "instruction": "Snip tough pale cores out of diced kidneys and dry cleanly with paper; toss alongside chuck cubes in seasoned flour and brown deeply in hot dripping batches. Soften chopped onions, return meat with stout, stock, Worcestershire, and dry mustard; braise covered at 160 °C / 320 °F for 1 hr 45 min.",
+      "timerMinutes": 120,
+      "sensoryCue": "Kidney cuts probe >70 °C for 2+ min while thick gravy smells roasted malt-beef."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "25-Min Filling Chill & Funnel Lid",
+      "instruction": "Set simmered stew cool for 25+ minutes until steaming stops and gravy thickens. Load cold stew neatly around central pie funnel inside deep pie dish, top with cold puff pastry sheet, crimp neatly, cut small steam hole, and glaze richly with egg.",
+      "timerMinutes": 30,
+      "sensoryCue": "Chilled stew stays smooth solid beneath crisp cool pastry lid."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "200°C Crisp Golden Rise & 10-Min Rest",
+      "instruction": "Bake cleanly at 200 °C / 400 °F (fan 180 °C, gas 6) for 30–35 minutes until puff towers amber bronze and bubbling gravy smells peppery; rest 10 min on board before serving with mash and peas.",
+      "timerMinutes": 40,
+      "sensoryCue": "Shining flaky laminated layers stay buoyant atop hot thick dark peppered filling."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Strong harsh ammoniac flavour inside baked pie",
+      "rootCause": "Stale un-trimmed beef kidney core left attached instead of briskly trimmed fresh offal.",
+      "immediateFix": "Always buy vibrant deep red kidney same day, snip out all central white ducts, and rinse in salted water then pat dry."
+    },
+    {
+      "symptom": "Pastry collapses soggy inside flat gravy bowl",
+      "rootCause": "Puff lid sealed straight onto hot steaming filling without central pie funnel support.",
+      "immediateFix": "Always allow 25+ min cooling + insert upturned heatproof espresso cup or pie funnel in centre."
+    },
+    {
+      "symptom": "Dry chalky tough kidney cubes",
+      "rootCause": "Over-boiled dry after pastry closed at excess 220 °C.",
+      "immediateFix": "Chop kidney smaller (~1.5 cm) so tenderising braise suspends evenly through gelatinous beef stock."
+    }
+  ],
+  "chefTips": [
+    "Lamb kidneys deliver noticeably sweeter, milder richness if cooking for diners hesitant about traditional ox kidney.",
+    "Serve hot with plain salted steamed Savoy cabbage and buttery riced potatoes."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": true,
+    "requiresOffalTemp": true,
+    "requiresRestWindow": true,
+    "coreTempRule": "Braised ox/lamb kidney fillings must be held at or above 70 °C (158 °F) for 2 minutes (standard 90+ min braise passes this easily) prior to cooling cleanly under cold pie lids.",
+    "storageAndReheatRule": "Refrigerate cooled pies below 4 °C within 90 min; reheat whole wedges piping hot >= 75 °C inside 200 °C oven."
+  },
+  "butcherSpecKey": "sirloin-braising-skirt",
+  "pairedRecipeSlugs": [
+    "steak-ale-pie",
+    "steak-kidney-pudding",
+    "roast-potatoes"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Ask specialty European/ethnic butchers for fresh grass-fed veal, lamb, or young beef kidney alongside marbled chuck and Guinness stout.",
+    "structuralBreakers": "Never drop frozen watery kidney un-trimmed straight into cold gravy—strong odour ruins the stock."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/steak-kidney-pie-16x9.avif",
+    "hero16x9Webp": "/images/recipes/steak-kidney-pie-16x9.webp",
+    "card4x3": "/images/recipes/steak-kidney-pie-4x3.avif",
+    "card4x3Webp": "/images/recipes/steak-kidney-pie-4x3.webp",
+    "square1x1": "/images/recipes/steak-kidney-pie-1x1.webp",
+    "ogCard": "/images/og/steak-kidney-pie.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Steak & Kidney Pie plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/steak-kidney-pie",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

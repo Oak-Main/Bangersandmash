@@ -47,3 +47,19 @@ Before merging any PR:
 1. Build the site cleanly with zero broken routes or TypeScript/bundler errors.
 2. Run `compile_md_mirrors.py`, `aeo_build_linter.py` (enforcing zero `stale_blacklist` hits, landmarks, word budgets, tables, no `toolautosubmit`, JSON-LD), and `aeo_cosine_gate.py` (when `GEMINI_API_KEY` and `vector_targets` are configured: `centroid_cosine >= 0.65`, `query_cosine >= 0.72`).
 3. Verify remote GitHub Actions CI is 100% green and visually audit rendered calculators with synthetic non-personal inputs only (zero console errors).
+
+
+---
+
+## v2.2.0-gm Golden-Master Contract Addendum (`bangersandmash.uk` — `Oak-Main/Bangersandmash`)
+
+- **Gate Runner:** `npm run check` executes `validate:recipes` (Gate 1), `build` (Gate 2 + static build + legal render), `test` (unit + Worker tests), and `lint:aeo` (Gate 3).
+- **Deterministic Timing & Resting Parity:** Every recipe enforces `prepMinutes + cookMinutes + passiveMinutes === totalMinutes` across Zod validation (`src/schemas/recipe.ts`), visible spec strips, AX Markdown mirrors, and ISO 8601 `Recipe` JSON-LD (`prepTime`, `cookTime`, `totalTime`).
+- **UK FSA Core Temperature Endpoints:** Pork bangers assert `75°C / 167°F` (`30s`) plus off-heat resting; roast lamb (`roast-lamb-mint`) and liver dishes (`liver-onions-bacon`, `chicken-liver-pate`) assert `70°C / 158°F` (`2m`) with zero pink/sear cues on liver; whole goose (`roast-goose`) asserts 4-point `74°C` verification before resting.
+- **Worker & KV Architecture (`worker/wrangler.toml`):** Production Edge Worker `bangersandmash-v2` binds strictly to `ASSETS` (`directory = "../dist"`, `binding = "ASSETS"`, `run_worker_first = true`) and `AEO_MD_KV` (`acdfe3e449874e9482758b647bac0559`) — **ZERO** `AEO_DB` or `d1_databases` bindings.
+- **Zero-Telemetry & Legal Invariants (`fnd_bm_01`):**
+  - `www.bangersandmash.uk/*` -> `https://bangersandmash.uk/*` (`301` permanent redirect).
+  - `/_aeo/*` (including `/_aeo/attribution`) returns `HTTP 405`.
+  - `/ga4.js` stays inert, zero `googletagmanager.com` references, and `/privacy` preserves `"Application Google Analytics is paused pending reviewed visitor controls."` verbatim.
+  - `.md` AX mirrors, `/llms.txt`, and `/llms-full.txt` emit `X-Robots-Tag: noindex`.
+  - Zero `AggregateRating` / `ratingValue`, zero unverified synthetic nutrition, `PUBLIC_MONETIZATION_ADS="false"`, FTC/UK ASA `rel="sponsored noopener noreferrer"` on sourcing modules, and corporate entity details only (`Oak & Main Developers LLC`, `contact@bangersandmash.uk`, corporate postal address `1223 Cleveland Ave, Suite 200, San Diego, CA 92103, United States`; zero personal PII).

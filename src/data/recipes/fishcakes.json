@@ -1,0 +1,242 @@
+{
+  "id": "047",
+  "slug": "fishcakes",
+  "status": "published",
+  "titleEn": "Salmon & Haddock Fishcakes",
+  "titleRegional": "Coastal England · Victorian thrift",
+  "pronunciationEn": "[FISH-kayks]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Victorian coastal kitchens turned leftover baked potato mash into chunky smoked-haddock and salmon patties encased in crisp golden crumbs.",
+  "spoSummary": "Traditional English Coastal Fishcakes poach salmon and undyed smoked haddock 5 minutes in milk, fold chunky cool flakes gently with dry butter-free cold mash, herbs, lemon zest, and English mustard, chill shaped patties 30 minutes solid so panko jackets never burst when pan-fried 4 minutes per face.",
+  "headnote": "Born cleanly from Victorian household thrift stretching Sunday boiled mash alongside smoky trimmings into crispy golden supper patties, proper gastropub fishcakes depend entirely on chunky flake integrity and cold starch chilling. Blending salmon and naturally cured oak-smoked haddock gently in simmering milk yields tender rosy and pearly chunks kept distinctly whole—never smashed smooth in a machine—while relying strictly on dry cold un-whipped potato mash binds meat gently without needing gooey wet glue. Crucially, shaping 8 tidy plump discs and resting them chilled full 30 minutes solidifies internal butter and starch structure cleanly so coating evenly through plain flour, egg wash, and coarse crumbs slides crisp golden 3–4 minutes per face with zero bursting splits beside lemon wedges and crisp peas.",
+  "course": "potato-mash-architectures",
+  "legacyCollection": "seafood",
+  "region": "east-anglia-and-newmarket",
+  "countyOrigin": "Coastal England (Victorian Roast-Mash Thrift)",
+  "era": "Victorian thrift",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Pescatarian",
+    "Chill-Before-Fry"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Mustard",
+    "Fish"
+  ],
+  "timings": {
+    "prepMinutes": 25,
+    "cookMinutes": 15,
+    "passiveMinutes": 30,
+    "restSummary": "Mandatory 30-minute refrigerator chill on shaped fishcakes so breadcrumb jackets never crack open in hot oil.",
+    "totalMinutes": 70
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 8,
+    "unitLabel": "pieces",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.5,
+          "usUnit": "oz",
+          "item": "Salmon fillet",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.5,
+          "usUnit": "oz",
+          "item": "Smoked haddock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "ml",
+          "usQty": 1.25,
+          "usUnit": "cups",
+          "item": "Milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14,
+          "usUnit": "oz",
+          "item": "Mashed potato",
+          "prepNote": "cold",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Lemon",
+          "prepNote": "Finely grated zest",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Chopped parsley and chives",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "English mustard",
+          "prepNote": "",
+          "pantryKey": "english-mustard",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Flour",
+          "prepNote": "beaten egg and breadcrumbs for coating",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Oil for frying",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 160,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Lemon wedges and peas",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "5-Min Milk Fish Poach & Chunky Mash Fold",
+      "instruction": "Barely simmer fresh salmon fillet and undyed smoked haddock inside whole milk 5 minutes until barely flaking; lift cleanly out to cool completely, draining milk away (keep milk for fish chowder or pie). Gently fold big chunky cooled fish flakes through dry cold mash alongside lemon zest, herbs, English mustard, salt, and pepper.",
+      "timerMinutes": 12,
+      "sensoryCue": "Distinct marble streaks of pink salmon and smoky pearl haddock show clear across yellow potato."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Patty Mould & Mandatory 30-Min Chill",
+      "instruction": "Divide gently with damp hands into 8 crisp plump thick cakes (~2.5 cm high), cover tray neatly and chill solid in fridge for 30 full minutes until firmly structured.",
+      "timerMinutes": 30,
+      "sensoryCue": "Cool compact dry patties lift cleanly without flopping limp across fingers."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Flour-Egg-Crumb Coat & Shallow Golden Fry",
+      "instruction": "Dredge chilled cakes smoothly through seasoned flour, dip beaten egg, and press generously into crisp fine breadcrumbs. Shallow-fry over medium heat in neutral oil 3–4 minutes per side deeply bronze crisp; drain onto paper-free warm wire rack and plate beside tartare sauce.",
+      "timerMinutes": 10,
+      "sensoryCue": "Brittle amber breadcrumb walls enclose steaming plump flaky seafood centre."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Patty breaks bursting soft mash oil slush across frying pan",
+      "rootCause": "Skipped mandatory 30-minute refrigerator chill set or built with loose butter-cream wet mash.",
+      "immediateFix": "Always mash dry steam-dried potato without excess wet milk and chill formed patties full 30–45 minutes pre-fry."
+    },
+    {
+      "symptom": "Bland monotone fish paste lacking flaky fish chew",
+      "rootCause": "Pulverised hot fish aggressively with electric potato mixer.",
+      "immediateFix": "Cool poached fillets cleanly before tossing gently twice with clean hands cleanly through chilled mash."
+    },
+    {
+      "symptom": "Breadcrumbs char black fast while cold centre stays lukewarm",
+      "rootCause": "Frying pan held scorching smoke heat on raw thick patties.",
+      "immediateFix": "Fry at steady medium (~175 °C) 4 min per side or finish 5 min inside warm 180 °C oven."
+    }
+  ],
+  "chefTips": [
+    "A crisp pinch of fresh chopped flat-leaf parsley and snappy snipped chives elevates heavy winter mash remarkably.",
+    "Freezes impeccably crumbing-coated raw on parchment trays before baking/pan-frying cleanly midweek."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "maris-piper-king-edward",
+  "pairedRecipeSlugs": [
+    "fish-pie",
+    "mushy-peas",
+    "scampi-chips"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Pair wild Pacific/Atlantic salmon with undyed Finnan Haddie or meaty cod + crisp dry Maris Piper or Russet mash.",
+    "structuralBreakers": "Never build fishcakes around loose creamy restaurant butter-cream mash or tinned flaked tuna."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/fishcakes-16x9.avif",
+    "hero16x9Webp": "/images/recipes/fishcakes-16x9.webp",
+    "card4x3": "/images/recipes/fishcakes-4x3.avif",
+    "card4x3Webp": "/images/recipes/fishcakes-4x3.webp",
+    "square1x1": "/images/recipes/fishcakes-1x1.webp",
+    "ogCard": "/images/og/fishcakes.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Salmon & Haddock Fishcakes plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/fishcakes",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

@@ -1,0 +1,221 @@
+{
+  "id": "045",
+  "slug": "smoked-haddock-poached-egg",
+  "status": "published",
+  "titleEn": "Smoked Haddock with a Poached Egg",
+  "titleRegional": "Borders & Victorian Grand Hotels · Edwardian",
+  "pronunciationEn": "[smohkt HAD-uhk with POHCHT eg]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Classic Scottish-English railway hotel dish poaching naturally peat-or-oak smoked haddock gently in milk before topping with a poached egg.",
+  "spoSummary": "Edwardian hotel Smoked Haddock with a Poached Egg steeps undyed oak-smoked fillets softly in bay-and-peppercorn whole milk barely below simmer for 6 minutes while poaching free-range eggs cleanly 3 minutes in lightly acidulated trembling water, resting eggs 3 minutes cleanly onto drained paper before plating atop buttered spinach.",
+  "headnote": "Anchored deeply along Scottish-Border and Northumberland rail hotel dining rooms since the Edwardian era, natural undyed smoked haddock poached softly in whole milk proves simplicity outshines heavy sauces every morning. Avoiding chemically dyed neon-yellow haddock keeps delicate smoky peat-oak nuance sweet, while steeping thick white fillets gently in barely trembling whole milk scented solely with fresh bay leaf and cracked black peppercorns prevents delicate albumen curds from blistering tough. Synchronising fresh cold eggs dropped from a teacup cleanly into 85 °C barely trembling water dashed with white vinegar gives satiny teardrop whites around warm orange yolks drained carefully 3 minutes atop paper before resting cleanly over smoky haddock and nutmeg-wilted spinach or hot buttered toast.",
+  "course": "pub-sides-peas-and-pickles",
+  "legacyCollection": "seafood",
+  "region": "scotland-and-borders",
+  "countyOrigin": "Borders & Victorian Grand Hotels",
+  "era": "Edwardian",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "20-Minute",
+    "Pescatarian",
+    "High-Protein"
+  ],
+  "allergens": [
+    "Dairy",
+    "Eggs",
+    "Fish",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 5,
+    "cookMinutes": 12,
+    "passiveMinutes": 3,
+    "restSummary": "3-minute drain on warmed kitchen paper for poached egg before crowning steaming milk-poached fillet.",
+    "totalMinutes": 20
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 2,
+          "metricUnit": "fillets",
+          "usQty": 2,
+          "usUnit": "fillets",
+          "item": "Undyed smoked haddock (about 180g each)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 400,
+          "metricUnit": "ml",
+          "usQty": 1.75,
+          "usUnit": "cups",
+          "item": "Whole milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Bay leaf",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "pieces",
+          "usQty": 3,
+          "usUnit": "pieces",
+          "item": "Black peppercorns",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 25,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "tbsp",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Eggs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Vinegar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 160,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Buttered spinach or toast",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Gentle 6-Min Bay Milk Haddock Poach",
+      "instruction": "Pour whole milk into wide flat frying pan with bay leaf and black peppercorns; bring barely up to steaming shiver (85 °C / 185 °F — zero bubbling boil!). Slide undyed smoked haddock skin-side down gently, poach softly 6 minutes until pearly opaque, lift carefully keeping warm.",
+      "timerMinutes": 8,
+      "sensoryCue": "Tender snowy flakes yield softly releasing warm smoky-oak aroma into sweet cream milk."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "3-Min Poached Eggs & Warm Drain",
+      "instruction": "Meanwhile bring deeper pot of fresh water cleanly to trembling tiny bubbles, splash 1 tsp white vinegar cleanly in, slide chilled British Lion eggs from small ramekins close to water surface, poach undisturbed 3 minutes until whites set silky around liquid yolk, and drain 3 minutes atop warm kitchen paper.",
+      "timerMinutes": 6,
+      "sensoryCue": "Compact plump ivory whites cushion glowing yellow yolk without trailing ragged wispy tails."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Spinach Toast Bed & Butter Spoon Finish",
+      "instruction": "Plate hot drained haddock onto buttered spinach or crispy granary toast, crown gently with poached egg, dot cold salted butter knob straight atop yolk so richness melts warm, and spoon touch of reduced smoky poaching milk cleanly around.",
+      "timerMinutes": 2,
+      "sensoryCue": "Warm salted butter and golden yolk swirl seamlessly across salty smoky ocean flakes."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Wispy torn white threads explode everywhere in poaching water",
+      "rootCause": "Boiling churning bubbles tossed thin stale watery egg whites violently apart.",
+      "immediateFix": "Always hold poaching pot strictly at calm barely-quivering simmer and crack eggs through fine strainer 10s first draining watery stray white."
+    },
+    {
+      "symptom": "Chalky dry cottony fish shrinking tight leaking white curd",
+      "rootCause": "Boiled smoked haddock fiercely inside roaring milk for 10+ minutes.",
+      "immediateFix": "Never allow poaching milk to boil—hold gentle 82–85 °C steam 5–6 min max."
+    },
+    {
+      "symptom": "Soggy grey puddle soaking toast underneath egg",
+      "rootCause": "Transferred poached egg dripping wet directly off slotted spoon onto bread.",
+      "immediateFix": "Touch slotted spoon cleanly atop soft kitchen paper towel 15–30 seconds draining residual poaching water."
+    }
+  ],
+  "chefTips": [
+    "Whisking 3 tbsp of leftover smoky poaching milk quickly in small skillet with knob cold butter and double cream builds instant luxury sauce.",
+    "Finish simply with black pepper, chopped chives, and zero extra salt—smoked cure seasons naturally."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Keep fresh fish/shellfish chilled <= 4 °C prior to cooking or shucking; serve dressed shellfish immediately over ice and verify cooked reheated fish reaches >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "kedgeree",
+    "kippers-butter",
+    "fish-pie"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose natural cold-smoked Atlantic Finnan Haddie, smoked Pacific black cod, or pale smoked Alaska sablefish.",
+    "structuralBreakers": "Never cook overheated artificially yellow smoked fish fillets soaked in brine dye."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/smoked-haddock-poached-egg-16x9.avif",
+    "hero16x9Webp": "/images/recipes/smoked-haddock-poached-egg-16x9.webp",
+    "card4x3": "/images/recipes/smoked-haddock-poached-egg-4x3.avif",
+    "card4x3Webp": "/images/recipes/smoked-haddock-poached-egg-4x3.webp",
+    "square1x1": "/images/recipes/smoked-haddock-poached-egg-1x1.webp",
+    "ogCard": "/images/og/smoked-haddock-poached-egg.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Smoked Haddock with a Poached Egg plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/smoked-haddock-poached-egg",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

@@ -1,0 +1,200 @@
+{
+  "id": "007",
+  "slug": "bubble-and-squeak",
+  "status": "published",
+  "titleEn": "Bubble and Squeak",
+  "titleRegional": "Georgian London Kitchens & Post-Roast Households · Georgian",
+  "pronunciationEn": "[BUB-uhl uhnd SKWEEK]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Named acoustically in 18th-century London cookbooks for the hissing sound moist cabbage and mash make hitting hot beef dripping.",
+  "spoSummary": "Authentic bubble and squeak presses dry-wringed leftover cabbage and fluffy cold roast potato mash tightly into smoking beef dripping until each face fries undisturbed 8–10 minutes into a shattering golden skillet cake.",
+  "headnote": "Named strictly in 18th-century Georgian London kitchens for the cheerful hiss of wet green cabbage hitting boiling tallow, bubble and squeak represents post-Sunday roast thrift at peak culinary form. The single non-negotiable physics rule is eliminating stray moisture: chop cold boiled cabbage or sprouts finely and wring firmly inside a clean tea towel before folding gently with coarse lumps of dry Sunday mash. Pressing the cake smoothly 3 cm thick into shimmering beef dripping and resisting the urge to stir lets raw starch sugars caramelise uninterrupted for a solid 8–10 minutes per side into a self-supporting crust. Flip smoothly using a flat dinner plate, cut crisp golden wedges, and serve topped with lacy-edged fried eggs or cold Boxing Day gammon.",
+  "course": "potato-mash-architectures",
+  "legacyCollection": "breakfast",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "Georgian London Kitchens & Post-Roast Households",
+  "era": "Georgian",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Zero-Waste",
+    "Leftover-Transformation",
+    "Gluten-Free"
+  ],
+  "allergens": [
+    "Dairy",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "passiveMinutes": 5,
+    "restSummary": "5-minute draining squeeze of cabbage and resting crisp skillet cake 2 min before slicing.",
+    "totalMinutes": 35
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14,
+          "usUnit": "oz",
+          "item": "Cold leftover mashed potato",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.5,
+          "usUnit": "oz",
+          "item": "Cooked cabbage or sprouts",
+          "prepNote": "chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Dripping or butter",
+          "prepNote": "",
+          "pantryKey": "beef-dripping-suet",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Small onion",
+          "prepNote": "finely sliced (optional)",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Salt and plenty of black pepper",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Fried eggs",
+          "prepNote": "to serve (optional)",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Wring Greens Dry & Coarse Fold",
+      "instruction": "If using onion, sweat 5 minutes in half the beef dripping. Squeeze cold cooked cabbage completely dry in clean linen, then fold roughly with lumpy chilled mash, generous black pepper, and salt.",
+      "timerMinutes": 6,
+      "sensoryCue": "Mixture clumps loosely with zero damp wet smears inside the bowl."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Smoking Dripping & Unmoved Crust",
+      "instruction": "Melt remaining dripping in heavy cast iron until smoking hot (185 °C / 365 °F). Press cake flat 3 cm deep and sear undisturbed 8–10 minutes until deep nutty crust lifts clean around pan rim.",
+      "timerMinutes": 9,
+      "sensoryCue": "Savoy cabbage scents intensify while underside crust turns crisp dark gold."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Plate Invert Flip & 2-Min Rest",
+      "instruction": "Place a flat dinner plate atop skillet, invert cleanly with oven gloves, slide upside-down back into pan for 8 minutes more until crisped through, rest 2 minutes, and cut into generous hot wedges.",
+      "timerMinutes": 10,
+      "sensoryCue": "Crackling blistered exterior breaks open cleanly to fluffy steaming hot potato."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Cake tears cleanly in half during attempted flip",
+      "rootCause": "Flipped too early before crust welded starches or pan lacked sufficient lubricating fat.",
+      "immediateFix": "Press scrambled cake straight down again cleanly into 2 tbsp fresh butter/dripping for crisp hash."
+    },
+    {
+      "symptom": "Soggy mush inside despite burnt outside edges",
+      "rootCause": "Cabbage held wet steaming water from boiling pot or leftover roast mash used cream-soaked puree.",
+      "immediateFix": "Break flat onto wide baking tray and finish under blazing 220 °C grill for 4 min."
+    },
+    {
+      "symptom": "Bland starchy flavour despite crispy colour",
+      "rootCause": "Mash lacked sharp freshly ground black pepper and flaky sea salt crust.",
+      "immediateFix": "Season generously with coarse black pepper and dash cold HP brown sauce or pickled walnut."
+    }
+  ],
+  "chefTips": [
+    "Rough, un-smashed roast potato trimmings create superior craggy crunch over whipped creamy pomme purée.",
+    "Fry two crisp eggs in leftover residual dripping directly after sliding the cake onto warm platter."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "maris-piper-king-edward",
+  "pairedRecipeSlugs": [
+    "roast-potatoes",
+    "roast-beef-yorkshire",
+    "honey-glazed-gammon"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Substitute Savoy cabbage with blanched drained Brussels sprouts, Tuscan cavolo nero, or spring greens alongside dry Russet mash.",
+    "structuralBreakers": "Never use raw shredded cabbage directly unless sautéed thoroughly dry first—raw brassica bleeds water mid-fry."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/bubble-and-squeak-16x9.avif",
+    "hero16x9Webp": "/images/recipes/bubble-and-squeak-16x9.webp",
+    "card4x3": "/images/recipes/bubble-and-squeak-4x3.avif",
+    "card4x3Webp": "/images/recipes/bubble-and-squeak-4x3.webp",
+    "square1x1": "/images/recipes/bubble-and-squeak-1x1.webp",
+    "ogCard": "/images/og/bubble-and-squeak.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Bubble and Squeak plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/bubble-and-squeak",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

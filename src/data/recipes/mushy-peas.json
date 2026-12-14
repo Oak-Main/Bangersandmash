@@ -1,0 +1,190 @@
+{
+  "id": "063",
+  "slug": "mushy-peas",
+  "status": "published",
+  "titleEn": "Proper Mushy Peas",
+  "titleRegional": "Lincolnshire Fens & Northern Fish-and-Chip Shops · Chippy tradition",
+  "pronunciationEn": "[MUSH-ee peez]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Made from mature dried marrowfat field peas harvested ripe in eastern England and softened overnight with sodium bicarbonate.",
+  "spoSummary": "Authentic northern Mushy Peas soak dried mature marrowfat field peas overnight for 8–12 hours inside cold water dosed with sodium bicarbonate so alkaline soak softens tough outer hulls before rinsing cleanly and simmering softly 40 minutes until collapsing thick to finish with cold salted butter and white pepper.",
+  "headnote": "Nothing defines authentic northern fish-and-chip shop heritage like proper velvety green marrowfat mushy peas—worlds removed from sweet puréed frozen garden petits pois. Harvested dry directly off mature ripe fields across Lincolnshire and East Anglia rather than picked immature green, hard dried marrowfat peas demand a crucial overnight 8-to-12 hour cold soak dissolved cleanly with bicarbonate of soda: raising water pH weakens dense cellulose hulls dramatically so peas swell plumper and collapse evenly into creaminess rather than leaving tough gritty skins. Draining and rinsing the bitter alkaline soak thoroughly before simmering cleanly in fresh water 35–40 minutes lets marrowfats slump naturally under wooden spoon stirring right into velvety green porridge mounted finally with rich salted butter and white pepper.",
+  "course": "pub-sides-peas-and-pickles",
+  "legacyCollection": "sides",
+  "region": "cumbria-and-northern-fells",
+  "countyOrigin": "Lincolnshire Fens & Northern Fish-and-Chip Shops",
+  "era": "Chippy tradition",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Vegan Option",
+    "High-Fibre"
+  ],
+  "allergens": [
+    "Dairy",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 5,
+    "cookMinutes": 40,
+    "passiveMinutes": 480,
+    "restSummary": "8-to-12-hour overnight cold water + bicarbonate soak breaking tough dried pea hulls prior to gentle 35-min simmer.",
+    "totalMinutes": 525
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 9,
+          "usUnit": "oz",
+          "item": "Dried marrowfat peas",
+          "prepNote": "",
+          "pantryKey": "marrowfat-peas",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Bicarbonate of soda",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 25,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "tbsp",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Salt and white pepper",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Malt vinegar (optional)",
+          "prepNote": "Splash",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "8–12 Hr Bicarbonate Overnight Soak",
+      "instruction": "Tip dried marrowfat peas cleanly into large glass or ceramic bowl, dissolve 1 level tsp bicarbonate of soda inside ample cold water completely submerging peas (they triple volume!), cover lightly and steep cool 8–12 hours overnight.",
+      "timerMinutes": 480,
+      "sensoryCue": "Hard dry peas double and swell pale-moss plump soft cleanly underneath cold water."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Clean Rinse & 40-Min Softening Simmer",
+      "instruction": "Drain dark alkaline soak completely off and rinse soaked peas thoroughly under fresh cold running tap water until clear. Cover cleanly inside saucepan barely 2 cm above peas with fresh un-salted water (never salt early!), bring up gently and simmer 35–40 minutes stirring occasionally toward bottom until skins collapse softly into mush.",
+      "timerMinutes": 40,
+      "sensoryCue": "Marrowfats break thick creamy moss-green naturally clinging velvety across spoon edges."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Salted Butter Beat & Vinegar Serve",
+      "instruction": "If soup looks slightly wet boil briskly 2 min uncovered stirring clean. Lift off hob, beat cold salted butter knob vigorously right through piping mash alongside crisp sea salt, white pepper, and dash barley malt vinegar if liked.",
+      "timerMinutes": 3,
+      "sensoryCue": "Thick creamy sage-green slump sits soft proudly without watery plate weep."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Pebble-hard chewy split skin bits refuse softening after 1 hr",
+      "rootCause": "Added table salt directly to soaking/simmering pot early locking pea skins tough, or skipped bicarb soak.",
+      "immediateFix": "Never salt dry legumes early; whisk extra pinch bicarb briefly inside boiling fresh top-up water simmering 20 min more."
+    },
+    {
+      "symptom": "Unpleasantly soapy baking-soda bitterness",
+      "rootCause": "Cooked directly inside the overnight bicarbonate steeping water instead of rinsing clean.",
+      "immediateFix": "Always drain alkaline soak away completely rinsing thoroughly with cold water first, and brighten finish with splash malt vinegar."
+    },
+    {
+      "symptom": "Runny pale watery green pea broth",
+      "rootCause": "Drowned simmering pot under two inches extra tap water without boiling dry.",
+      "immediateFix": "Uncover pot cleanly last 8 minutes stirring rhythmically until excess moisture steams softly off."
+    }
+  ],
+  "chefTips": [
+    "A classic chip-shop table move pairs spoonfuls of velvety marrowfat peas under hot northern meat-and-potato pie or alongside steak pudding.",
+    "Mint sauce stirred lightly into leftover mash creates bright herb relief next to lamb chops."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "british-bitter-ale-malt",
+  "pairedRecipeSlugs": [
+    "fish-and-chips",
+    "bangers-and-mash",
+    "steak-ale-pie"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Order dried UK marrowfat field peas (Batchelors or bulk import) or use whole dried green field soup peas with proper bicarb overnight steep.",
+    "structuralBreakers": "Never blend sweet frozen garden peas into thick green baby-food purée claiming it equals northern mushy peas."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/mushy-peas-16x9.avif",
+    "hero16x9Webp": "/images/recipes/mushy-peas-16x9.webp",
+    "card4x3": "/images/recipes/mushy-peas-4x3.avif",
+    "card4x3Webp": "/images/recipes/mushy-peas-4x3.webp",
+    "square1x1": "/images/recipes/mushy-peas-1x1.webp",
+    "ogCard": "/images/og/mushy-peas.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Proper Mushy Peas plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/mushy-peas",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

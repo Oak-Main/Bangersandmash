@@ -1,0 +1,282 @@
+{
+  "id": "070",
+  "slug": "bakewell-tart",
+  "status": "published",
+  "titleEn": "Bakewell Tart",
+  "titleRegional": "Bakewell, Derbyshire · Victorian (by happy accident)",
+  "pronunciationEn": "[BAYK-wel taht]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Originated around 1820 at Derbyshire’s Rutland Arms when a cook poured almond-egg frangipane paste atop jam inside pastry rather than stirring it.",
+  "spoSummary": "Derbyshire Bakewell Tart chills sweet shortcrust pastry 30 minutes before blind-baking crisp at 190 °C, blankets the warm shell generously in tart raspberry jam under pale almond-egg frangipane scattered with flaked almonds, bakes 35 minutes until set gently with soft centre wobble, and rests 10 minutes.",
+  "headnote": "Immortalised around 1820 inside Derbyshire’s Rutland Arms when a kitchen mistake allegedly poured rich almond-egg paste atop raspberry jam inside crisp shortcrust instead of stirring directly into batter, authentic Bakewell Tart differs sharply from dense iced supermarket cherry tarts. Real Derbyshire tart rejects heavy marshmallow fondant entirely, focusing on crumbly sweet-savoury pastry balance: rubbing cold butter swiftly into plain flour with tiny icing sugar and single rich egg yolk creates tender shortbread shell chilled full 30 minutes before dry-bean blind baking seals the floor completely waterproof against bright acidic raspberry conserve. Whipping smooth ground almonds evenly with equal sugar, soft butter, eggs, and natural almond extract bakes softly puffed gold with subtle delicate wobble cooled cleanly 10 minutes before warm cream.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "baking",
+  "region": "lincolnshire-and-midlands",
+  "countyOrigin": "Bakewell, Derbyshire (White Horse / Rutland Arms)",
+  "era": "Victorian (by happy accident)",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Vegetarian",
+    "Regional-Icon"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Tree Nuts (Almonds)"
+  ],
+  "timings": {
+    "prepMinutes": 30,
+    "cookMinutes": 45,
+    "passiveMinutes": 40,
+    "restSummary": "30-minute pastry case fridge chill before blind baking plus 10-minute slicing settle on baked frangipane.",
+    "totalMinutes": 115
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 190,
+      "fanCelsius": 170,
+      "fahrenheit": 375,
+      "gasMark": "Gas 5",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 8,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Shortcrust",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 1.5,
+          "usUnit": "cups",
+          "item": "Plain flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "Cold butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Icing sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Egg yolk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Cold water",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 48,
+          "metricUnit": "g",
+          "usQty": 4,
+          "usUnit": "tbsp",
+          "item": "Raspberry jam",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Flaked almonds",
+          "prepNote": "to scatter",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Icing sugar",
+          "prepNote": "to dust",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Frangipane",
+      "items": [
+        {
+          "metricQty": 125,
+          "metricUnit": "g",
+          "usQty": 4.5,
+          "usUnit": "oz",
+          "item": "Soft butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 125,
+          "metricUnit": "g",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Caster sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Eggs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 125,
+          "metricUnit": "g",
+          "usQty": 4.5,
+          "usUnit": "oz",
+          "item": "Ground almonds",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "pieces",
+          "usQty": 3,
+          "usUnit": "pieces",
+          "item": "Drops almond extract",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "30-Min Pastry Chill & Blind Bake Seal",
+      "instruction": "Rub cold butter lightly into plain flour and icing sugar, bind smoothly with egg yolk and icy water drop, press gently into 23 cm fluted tart tin cleanly up rims, prick base lightly and chill solid 30 minutes. Preheat oven 190 °C / 375 °F (fan 170 °C, gas 5), line cold shell with crumpled parchment and ceramic baking beans, blind-bake 12 min, lift paper and crispen 5 min bare pale.",
+      "timerMinutes": 50,
+      "sensoryCue": "Matte crisp biscuit base seals evenly dry without slumping side walls."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Raspberry Jam & Almond Frangipane Layer",
+      "instruction": "Smooth tart raspberry jam evenly across blind-baked shell bottom. Beat soft salted butter and caster sugar light creamy, beat in eggs cleanly alongside ground almonds and delicate almond extract droplets, spread gently level atop jam and scatter generous raw flaked almonds.",
+      "timerMinutes": 8,
+      "sensoryCue": "Thick creamy almond-flecked paste blankets crimson fruit cleanly right into fluted edge."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "35-Min Bake & 10-Min Slicing Rest",
+      "instruction": "Bake evenly 30–35 minutes until golden nutty frangipane rises gently browned over crisp crunchy almond slivers holding barely soft cushion bounce across middle. Rest cleanly on cooling wire 10 minutes, dust snow icing sugar lightly, and serve warm or cool with pouring cream or vanilla custard.",
+      "timerMinutes": 45,
+      "sensoryCue": "Toasted nut aroma highlights moist dense almond sponge sitting inside dry flaky shell."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Soggy raw pastry floor soaking sticky jam juice",
+      "rootCause": "Omitted crisp 17-minute blind-bake shell step before pouring jam and cold wet batter.",
+      "immediateFix": "Always pre-bake chilled shortcrust shell dry pale golden (12 min weighted + 5 min open) sealing bottom flour crisp."
+    },
+    {
+      "symptom": "Tart edges burn jet charcoal black while centre sloshes wet",
+      "rootCause": "Baked too high shelf at blazing 210 °C or pushed oven fan violently hot.",
+      "immediateFix": "Bake calmly at 190 °C (fan 170 °C) laying ring foil collar delicately round crust rims after 20 min if browning fast."
+    },
+    {
+      "symptom": "Chemical soapy fake almond-essence perfume",
+      "rootCause": "Poured heavy synthetic chemical bitter-almond flavouring freely.",
+      "immediateFix": "Use strict few drops pure extract relying mostly on freshly milled skinless almond flour flavour."
+    }
+  ],
+  "chefTips": [
+    "A classic Bakewell pudding swaps ground-almond shortcrust base subtly into crisp puff pastry crust atop thick custard jam.",
+    "Sharp blackcurrant or tart cherry jam works beautifully alongside sweet ground almonds if raspberry sits unavailable."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "manchester-tart",
+    "egg-custard-tart",
+    "treacle-tart"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use finely blanched ground almond meal/flour, high-fruit seedy raspberry jam, 82% European butter, and dark tart baking shell.",
+    "structuralBreakers": "Never top with sickly opaque white icing glaze and candied neon glacé cherries inside traditional Derbyshire Bakewell tart."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/bakewell-tart-16x9.avif",
+    "hero16x9Webp": "/images/recipes/bakewell-tart-16x9.webp",
+    "card4x3": "/images/recipes/bakewell-tart-4x3.avif",
+    "card4x3Webp": "/images/recipes/bakewell-tart-4x3.webp",
+    "square1x1": "/images/recipes/bakewell-tart-1x1.webp",
+    "ogCard": "/images/og/bakewell-tart.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Bakewell Tart plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/bakewell-tart",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

@@ -1,0 +1,265 @@
+{
+  "id": "039",
+  "slug": "liver-onions-bacon",
+  "status": "published",
+  "titleEn": "Liver, Bacon & Onions",
+  "titleRegional": "Victorian Chop-Houses & Working-Class Kitchens · Victorian",
+  "pronunciationEn": "[LIV-uh UN-yuhnz uhnd BAY-kuhn]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Chop-house dinner pairing crisp streaky bacon fat and sweet caramelised gravy onions with precisely thermometer-verified lambs or calves liver.",
+  "spoSummary": "Calves or lambs liver fries gently dusted in seasoned flour across smoky bacon dripping and butter only until digital probe proves thickest slices reach 70 °C (158 °F) and hold there for 2 minutes, resting briefly 2 minutes alongside crisp streaky bacon, 12-minute caramelised onion gravy, and riced butter mash.",
+  "headnote": "Loved fiercely across Victorian chop-houses yet ruined routinely in hasty home kitchens, delicate lambs or calves liver demands strict temperature precision replacing guesswork. Because colour and brief pan surface searing never verify safe offal temperatures reliably, fry thinly flour-dusted liver slices steadily—turning patiently—only until a clean digital thermometer verifies thickest slice centres reach 70 °C (158 °F) and hold continuously for 2 full minutes, meeting strict UK Food Standards Agency offal rules while preserving silky tender bite rather than grainy powdery dryness. Tempering flour-dusted slices briefly at cool room temp first prevents wild thermal shock, while smoking crispy streaky bacon first provides savoury rendered dripping to sweat sweet gravy onions 12 gentle minutes before whisking dark Worcestershire stock.",
+  "course": "classic-bangers-and-regional-sausages",
+  "legacyCollection": "pub",
+  "region": "scotland-and-borders",
+  "countyOrigin": "Victorian Chop-Houses & Working-Class Kitchens",
+  "era": "Victorian",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "High-Iron",
+    "Under-30-Min",
+    "UK FSA Verified",
+    "Flagship"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Fish",
+    "Offal (Consume Cooked >= 70 °C/2 min)"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 16,
+    "passiveMinutes": 4,
+    "restSummary": "2-minute flour-patting ambient temper + 2-minute rested slide onto buttery mash ONLY AFTER thickest liver slices hold 70°C for 2 minutes.",
+    "totalMinutes": 30
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Safe Offal & Liver Core Hold",
+      "celsius": 70,
+      "fahrenheit": 158,
+      "note": "Verify thickest core holds at least 70 °C (158 °F) for 2 full minutes using a clean food thermometer."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14,
+          "usUnit": "oz",
+          "item": "Calves’ or lambs’ liver",
+          "prepNote": "sliced 1cm thick",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 6,
+          "metricUnit": "rashers",
+          "usQty": 6,
+          "usUnit": "rashers",
+          "item": "Streaky bacon",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Onions",
+          "prepNote": "thinly sliced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 25,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "tbsp",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Flour",
+          "prepNote": "seasoned",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "ml",
+          "usQty": 1.25,
+          "usUnit": "cups",
+          "item": "Beef stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Worcestershire sauce",
+          "prepNote": "",
+          "pantryKey": "worcestershire-mushroom",
+          "scalable": true
+        },
+        {
+          "metricQty": 160,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Creamy mash",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Crisp Bacon & 12-Min Onion Stock Gravy",
+      "instruction": "Fry smoked streaky bacon rashers crisp in wide skillet; lift warm aside. Soften thinly sliced brown onions patiently 12 minutes in bacon fat and half the salted butter until deep golden amber, whisk plain flour 60s, then add beef stock and Worcestershire simmering 5 min into dark glossy gravy.",
+      "timerMinutes": 17,
+      "sensoryCue": "Sweet rich dark onion gravy thickens cleanly around fragrant crispy bacon aroma."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Pat Dry, Dust Flour & Verify 70°C Held 2 Min",
+      "instruction": "Pat sliced 1 cm calves or lambs liver bone-dry on kitchen paper and dust lightly with seasoned plain flour; let sit 2 minutes. Heat oil + butter in crisp skillet medium-high and cook liver slices turning carefully until digital food thermometer proves thickest slice centres reach 70 °C (158 °F) and stay at or above 70 °C for 2 full minutes.",
+      "timerMinutes": 8,
+      "sensoryCue": "Golden crisp outer flour glaze forms cleanly while clean calibrated probe verifies >=70 °C held 2 min."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "2-Min Plate Rest & Rich Bacon-Onion Flood",
+      "instruction": "Lift probed cooked liver immediately onto warm riced mashed potato mounds to rest 2 minutes off fierce burner heat, warm crisp bacon straight back into simmering onion gravy, and spoon richly over all.",
+      "timerMinutes": 2,
+      "sensoryCue": "Tender velvet-cut slices stay supple underneath hot dark onion gravy and smoky crispy bacon."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Liver turns dry grainy chalky texture like dry cardboard",
+      "rootCause": "Cooked un-monitored past 85 °C+ fearing undercooking without probe.",
+      "immediateFix": "Use reliable fast-read probe tracking strictly to 70 °C / 2-minute hold and never boil raw liver inside wet gravy."
+    },
+    {
+      "symptom": "Grey slimy flour crust peels wet off meat",
+      "rootCause": "Loaded cold fridge damp liver into dull tepid skillet before water dried.",
+      "immediateFix": "Dry slices cleanly with paper towel right before dusting flour into pre-heated shimmering pan."
+    },
+    {
+      "symptom": "Bitter coppery metallic taste on finish",
+      "rootCause": "Old supermarket ox liver used rather than fresh lambs or calves liver.",
+      "immediateFix": "Steep fresh calves/lambs liver 20 min in cold whole milk if desired, drain bone-dry crisp before flouring."
+    }
+  ],
+  "chefTips": [
+    "Always keep cooked bacon and onion gravy bubbling gently in a separate pan—boiling liver inside simmering sauce turns offal leathery instantly.",
+    "A crisp scattering of flat-leaf parsley adds clean herbal brightness against iron richness."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": true,
+    "requiresOffalTemp": true,
+    "requiresRestWindow": true,
+    "coreTempRule": "All liver/offal cuts must reach 70 °C (158 °F) in the thickest centre and hold there for 2 minutes verified by food thermometer—colour and surface searing alone do not prove safe cooking.",
+    "storageAndReheatRule": "Serve liver freshly cooked; chill cooked leftovers <= 4 °C within 90 min and reheat piping >= 75 °C once."
+  },
+  "butcherSpecKey": "sirloin-braising-skirt",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Crisp Streaky Fat & Slow Onion Gravy",
+      "tempC": 145,
+      "tempF": 293,
+      "textureCue": "Render bacon crisp first, soften onions gently 12 min in drippings, and whisk beef-Worcestershire gravy.",
+      "imageAvif": "/images/process/liver-onions-bacon-s1.avif",
+      "imageWebp": "/images/process/liver-onions-bacon-s1.webp",
+      "alt": "Liver, Bacon & Onions Stage 1 (Crisp Streaky Fat & Slow Onion Gravy): Render bacon crisp first, soften onions gently 12 min in drippings, and whisk beef-Worcestershire gravy."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "FSA 70°C Held 2-Min Liver Core Probe",
+      "tempC": 70,
+      "tempF": 158,
+      "textureCue": "Fry flour-dusted slices turning evenly until clean food thermometer proves core holds 70°C for 2 minutes.",
+      "imageAvif": "/images/process/liver-onions-bacon-s2.avif",
+      "imageWebp": "/images/process/liver-onions-bacon-s2.webp",
+      "alt": "Liver, Bacon & Onions Stage 2 (FSA 70°C Held 2-Min Liver Core Probe): Fry flour-dusted slices turning evenly until clean food thermometer proves core holds 70°C for 2 minutes."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "2-Min Off-Heat Rest & Butter Mash Bed",
+      "tempC": 68,
+      "tempF": 154,
+      "textureCue": "Flood tender cooked slices with smoky bacon-onion gravy atop riced mash—never overcook powdery.",
+      "imageAvif": "/images/process/liver-onions-bacon-s3.avif",
+      "imageWebp": "/images/process/liver-onions-bacon-s3.webp",
+      "alt": "Liver, Bacon & Onions Stage 3 (2-Min Off-Heat Rest & Butter Mash Bed): Flood tender cooked slices with smoky bacon-onion gravy atop riced mash—never overcook powdery."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "onion-gravy",
+    "bangers-and-mash",
+    "bubble-and-squeak"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Ask specialty butchers for fresh grass-fed calves liver or young lambs liver sliced evenly 1 cm thick across grain.",
+    "structuralBreakers": "Never substitute frozen grey beef liver slab cooked from frosty moisture."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/liver-onions-bacon-16x9.avif",
+    "hero16x9Webp": "/images/recipes/liver-onions-bacon-16x9.webp",
+    "card4x3": "/images/recipes/liver-onions-bacon-4x3.avif",
+    "card4x3Webp": "/images/recipes/liver-onions-bacon-4x3.webp",
+    "square1x1": "/images/recipes/liver-onions-bacon-1x1.webp",
+    "ogCard": "/images/og/liver-onions-bacon.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Liver, Bacon & Onions plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/liver-onions-bacon",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

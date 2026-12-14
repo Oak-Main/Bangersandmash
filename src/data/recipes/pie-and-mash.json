@@ -1,0 +1,289 @@
+{
+  "id": "034",
+  "slug": "pie-and-mash",
+  "status": "published",
+  "titleEn": "Pie, Mash & Liquor",
+  "titleRegional": "East London & Thames Cockney Eel-Houses · Victorian",
+  "pronunciationEn": "[py uhn mash with LIK-uh]",
+  "speechLang": "en-GB",
+  "etymologyNote": "East End dockworker staple invented in Victorian Bermondsey and Spitalfields combining suet-lidded minced beef pie with vivid eel-broth parsley liquor.",
+  "spoSummary": "Traditional East London Pie, Mash & Liquor simmers seasoned beef mince inside stock for a cooled shortcrust-base, suet-or-puff-lidded pie baked at 200 °C while beating soft mash and whisking off-heat roux fish broth with a generous handful of raw flat parsley for emerald green liquor.",
+  "headnote": "Sustaining Bermondsey and East End dockworkers since Victorian eels thrived freely up the Thames, authentic Pie & Mash pairs unpretentious minced beef pastry with two fiercely protected regional hallmarks: palette-swiped silky potato mash and \"liquor\"—a vivid bright-green parsley sauce that contains zero alcohol despite its name. Originally reduced directly from boiling eel pots alongside flour roux, genuine Cockney liquor relies on stirring a bold mountain of fresh flat-leaf parsley strictly OFF THE HEAT once lightly vinegar-sharpened fish stock thickens creamy white, preserving bright verdant emerald hue instead of muddy brownish-green mush. Let baked suet-or-puff-top minced beef pies settle 5 minutes while whipping slightly softer buttered mash, plating both side-by-side flooded generously with hot green liquor and fiery homemade chilli vinegar.",
+  "course": "toad-in-the-hole-bakes-and-pies",
+  "legacyCollection": "pub",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "East London & Thames Cockney Eel-Houses (1844)",
+  "era": "Victorian",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "East-End-Heritage",
+    "Flagship"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 40,
+    "cookMinutes": 45,
+    "passiveMinutes": 15,
+    "restSummary": "10-minute beef ragout cooling + 5-minute baked pie rest while beating softened potatoes and stirring fresh parsley into liquor.",
+    "totalMinutes": 100
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "gasMark": "Gas 6",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Pies",
+      "items": [
+        {
+          "metricQty": 500,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "lb",
+          "item": "Minced beef",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Onion",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 400,
+          "metricUnit": "ml",
+          "usQty": 1.75,
+          "usUnit": "cups",
+          "item": "Beef stock",
+          "prepNote": "shortcrust base and suet or puff lid",
+          "pantryKey": "beef-dripping-suet",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Mash",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "kg",
+          "usQty": 2.25,
+          "usUnit": "lb",
+          "item": "Potatoes",
+          "prepNote": "butter, milk",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Liquor",
+      "items": [
+        {
+          "metricQty": 25,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "tbsp",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 25,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "oz",
+          "item": "Flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 500,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "cups",
+          "item": "Fish or light chicken stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 25,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "oz",
+          "item": "Parsley, finely chopped",
+          "prepNote": "Generous handful",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Malt vinegar",
+          "prepNote": "Splash",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Chilli vinegar on the table",
+          "prepNote": "as is proper",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Mince Ragout & 10-Min Pie Fill Cool",
+      "instruction": "Brown dry minced beef cleanly with diced onion, simmer gently in rich beef stock 20 minutes seasoned crisply, thicken neatly with small flour-water slurry, and leave cooling 10 minutes while preparing pie shells.",
+      "timerMinutes": 30,
+      "sensoryCue": "Savoury peppery mince thickens satin dark brown with minimal loose grease."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "East-End Split Crust & 200°C Bake",
+      "instruction": "Line individual deep pie tins cleanly with thin firm shortcrust, pile cold mince filling neat to rim, lid with soft suet pastry or flaky puff crust, trim, poke central hole, bake at 200 °C / 400 °F (fan 180 °C, gas 6) 25–30 min golden brown, and rest 5 min.",
+      "timerMinutes": 35,
+      "sensoryCue": "Crisp savoury edges enclose tender piping spiced beef."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Emerald Parsley Liquor & Soft Mash",
+      "instruction": "Meanwhile cook peeled potatoes until melting soft, drain crisp dry, and beat extra-velvety with butter and milk. Whisk melted butter and plain flour 1 min, gradually stir in hot light fish or chicken stock 5 min glossy, pull COMPLETELY OFF HEAT, and fold heaps of finely chopped fresh parsley plus dash malt vinegar before flooding plate.",
+      "timerMinutes": 15,
+      "sensoryCue": "Vibrant bright green silky parsley gravy sits brilliantly beside rich pastry and mash."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Parsley sauce turns dull swamp-olive khaki green",
+      "rootCause": "Boiled chopped fresh parsley inside bubbling milk-stock gravy for 5 minutes.",
+      "immediateFix": "Always kill burner heat first—fresh flat-leaf parsley goes in strictly off the boil right before pouring."
+    },
+    {
+      "symptom": "Bottom pie tin crust glues burnt wet",
+      "rootCause": "Pouring boiling soupy mince straight onto raw shortcrust without brief cool thickener rest.",
+      "immediateFix": "Rest cooled thickened mince 10 min first and bake straight onto preheated steel baking tray."
+    },
+    {
+      "symptom": "Lumpy gummy mash",
+      "rootCause": "Over-whipped potatoes in food processor trying to replicate soft shop texture.",
+      "immediateFix": "Pass hot drained tubers cleanly through manual potato ricer adding extra warm milk gently."
+    }
+  ],
+  "chefTips": [
+    "Traditional East London counters invert pies upside down softly into mash bowls before drenching with green liquor and sharp chilli vinegar.",
+    "Infusing sliced fresh birdseye chillies in malt vinegar for one week gives classic table bottle sharpness."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "maris-piper-king-edward",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Shortcrust Base & Suet-Puff Top Seal",
+      "tempC": 200,
+      "tempF": 400,
+      "textureCue": "Traditional Cockney split pastry wraps chilled savoury mince firmly so pie lifts cleanly with spoon.",
+      "imageAvif": "/images/process/pie-and-mash-s1.avif",
+      "imageWebp": "/images/process/pie-and-mash-s1.webp",
+      "alt": "Pie, Mash & Liquor Stage 1 (Shortcrust Base & Suet-Puff Top Seal): Traditional Cockney split pastry wraps chilled savoury mince firmly so pie lifts cleanly with spoon."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Off-Heat Vivid Green Parsley Liquor",
+      "tempC": 85,
+      "tempF": 185,
+      "textureCue": "Roux-thickened fish/light stock receives a mountain of raw flat parsley off the boil so green stays bright.",
+      "imageAvif": "/images/process/pie-and-mash-s2.avif",
+      "imageWebp": "/images/process/pie-and-mash-s2.webp",
+      "alt": "Pie, Mash & Liquor Stage 2 (Off-Heat Vivid Green Parsley Liquor): Roux-thickened fish/light stock receives a mountain of raw flat parsley off the boil so green stays bright."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Palette Mash Swipe & Chilli Vinegar Dash",
+      "tempC": 75,
+      "tempF": 167,
+      "textureCue": "Pie upturned or plated side-by-side beneath glossy emerald parsley liquor and fiery East End chilli vinegar.",
+      "imageAvif": "/images/process/pie-and-mash-s3.avif",
+      "imageWebp": "/images/process/pie-and-mash-s3.webp",
+      "alt": "Pie, Mash & Liquor Stage 3 (Palette Mash Swipe & Chilli Vinegar Dash): Pie upturned or plated side-by-side beneath glossy emerald parsley liquor and fiery East End chilli vinegar."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "jellied-eels",
+    "onion-gravy",
+    "steak-ale-pie"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use traditional light fish-bone fumet (or light unsalted chicken stock + dash clam juice) for historical Thames liquor sheen alongside plain 85/15 beef.",
+    "structuralBreakers": "Never stir dried green parsley flakes or substitute French cheesy white sauce."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/pie-and-mash-16x9.avif",
+    "hero16x9Webp": "/images/recipes/pie-and-mash-16x9.webp",
+    "card4x3": "/images/recipes/pie-and-mash-4x3.avif",
+    "card4x3Webp": "/images/recipes/pie-and-mash-4x3.webp",
+    "square1x1": "/images/recipes/pie-and-mash-1x1.webp",
+    "ogCard": "/images/og/pie-and-mash.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Pie, Mash & Liquor plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/pie-and-mash",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

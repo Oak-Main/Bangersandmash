@@ -1,0 +1,250 @@
+{
+  "id": "079",
+  "slug": "lardy-cake",
+  "status": "published",
+  "titleEn": "Lardy Cake",
+  "titleRegional": "Wiltshire, Berkshire & Hampshire Farm Bakeries · West Country bakery",
+  "pronunciationEn": "[LAH-dee kayk]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Celebrated West Country yeast-laminated bake folding leaf lard, brown sugar, and currants like rich farmhouse croissants until the base caramelises.",
+  "spoSummary": "Wiltshire Lardy Cake folds risen yeast bread dough across three French-pastry-like turns loaded cleanly with diced pure pork leaf lard, soft brown sugar, mixed dried fruit, and spice across a 60-minute bulk rise and 30-minute scored tin prove baked 40 minutes at 200 °C, glazed hot and rested 10 minutes before inverting its caramelised bottom crisp side upright.",
+  "headnote": "Born along West Country farmhouses across Wiltshire and Berkshire following seasonal pig-slaughter days, astonishing Wiltshire Lardy Cake resembles crisp country croissant architecture crafted boldly around pure pork leaf lard, muscovado brown sugar, mixed fruit, and baking spice. Unlike oily quick buns, working enriched yeast dough patiently for 8 minutes and resting across a full 60-minute first prove builds crisp strong elastic sheets able to roll smooth rectangles layered repeatedly across three deliberate fold turns trapping pockets of cold chilled diced lard and spiced dark sugar safely inside. Pressing tightly inside a lined deep 23 cm square tin for a second 30-minute prove scored diamond-style bakes sizzling caramelised sugar deep against tray paper over 40 minutes at 200 °C—resting 10 minutes after hot glaze so turning upright exposes glittering sweet fruit toffee.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "baking",
+  "region": "west-country-and-gloucester",
+  "countyOrigin": "Wiltshire, Berkshire & Hampshire Farm Bakeries",
+  "era": "West Country bakery",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Heritage-Bakery",
+    "West-Country"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy"
+  ],
+  "timings": {
+    "prepMinutes": 35,
+    "cookMinutes": 40,
+    "passiveMinutes": 100,
+    "restSummary": "60-minute first prove + 30-minute folded-tin prove + 10-minute rest before flipping caramel base upright.",
+    "totalMinutes": 175
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "gasMark": "Gas 6",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 12,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Dough",
+      "items": [
+        {
+          "metricQty": 450,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "cups",
+          "item": "Strong bread flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 7,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "oz",
+          "item": "Yeast",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Warm milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Lard",
+          "prepNote": "",
+          "pantryKey": "beef-dripping-suet",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Layering",
+      "items": [
+        {
+          "metricQty": 175,
+          "metricUnit": "g",
+          "usQty": 6,
+          "usUnit": "oz",
+          "item": "Lard",
+          "prepNote": "",
+          "pantryKey": "beef-dripping-suet",
+          "scalable": true
+        },
+        {
+          "metricQty": 175,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Soft brown sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7,
+          "usUnit": "oz",
+          "item": "Mixed dried fruit",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Mixed spice",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Glaze",
+      "items": [
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Sugar dissolved in 2 tbsp boiling water",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "8-Min Bread Dough & 60-Min First Prove",
+      "instruction": "Knead strong white bread flour, sea salt, fast yeast, warm whole milk, and first 50 g lard thoroughly 8 minutes smooth shiny elastic dough; cover snug and prove warm 60 minutes until doubled fluffy.",
+      "timerMinutes": 68,
+      "sensoryCue": "Supple strong dough springs airy softly."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Three-Turn Lard-Sugar-Fruit Lamination",
+      "instruction": "Roll risen dough cleanly onto floured counter into neat long rectangle. Dot third of remaining cold diced lard, soft dark brown sugar, mixed dried fruit, and warm mixed spice over bottom two-thirds; fold top down cleanly in letter thirds sealing edges. Turn quarter angle, roll carefully again repeating twice more cleanly till all lard-fruit layers vanish neatly inside folds. Press carefully inside lined 23 cm square tin, score sharp diamonds deeply, cover loosely and prove 30 minutes.",
+      "timerMinutes": 40,
+      "sensoryCue": "Layered fruit-mottled puffy square fills lined tin corners snugly."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "200°C Bake, Boil Glaze & 10-Min Invert Flip",
+      "instruction": "Bake sharply at 200 °C / 400 °F (fan 180 °C, gas 6) for 35–40 minutes dark golden amber while bottom caramelises dark crisp. Boil sugar with water briskly 1 min, brush hot glaze all over scorching scored crust straight out of oven, let cool resting strictly 10 minutes so bubbling base sets soft toffee, then flip upside-down cleanly exposing sticky sugary top before cutting squares warm.",
+      "timerMinutes": 50,
+      "sensoryCue": "Glittering caramelised sticky currant-toffee base flips crisp over flaky layered lard crumb."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Burnt pitch charcoal bottom sticking cement-hard to tin floor",
+      "rootCause": "Baked straight in bare greaseless steel tray skipping parchment sling or pulled late cooling 1 hr solid.",
+      "immediateFix": "Line every square pan wall cleanly with heavy silicone baking parchment and turn upside down faithfully strictly at 10-min rest."
+    },
+    {
+      "symptom": "Lard pools floating melted greasy liquid out of pale flat slab",
+      "rootCause": "Started rolling dough furiously inside hot summer kitchen melting soft lard straight out.",
+      "immediateFix": "Chill folded square briefly 15 min inside fridge between turns keeping lard nuggets solid clean."
+    },
+    {
+      "symptom": "Dry tight pale tough bready bun missing fruit caramel flakes",
+      "rootCause": "Under-proved folded dough inside cold room skipping 30-min puffy second tin prove.",
+      "immediateFix": "Wait patiently until puff swells solidly upward inside tin right before entering hot oven."
+    }
+  ],
+  "chefTips": [
+    "Pure unsalted white leaf lard (from kidney cavity fat rather than salty rendered bacon dripping) preserves delicate flaky neutral richness cleanly.",
+    "Pairs unforgettably sliced slightly warm alongside piping mugs of strong Yorkshire builder’s tea."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "chelsea-buns",
+    "dorset-apple-cake",
+    "cornish-pasty"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose pure chilled un-hydrogenated white leaf lard (available at Hispanic carnitas/bakery markets as Manteca pura or butcher leaf tallow), strong bread flour, and muscovado brown sugar.",
+    "structuralBreakers": "Never build authentic Lardy Cake around wet soft margarine (melts greasy fast without crisp toffee lamination)."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/lardy-cake-16x9.avif",
+    "hero16x9Webp": "/images/recipes/lardy-cake-16x9.webp",
+    "card4x3": "/images/recipes/lardy-cake-4x3.avif",
+    "card4x3Webp": "/images/recipes/lardy-cake-4x3.webp",
+    "square1x1": "/images/recipes/lardy-cake-1x1.webp",
+    "ogCard": "/images/og/lardy-cake.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Lardy Cake plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/lardy-cake",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

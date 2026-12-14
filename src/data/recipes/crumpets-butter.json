@@ -1,0 +1,221 @@
+{
+  "id": "008",
+  "slug": "crumpets-butter",
+  "status": "published",
+  "titleEn": "Crumpets with Salted Butter",
+  "titleRegional": "West Midlands Industrial Bakeries · Victorian",
+  "pronunciationEn": "[KRUM-pits with BUT-uh]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Celtic griddle cakes called \"crempog\" evolved in 19th-century Midlands bakeries once fast yeast and bicarb created volcanic vertical steam chimneys.",
+  "spoSummary": "Homemade Midlands crumpets ferment strong white bread flour and warm milk with yeast for a full 60 minutes before thin warm water and bicarbonate of soda open distinctive open-top steam holes on a gently heated iron ring.",
+  "headnote": "Emerging across nineteenth-century West Midlands industrial potteries and bakehouses, proper crumpets differ sharply from folded pikelets by balancing yeast chew against chemical carbonation. Whisking strong bread flour vigorously creates gluten elasticity needed to hold tall vertical walls inside greased steel rings, while a full 60-minute warm rise builds bubbly airy honeycomb beneath. Beating in a secondary slurry of bicarbonate of soda and cold-warm water moments before griddling creates thousands of upward steam chimneys that pop cleanly open without ever needing to be cooked dark on the top surface. Always rest batter cleanly and griddle at patient low-medium heat (150 °C / 300 °F) so bottoms brown crisp without sealing top holes shut. Toast piping crisp before soaking generous salted English butter straight through to the plate.",
+  "course": "classic-bangers-and-regional-sausages",
+  "legacyCollection": "breakfast",
+  "region": "lincolnshire-and-midlands",
+  "countyOrigin": "West Midlands Industrial Bakeries (19th Century)",
+  "era": "Victorian",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Vegetarian",
+    "Yeasted-Griddle",
+    "Afternoon-Tea"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "passiveMinutes": 60,
+    "restSummary": "60-minute warm yeast batter fermentation before adding bicarbonate of soda and cold-water thin.",
+    "totalMinutes": 100
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 150,
+      "fanCelsius": 130,
+      "fahrenheit": 300,
+      "gasMark": "Gas 2",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 8,
+    "unitLabel": "crumpets",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "cups",
+          "item": "Strong white bread flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "ml",
+          "usQty": 1.25,
+          "usUnit": "cups",
+          "item": "Warm whole milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Caster sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 7,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "oz",
+          "item": "Sachet fast-action yeast",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.5,
+          "usUnit": "tsp",
+          "item": "Bicarbonate of soda",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Fine salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Salted butter — lots of it",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Jam or Marmite",
+          "prepNote": "optional",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Gluten Whisk & 60-Min Yeast Ferment",
+      "instruction": "Vigorously whisk strong white bread flour, sugar, dried yeast, and warm milk 3–4 minutes until velvety smooth and elastic. Cover cleanly and prove warm 60 minutes until doubled and foamy.",
+      "timerMinutes": 60,
+      "sensoryCue": "Batter rises domed with fragrant ale-yeast bubbles breaking across surface."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Bicarbonate Aeration & Ring Prep",
+      "instruction": "Whisk bicarbonate of soda and salt smoothly with 100 ml lukewarm water, beating fast through frothy dough to make smooth thick pouring batter. Thoroughly grease metal crumpet rings and heavy frying pan.",
+      "timerMinutes": 3,
+      "sensoryCue": "Batter fizzes briskly lighter and pours smoothly off ladle like thick cream."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Slow Chimney Bake & Toast Anoint",
+      "instruction": "Set pan over low-medium heat (150 °C / 300 °F), fill greased rings 1.5 cm deep, and bake 7–8 minutes until top dries matte dotted with open holes. Slip rings off, flip 60s pale-gold, cool slightly, then toast crisp before drowning in salted butter.",
+      "timerMinutes": 10,
+      "sensoryCue": "Dozens of neat honeycomb tunnels stay hollow right down through chewy elastic crumb."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "No holes open—surface sets blind smooth",
+      "rootCause": "Batter stayed too thick or pan ran too cold/hot sealing skin before steam vented.",
+      "immediateFix": "Beat 2 extra tbsp tepid water into remaining bowl batch and tune griddle precisely so base browns gently over 7 min."
+    },
+    {
+      "symptom": "Crumpet bottoms burn dark bitter black while middles stay raw",
+      "rootCause": "Burner flame ran high instead of steady low-medium simmer heat.",
+      "immediateFix": "Drop burner straight to minimum and use heavy diffuser or thick cast-iron plate."
+    },
+    {
+      "symptom": "Sticky rims tear off when pulling rings",
+      "rootCause": "Metal cutter rings weren’t slickly brushed with neutral oil/melted lard.",
+      "immediateFix": "Rub warm rings generously with neutral rapeseed oil and wait until edges pull slightly loose before lifting."
+    }
+  ],
+  "chefTips": [
+    "Always slice or toast freshly griddled crumpets a second time before serving—they need dry heat crunch underneath hot butter.",
+    "Apply salted butter straight out of toaster so fat drains deep through volcanic craters before strawberry jam or Marmite."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "staffordshire-oatcakes",
+    "scones-clotted-cream",
+    "porridge-honey"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use high-protein bread flour (12%+ protein) and sturdy 9 cm greased metal biscuit cutters or egg rings.",
+    "structuralBreakers": "Never substitute soft pastry flour or cake flour—low gluten allows tunnels to burst flat into soggy pancakes."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/crumpets-butter-16x9.avif",
+    "hero16x9Webp": "/images/recipes/crumpets-butter-16x9.webp",
+    "card4x3": "/images/recipes/crumpets-butter-4x3.avif",
+    "card4x3Webp": "/images/recipes/crumpets-butter-4x3.webp",
+    "square1x1": "/images/recipes/crumpets-butter-1x1.webp",
+    "ogCard": "/images/og/crumpets-butter.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Crumpets with Salted Butter plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/crumpets-butter",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

@@ -1,0 +1,209 @@
+{
+  "id": "084",
+  "slug": "eton-mess",
+  "status": "published",
+  "titleEn": "Eton Mess",
+  "titleRegional": "Eton College, Berkshire · Victorian",
+  "pronunciationEn": "[EE-tuhn mes]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Born at Eton’s 4th of June cricket pavilion by tumbling crushed crisp meringue nests with softly whipped cream and lemon-macerated June strawberries.",
+  "spoSummary": "Summer Cricket Eton Mess macerates half fresh halved strawberries gently inside icing sugar and sharp lemon juice for 15 minutes until crushing into thick crimson syrup, whips chilled double cream to gentle soft peaks alongside vanilla, and marbles craggy broken meringue pieces swiftly just prior to serving while meringue still crackles crisp.",
+  "headnote": "Born cleanly inside Eton College’s cricket pavilions during annual summer Fourth of June picnics, dazzlingly effortless Eton Mess hinges solely upon preserving distinct structural contrasts rather than turning into soggy pink soup. Leaving half your ripe seasonal English summer strawberries sliced cleanly inside icing sugar and snappy lemon juice across a calm 15-minute maceration draws vivid ruby pectin juice out ready to blitz or smash roughly into sharp red sauce—contrasting briskly against clean cold un-sweetened vanilla whipped double cream holding delicate soft peaks. Only at the very last minute do you snap dry crisp baked meringue shells into bold chunky boulder pieces and fold lightly in neat marble ribbons so fragile aerated meringue retains dramatic crisp dry snap straight onto the summer table.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "desserts",
+  "region": "west-country-and-gloucester",
+  "countyOrigin": "Eton College, Berkshire (Victorian Cricket Matches)",
+  "era": "Victorian",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "No-Cook",
+    "Gluten-Free",
+    "Vegetarian"
+  ],
+  "allergens": [
+    "Dairy",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 20,
+    "cookMinutes": 0,
+    "passiveMinutes": 15,
+    "restSummary": "15-minute icing-sugar and lemon maceration drawing vivid berry syrup out prior to rippling whipped cream.",
+    "totalMinutes": 35
+  },
+  "temperatures": [
+    {
+      "label": "Chilled Prep & Serving Temperature",
+      "celsius": 4,
+      "fahrenheit": 39,
+      "note": "Hold raw shellfish/dairy cold at <= 4 °C until service; temper aged cheeses to 18 °C (65 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 6,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 500,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "lb",
+          "item": "Strawberries",
+          "prepNote": "hulled and halved",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Icing sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Squeeze of lemon",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 600,
+          "metricUnit": "ml",
+          "usQty": 2.5,
+          "usUnit": "cups",
+          "item": "Double cream",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Vanilla",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 8,
+          "metricUnit": "whole",
+          "usQty": 8,
+          "usUnit": "whole",
+          "item": "Ready-made meringue nests (or 100g meringue)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "A few extra strawberries and mint",
+          "prepNote": "to finish",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "15-Min Lemon-Sugar Berry Maceration",
+      "instruction": "Hull ripe sweet strawberries cutting them neatly halved (keep smaller prettiest fruits whole). Tip strictly half into ceramic bowl dusted cleanly with icing sugar and sharp fresh lemon squeeze; stir gently resting 15 minutes until fruit gleams glossy crimson inside rich red syrup before crushing roughly with fork back.",
+      "timerMinutes": 15,
+      "sensoryCue": "Fragrant ruby juice pools thick intensely sweet-tart around softened red fruit."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Soft-Peak Vanilla Double Cream Whip",
+      "instruction": "Pour ice-cold heavy double cream cleanly inside chilled metal bowl alongside pure vanilla extract and gently whisk just to pillowy holding soft peaks—stop abruptly BEFORE graininess or stiff butter chunks set.",
+      "timerMinutes": 4,
+      "sensoryCue": "Glossy snowy cloud cream traces clean curling soft-peak folds."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Craggy Meringue Marble & Instant Service",
+      "instruction": "Crush crisp baked meringue shells cleanly with bare hands into chunky walnut-sized shards (save clean dust for crunch!). Fold dry crisp meringue pieces, remaining whole fresh raw halves, and two-thirds thick red crushed sauce lightly just twice so marble streaks weave crisp; spoon briskly inside glass dishes trickling remaining crimson glaze and fresh garden mint atop.",
+      "timerMinutes": 3,
+      "sensoryCue": "Crisp crackly white meringue contrasts luminous soft whipped cream and shiny tart crimson fruit."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Collapsed watery soggy dissolved pink foam after 45 mins wait",
+      "rootCause": "Mixed dry crisp sugar meringue straight into cream 2 hours before pudding time.",
+      "immediateFix": "Whip cream and smash berry sauce early, hold separately chilled, then fold crispy dry meringue strictly <30 min pre-table."
+    },
+    {
+      "symptom": "Sickly sugary monotonous cream overload tasting stiff",
+      "rootCause": "Over-whipped stiff sweetened cream alongside sugary meringue and sweet strawberry jam.",
+      "immediateFix": "Leave whipped cream utterly unsweetened with only real vanilla balancing high-sugar crisp dry meringue and bright lemon."
+    },
+    {
+      "symptom": "Bland grainy chalk strawberries lacking ruby juice",
+      "rootCause": "Skipped maceration acid step on out-of-season winter berries.",
+      "immediateFix": "Warm macerated berries briefly 2 min in pan or add bright splash redcurrant/raspberry coulis."
+    }
+  ],
+  "chefTips": [
+    "Always smash strictly half the fresh strawberries leaving sweet un-crushed juicy raw wedges bursting fresh beside rich cream.",
+    "Crisp shop-bought plain meringue nests save time reliably—ensure bone-dry matte crispness avoiding sticky chewy cores."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "summer-pudding",
+    "trifle",
+    "scones-clotted-cream"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose fragrant ripe summer strawberries, pure heavy whipping cream (36%+ butterfat), fresh lemon juice, and hard dry crisp baked meringue cookies.",
+    "structuralBreakers": "Never build Eton Mess around fluffy soft marshmallow Italian meringue or sweet whipped oil-spray cans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/eton-mess-16x9.avif",
+    "hero16x9Webp": "/images/recipes/eton-mess-16x9.webp",
+    "card4x3": "/images/recipes/eton-mess-4x3.avif",
+    "card4x3Webp": "/images/recipes/eton-mess-4x3.webp",
+    "square1x1": "/images/recipes/eton-mess-1x1.webp",
+    "ogCard": "/images/og/eton-mess.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Eton Mess plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/eton-mess",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

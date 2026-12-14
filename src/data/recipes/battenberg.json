@@ -1,0 +1,242 @@
+{
+  "id": "074",
+  "slug": "battenberg",
+  "status": "published",
+  "titleEn": "Battenberg Cake",
+  "titleRegional": "1884 Royal Wedding · Victorian (1884)",
+  "pronunciationEn": "[BAT-uhn-buhg kayk]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Created to honour Queen Victoria’s granddaughter’s 1884 wedding to Prince Louis of Battenberg—four sponge logs representing the four Battenberg princes.",
+  "spoSummary": "Royal 1884 Battenberg Cake bakes split equal batters—vanilla almond and soft delicate rose pink—inside foil-divided twin square halves at 180 °C for 24 minutes, cools completely for 25 minutes on wire rack, bonds precise geometric 2x2 chequerboard squares cleanly using strained warm apricot jam, and folds taut neat inside thin marzipan jacket.",
+  "headnote": "Designed specifically in 1884 honouring Princess Victoria’s royal marriage to Prince Louis of Battenberg—the four geometric squares symbolising four Battenberg princes—British bakery classic Battenberg delights entirely through crisp precision carpenter geometry cleanly concealed inside thin almond marzipan. Adding subtle fragrant almond meal directly into buttery pound sponge keeps delicate pale yellow and blush-pink crumb tender firm enough to saw straight architectural lengths without tearing crumbs loose once fully cooled across a mandatory 25-minute wire rest. Warming and sieving glossy apricot preserve thin welds tight seamless contact between opposite pink-yellow logs so thin marzipan rolls tightly around smooth neat edges crimped neatly down bottom seams before slicing picture-perfect chequerboards.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "baking",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "1884 Royal Wedding (Prince Louis of Battenberg)",
+  "era": "Victorian (1884)",
+  "difficulty": "Involved",
+  "dietaryTags": [
+    "Vegetarian",
+    "Royal-Tea-Table"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Tree Nuts (Almonds)"
+  ],
+  "timings": {
+    "prepMinutes": 45,
+    "cookMinutes": 25,
+    "passiveMinutes": 25,
+    "restSummary": "25-minute full sponge rack cool so apricot-jam chequerboard assembly glides cleanly into almond marzipan jacket.",
+    "totalMinutes": 95
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 180,
+      "fanCelsius": 160,
+      "fahrenheit": 350,
+      "gasMark": "Gas 4",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 8,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 175,
+          "metricUnit": "g",
+          "usQty": 6,
+          "usUnit": "oz",
+          "item": "Soft butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 175,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Caster sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "whole",
+          "usQty": 3,
+          "usUnit": "whole",
+          "item": "Eggs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 175,
+          "metricUnit": "g",
+          "usQty": 1.5,
+          "usUnit": "cups",
+          "item": "Self-raising flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Ground almonds",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "pieces",
+          "usQty": 3,
+          "usUnit": "pieces",
+          "item": "Drops almond extract",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Pink food colouring",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 48,
+          "metricUnit": "g",
+          "usQty": 4,
+          "usUnit": "tbsp",
+          "item": "Apricot jam",
+          "prepNote": "warmed and sieved",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 9,
+          "usUnit": "oz",
+          "item": "Marzipan",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Icing sugar",
+          "prepNote": "to roll",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Foil-Divided Twin Bake & 25-Min Rack Cool",
+      "instruction": "Preheat oven to 180 °C / 350 °F (fan 160 °C, gas 4). Fold parchment paper cleanly creating crisp standing central divider wall splitting a lined 20 cm square tin cleanly down the middle. Cream butter, sugar, eggs, self-raising flour, ground almonds, and almond extract smooth; tint precisely half delicate blush pink, load opposite halves neatly level, and bake 22–25 minutes springy gold. Cool fully 25 minutes bone cold on wire rack.",
+      "timerMinutes": 55,
+      "sensoryCue": "Two flat crisp golden-rim square bars stand cleanly uniform height without cracking."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Carpenter Trim & Sieved Apricot Chequerboard",
+      "instruction": "Using long serrated ruler-straight blade cleanly slice edges flush and trim each cake lengthwise precisely into two identical neat square-sectioned batons matching width to height cleanly (4 uniform bars total). Sieve hot melted apricot jam smooth; brush interior joins gluing contrasting pink-and-yellow chequerboard 2×2 cube squarely.",
+      "timerMinutes": 15,
+      "sensoryCue": "Tight glossy jam bonds four crisp clean rectangles squarely flush edge-to-edge."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Icing-Dusted Marzipan Wrap & Seam Crimp",
+      "instruction": "Brush outer cube cleanly all round with remaining warm jam. Dust clean worktop lightly icing sugar, roll crisp golden marzipan cleanly out matching cake length wrapping tautly over tight square geometry with bottom overlap cleanly sealed down beneath; crimp neat top shoulder ridges lightly with pinching thumbs and slice cleanly end-to-end.",
+      "timerMinutes": 10,
+      "sensoryCue": "Sharp architectural four-square rose-and-cream cross-section gleams framed smoothly inside tidy scalloped marzipan."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Tilted diamond lop-sided squares slipping unevenly inside marzipan",
+      "rootCause": "Skipped measuring exact bar thickness vs height when trimming rectangles flat before assembly.",
+      "immediateFix": "Stand spare cake strip vertically next to cut edge ensuring exact 1:1 square height equals bar width cleanly."
+    },
+    {
+      "symptom": "Crumbly broken edges tearing off inside wet jam brush",
+      "rootCause": "Trimmed lukewarm fragile freshly baked sponge prior to full cooling set.",
+      "immediateFix": "Chill baked cooled sponge 15 minutes inside fridge first for razor-clean straight serrated carpentry cuts."
+    },
+    {
+      "symptom": "Garish neon magenta artificial paste dye staining marzipan",
+      "rootCause": "Over-squeezed runny chemical food dye droplets carelessly.",
+      "immediateFix": "Touch clean cocktail stick lightly into soft rose gel colouring leaving tender pastel Edwardian pink hue."
+    }
+  ],
+  "chefTips": [
+    "A crisp pinch of natural freeze-dried raspberry powder beaten cleanly into half batter creates natural rosy tint and gentle berry fragrance.",
+    "Keeps wrapped cleanly inside waxed parchment in cool pantry 4 full days staying remarkably moist."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "victoria-sponge",
+    "simnel-cake",
+    "bakewell-tart"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use natural skinless almond meal, golden marzipan (50%+ almond base), smooth strained apricot jam, and pink baking gel.",
+    "structuralBreakers": "Never bake wet spongy light cake-mix flour that collapses uneven height inside divided pan."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/battenberg-16x9.avif",
+    "hero16x9Webp": "/images/recipes/battenberg-16x9.webp",
+    "card4x3": "/images/recipes/battenberg-4x3.avif",
+    "card4x3Webp": "/images/recipes/battenberg-4x3.webp",
+    "square1x1": "/images/recipes/battenberg-1x1.webp",
+    "ogCard": "/images/og/battenberg.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Battenberg Cake plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/battenberg",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

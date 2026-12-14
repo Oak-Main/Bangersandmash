@@ -1,0 +1,284 @@
+{
+  "id": "012",
+  "slug": "roast-lamb-mint",
+  "status": "published",
+  "titleEn": "Roast Leg of Lamb with Mint Sauce",
+  "titleRegional": "Welsh Borders & English Downland Pastures · Victorian",
+  "pronunciationEn": "[rohst lam with mint SAWSS]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Tudor Easter pasture feasts combining Welsh-Border hill lamb with garden spearmint, sugar, and sharp wine vinegar.",
+  "spoSummary": "Garlic-and-rosemary studded leg of lamb roasts at 200 °C then drops to 180 °C until digital probe checks across pierced zones confirm at least 70 °C (158 °F) held for 2 full minutes, resting 20 minutes under foil alongside sharp vinegar-steeped mint sauce.",
+  "headnote": "Border hill lamb celebrated across Victorian Easter tables gains deep aromatic fragrance when shallow knife incisions carry crisp garlic slivers and piney rosemary needles directly into fatty joint muscles. Because piercing outer leg cuts introduces surface bacteria deeper into muscle tissue, UK Food Standards Agency rules require calibrated thermometer verification: roast cleanly from 200 °C (400 °F) down to 180 °C (350 °F) until multiple pierced spots away from central bone hold at least 70 °C (158 °F) continuously for 2 minutes. Resting the leg loosely under foil for 20 full minutes preserves succulent slice texture while sharp garden spearmint dissolves caster sugar cleanly in boiling water and white wine vinegar over a simultaneous 15-minute steep. Abroad, use grass-fed bone-in American/New Zealand leg of lamb.",
+  "course": "toad-in-the-hole-bakes-and-pies",
+  "legacyCollection": "roasts",
+  "region": "scotland-and-borders",
+  "countyOrigin": "Welsh Borders & English Downland Pastures",
+  "era": "Victorian",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Sunday-Roast",
+    "Gluten-Free",
+    "UK FSA Verified"
+  ],
+  "allergens": [
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 20,
+    "cookMinutes": 95,
+    "passiveMinutes": 35,
+    "restSummary": "15-minute sugar-vinegar mint sauce steep + mandatory 20-minute foil-tented roast leg rest after verifying 70°C held for 2 minutes.",
+    "totalMinutes": 150
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "gasMark": "Gas 6",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    },
+    {
+      "label": "UK FSA Pierced Roast Lamb Core Verification",
+      "celsius": 70,
+      "fahrenheit": 158,
+      "note": "Because garlic slits pierce raw muscle, verify multiple places away from bone hold >= 70 °C (158 °F) for 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 6,
+    "unitLabel": "servings",
+    "portionSizeMetric": "300 ml generous ladle",
+    "portionSizeUs": "1 1/4 cups ladle",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 2,
+          "metricUnit": "kg",
+          "usQty": 4.5,
+          "usUnit": "lb",
+          "item": "Leg of lamb",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "whole",
+          "usQty": 4,
+          "usUnit": "whole",
+          "item": "Garlic cloves",
+          "prepNote": "sliced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "sprigs",
+          "usQty": 3,
+          "usUnit": "sprigs",
+          "item": "Sprigs rosemary",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Olive oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 500,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "cups",
+          "item": "Lamb or chicken stock and 1 tbsp redcurrant jelly for the gravy",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 160,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Roast potatoes and spring vegetables",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "Mint sauce",
+      "items": [
+        {
+          "metricQty": 25,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "oz",
+          "item": "Mint",
+          "prepNote": "Generous handful",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Caster sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 60,
+          "metricUnit": "ml",
+          "usQty": 4,
+          "usUnit": "tbsp",
+          "item": "White wine vinegar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 60,
+          "metricUnit": "ml",
+          "usQty": 4,
+          "usUnit": "tbsp",
+          "item": "Boiling water",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Stud Garlic-Rosemary & Steep Mint Sauce",
+      "instruction": "Preheat oven to 200 °C / 400 °F (fan 180 °C, gas 6). Make shallow knife incisions across lamb leg fat cap and press garlic slices and rosemary needles deep in; oil and season boldly. Meanwhile chop mint fine, dissolve caster sugar in boiling water, add white wine vinegar, and steep minimum 15 minutes.",
+      "timerMinutes": 15,
+      "sensoryCue": "Mint turns jewel-dark green inside crisp sweet-sour syrup."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Blast Fat Cap & Verify 70°C Held 2 Min",
+      "instruction": "Roast lamb 20 minutes at 200 °C to sear fat cap golden, then lower to 180 °C / 350 °F (fan 160 °C, gas 4) roughly 75 minutes more until thickest pierced sections hold at least 70 °C (158 °F) for 2 full minutes measured across multiple places away from bone.",
+      "timerMinutes": 95,
+      "sensoryCue": "Surface skin blisters mahogany crisp and garlic pockets fragrance tray juices."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "20-Min Foil Rest & Redcurrant Gravy",
+      "instruction": "Transfer lamb gently to warm board tented loosely under foil for 20 minutes while pouring clear fat from tray, scraping pan fond cleanly with hot stock and redcurrant jelly into sparkling roast gravy. Carve thinly across grain.",
+      "timerMinutes": 20,
+      "sensoryCue": "Sliced lamb cuts moist and tender while mint vinegar cuts richness cleanly."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Mint sauce tastes fiercely raw acidic",
+      "rootCause": "Cold water used rather than boiling water to dissolve sugar and tame pungent raw vinegar.",
+      "immediateFix": "Dissolve 1 extra tsp sugar in 1 tbsp hot water and fold smoothly into sauce."
+    },
+    {
+      "symptom": "Lamb dries stiff along outer shoulder end",
+      "rootCause": "Roasted continuously at fierce 220 °C without dropping oven heat after 20-minute sear.",
+      "immediateFix": "Slice thinly against meat grain and spoon generous warm redcurrant-stock gravy straight over platter."
+    },
+    {
+      "symptom": "Temperature varies widely between tip and thick joint",
+      "rootCause": "Probe touched central femur bone heat sink.",
+      "immediateFix": "Always check mid-muscle belly thickness in two separate pierced locations away from bone."
+    }
+  ],
+  "chefTips": [
+    "A single level teaspoon of redcurrant jelly melted into lamb stock gravy ties sharp vinegar mint sauce to savoury meat fond effortlessly.",
+    "Chopping mint very fine straight onto dissolved caster sugar releases vibrant aromatic oils cleanly."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": true,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Studded bone-in roast leg must reach at least 70 °C (158 °F) held for 2 continuous minutes across multiple pierced spots away from the femur bone, checked with a calibrated thermometer before resting 20 min.",
+    "storageAndReheatRule": "Chill leftovers within 90 minutes at <= 4 °C for up to 3 days; reheat piping hot to >= 75 °C throughout once only."
+  },
+  "butcherSpecKey": "sirloin-braising-skirt",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Garlic-Rosemary Studding & Dry Crust Seal",
+      "tempC": 200,
+      "tempF": 400,
+      "textureCue": "240–200°C opening blast renders external cap fat golden while deep garlic-rosemary incisions perfume meat.",
+      "imageAvif": "/images/process/roast-lamb-mint-s1.avif",
+      "imageWebp": "/images/process/roast-lamb-mint-s1.webp",
+      "alt": "Roast Leg of Lamb with Mint Sauce Stage 1 (Garlic-Rosemary Studding & Dry Crust Seal): 240–200°C opening blast renders external cap fat golden while deep garlic-rosemary incisions perfume meat."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Calibrated Probe 70°C Held for 2 Min",
+      "tempC": 70,
+      "tempF": 158,
+      "textureCue": "Because bone-in lamb is pierced for garlic pockets, check multiple spots hold at least 70°C for 2 full minutes.",
+      "imageAvif": "/images/process/roast-lamb-mint-s2.avif",
+      "imageWebp": "/images/process/roast-lamb-mint-s2.webp",
+      "alt": "Roast Leg of Lamb with Mint Sauce Stage 2 (Calibrated Probe 70°C Held for 2 Min): Because bone-in lamb is pierced for garlic pockets, check multiple spots hold at least 70°C for 2 full minutes."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "20-Min Tent Rest & Redcurrant Tin Gravy",
+      "tempC": 65,
+      "tempF": 149,
+      "textureCue": "Rested lamb releases crimson-free juices into redcurrant-deglazed tin gravy beside steeped mint sauce.",
+      "imageAvif": "/images/process/roast-lamb-mint-s3.avif",
+      "imageWebp": "/images/process/roast-lamb-mint-s3.webp",
+      "alt": "Roast Leg of Lamb with Mint Sauce Stage 3 (20-Min Tent Rest & Redcurrant Tin Gravy): Rested lamb releases crimson-free juices into redcurrant-deglazed tin gravy beside steeped mint sauce."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "roast-potatoes",
+    "braised-red-cabbage",
+    "cauliflower-cheese"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Select UK Welsh/hill bone-in leg or pasture-raised Australian/New Zealand grass-fed bone-in lamb leg (approx 2 kg / 4.4 lb).",
+    "structuralBreakers": "Never serve pierced garlic-studded lamb under-probed below UK FSA 70 °C/2-min safe threshold or pair mint sauce with dried mint dust."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/roast-lamb-mint-16x9.avif",
+    "hero16x9Webp": "/images/recipes/roast-lamb-mint-16x9.webp",
+    "card4x3": "/images/recipes/roast-lamb-mint-4x3.avif",
+    "card4x3Webp": "/images/recipes/roast-lamb-mint-4x3.webp",
+    "square1x1": "/images/recipes/roast-lamb-mint-1x1.webp",
+    "ogCard": "/images/og/roast-lamb-mint.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Roast Leg of Lamb with Mint Sauce plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/roast-lamb-mint",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

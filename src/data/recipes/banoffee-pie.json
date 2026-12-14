@@ -1,0 +1,209 @@
+{
+  "id": "089",
+  "slug": "banoffee-pie",
+  "status": "published",
+  "titleEn": "Banoffee Pie",
+  "titleRegional": "Jevington, East Sussex · 1971 (The Hungry Monk)",
+  "pronunciationEn": "[buh-NOF-ee py]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Invented in 1971 by Nigel Mackenzie and Ian Dowding at Jevington’s Hungry Monk restaurant combining boiled-tin dulce de leche, bananas, and coffee cream.",
+  "spoSummary": "Sussex 1971 Banoffee Pie crushes crisp digestive biscuits smoothly inside melted butter pressed tightly into a fluted 23 cm tin chilled 30 minutes solid before blanketing cleanly under thick golden caramelised condensed milk dulce de leche, sliced ripe bananas, espresso-hinted whipped double cream, grated dark chocolate, and an unbroken 60-minute chill set.",
+  "headnote": "Invented famously in 1971 by restaurateur Nigel Mackenzie and chef Ian Dowding at East Sussex’s Hungry Monk inn—who stumbled across boiling unopened tins of sweetened condensed milk gently submerged 3 hours into rich thick spreadable toffee—classic Banoffee Pie needs precise chilling stages holding cleanly upright on plates. Crushing buttery crisp British digestive wheat biscuits fine smoothly alongside warm salted melted butter and pressing firmly across a 23 cm loose-bottom fluted tart ring across a mandatory 30-minute cold set builds a snappy foundation impervious to wet ripe fruit slices. Thick cold dulce de leche locks banana slices airtight against air browning right beneath barely unsweetened whipped double cream subtly spiked with black espresso—enforcing a calm 60-minute refrigerator chill before shaving bitter chocolate curls cleanly atop slices.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "desserts",
+  "region": "west-country-and-gloucester",
+  "countyOrigin": "Jevington, East Sussex (Hungry Monk, 1971)",
+  "era": "1971 (The Hungry Monk)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "No-Bake-Option",
+    "Sussex-Original"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy"
+  ],
+  "timings": {
+    "prepMinutes": 25,
+    "cookMinutes": 10,
+    "passiveMinutes": 90,
+    "restSummary": "30-minute chilled digestive-butter shell set plus 60-minute filled chill before slicing sharp wedges.",
+    "totalMinutes": 125
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 8,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 9,
+          "usUnit": "oz",
+          "item": "Digestive biscuits",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "Melted butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 397,
+          "metricUnit": "g",
+          "usQty": 14,
+          "usUnit": "oz",
+          "item": "Tin caramel (or condensed milk boiled for 3 hours",
+          "prepNote": "the old way)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "whole",
+          "usQty": 3,
+          "usUnit": "whole",
+          "item": "Bananas",
+          "prepNote": "sliced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "ml",
+          "usQty": 1.25,
+          "usUnit": "cups",
+          "item": "Double cream",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Instant coffee dissolved in 1 tbsp hot water (optional)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Dark chocolate",
+          "prepNote": "to grate",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Crumb Press Base & 30-Min Cold Set",
+      "instruction": "Blitz or rolling-pin crush crisp digestive biscuits cleanly into uniform fine golden sands, toss thoroughly through melted salted butter until wet beach sand forms, then press firmly even up fluted walls and across base of a 23 cm loose-bottom tart tin; chill firm 30 minutes.",
+      "timerMinutes": 35,
+      "sensoryCue": "Compact crispy golden wheat biscuit shell hardens solid cold cleanly."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Caramel Dulce Layer & Bananas",
+      "instruction": "Spread chilled thick caramelised condensed milk (or rich tinned Carnation caramel boiled cleanly smooth) across crisp cold shell level edge-to-edge. Slice firm yellow ripe-not-mushy bananas evenly 6 mm coins blanketing caramel neatly in single tight pattern preventing moisture gaps.",
+      "timerMinutes": 8,
+      "sensoryCue": "Velvety rich brown toffee pillows cushioned cleanly under sweet golden banana rings."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Coffee-Cream Billow & 60-Min Final Chill",
+      "instruction": "Dissolve intense instant espresso coffee cleanly inside 1 tbsp hot kettle water cooling 2 min cold. Whisk chilled double cream gently into plump soft peaks folding coffee elixir gently in; pile smoothly billowing high over bananas sealing edges tightly against browning, dust bitter finely grated 70% dark chocolate atop, and chill firm 60 full minutes before slicing clean sharp wedges.",
+      "timerMinutes": 67,
+      "sensoryCue": "Dramatic dark chocolate snowfall accents velvety cream sitting atop sticky caramel crust."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Sloppy liquid banana caramel puddles gushing cleanly onto saucers",
+      "rootCause": "Picked runny thin caramel sauce topping jar instead of thick set boiled condensed milk dulce de leche, or skipped 60-min final chill.",
+      "immediateFix": "Use genuinely dense firm tinned condensed-milk caramel (never thin ice-cream drizzle syrup) and always chill assembled tart full hour cold."
+    },
+    {
+      "symptom": "Shattering crumbly dry sand pie shell breaking loose cleanly from tray",
+      "rootCause": "Skimped melted butter binding or pressed gently lukewarm without 30-min chill lock.",
+      "immediateFix": "Use straight flat bottom of drinking glass compressing buttered crumbs tight up fluted rim walls cleanly before refrigerating 30 min."
+    },
+    {
+      "symptom": "Grey brown slimy discoloured banana spots showing round cream edges",
+      "rootCause": "Left cut edges uncovered inside fridge overnight un-sealed.",
+      "immediateFix": "Pile generous soft coffee cream straight edge-to-edge touching inner tart rim shielding banana cleanly airtight."
+    }
+  ],
+  "chefTips": [
+    "Whisking crisp flaky sea salt pinch gently straight into thick dulce caramel cuts rich sweetness dramatically.",
+    "A classic Hungry Monk safety warning: if simmering unopened tins of condensed milk 3 hrs from scratch, NEVER let water boil below tin roof!"
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "trifle",
+    "eton-mess",
+    "treacle-tart"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose crisp McVitie’s wheat digestive biscuits (or whole-wheat Graham crackers + pinch fine oat flour), thick tinned dulce de leche caramel, heavy 36% whipping cream, and dark 70% chocolate.",
+    "structuralBreakers": "Never build Banoffee using thin runny bottled butterscotch ice-cream syrup."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/banoffee-pie-16x9.avif",
+    "hero16x9Webp": "/images/recipes/banoffee-pie-16x9.webp",
+    "card4x3": "/images/recipes/banoffee-pie-4x3.avif",
+    "card4x3Webp": "/images/recipes/banoffee-pie-4x3.webp",
+    "square1x1": "/images/recipes/banoffee-pie-1x1.webp",
+    "ogCard": "/images/og/banoffee-pie.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Banoffee Pie plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/banoffee-pie",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

@@ -1,0 +1,244 @@
+{
+  "id": "041",
+  "slug": "scampi-chips",
+  "status": "published",
+  "titleEn": "Scampi & Chips",
+  "titleRegional": "1970s Coastal & Country Pub Baskets · 1970s pub board",
+  "pronunciationEn": "[SKAM-pee uhn chips]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Coined from Italian \"scampi\" (langoustine tails, Nephrops norvegicus caught off UK coasts), deep-fried crisp in pub baskets since the 1970s.",
+  "spoSummary": "Coastal Pub Scampi & Chips double-breads sweet Scottish langoustine tails for crispy armour fried cleanly at 180 °C alongside double-cooked chips blanched at 130 °C, rested 10 minutes, and refried at 190 °C, serving hot beside chunky gherkin-caper tartare.",
+  "headnote": "Immortalised onto every English coaching inn and seaside pub basket since the 1970s, authentic Whole-Tail Scampi beats cheap chopped paste bags effortlessly by wrapping sweet whole Scottish langoustine tails (Nephrops norvegicus) in structured double-crumb jackets. Passing thoroughly dried raw langoustine or jumbo king prawn tails twice cleanly through beaten egg and fine crispy breadcrumbs creates an unbroken watertight seal that puffs crisp amber inside 180 °C (355 °F) oil within 3–4 minutes without overcooking succulent marine sweetness inside to rubber. Synchronising cleanly with proper two-stage pub chips—6-minute blanch at 130 °C, 10-minute wire cool, and 3-minute roaring 190 °C refry—lands crispy scampi hot onto wire baskets beside sharp tartare sauce and mushy peas.",
+  "course": "potato-mash-architectures",
+  "legacyCollection": "pub",
+  "region": "east-anglia-and-newmarket",
+  "countyOrigin": "1970s Coastal & Country Pub Baskets",
+  "era": "1970s pub board",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Pescatarian",
+    "Pub-Basket"
+  ],
+  "allergens": [
+    "Gluten",
+    "Eggs",
+    "Crustaceans"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "passiveMinutes": 15,
+    "restSummary": "15-minute chip starch soak and post-blanch steam-off prior to 3-minute 180°C crumb fry.",
+    "totalMinutes": 50
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.5,
+          "usUnit": "oz",
+          "item": "Langoustine or large king prawn tails",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Egg",
+          "prepNote": "beaten",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 80,
+          "metricUnit": "g",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Fine breadcrumbs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 800,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "lb",
+          "item": "Potatoes for chips",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Oil for frying",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 160,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Peas and lemon wedges",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "Tartare sauce",
+      "items": [
+        {
+          "metricQty": 45,
+          "metricUnit": "ml",
+          "usQty": 3,
+          "usUnit": "tbsp",
+          "item": "Mayo",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Chopped gherkins",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Capers",
+          "prepNote": "squeeze of lemon",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "30-Min Chip Rinse & 130°C Blanch Rest",
+      "instruction": "Slice chunky potato chips, soak 5 min cold water, pat bone-dry, fry soft pale 6 minutes at 130 °C (265 °F), and rest 10+ minutes spread thinly on airy wire rack while prepping shellfish.",
+      "timerMinutes": 16,
+      "sensoryCue": "Pale soft chips set cool slightly matte outside waiting for crisp flash."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Double-Crumb Langoustine Seal & Tartare",
+      "instruction": "Whisk smooth tartare sauce blending good mayonnaise, finely minced cornichon gherkins, rinsed capers, parsley, and crisp lemon juice. Dry langoustine or king prawn tails utterly crisp, dust seasoned plain flour, dip egg, roll fine crumbs, then repeat egg-and-crumb second coat resting chilled 5 min.",
+      "timerMinutes": 15,
+      "sensoryCue": "Thick uniform dry breading coats curls solidly without bare moist gaps."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "180°C Scampi Flash & 190°C Crisp Chips",
+      "instruction": "Deep-fry double-coated scampi tails at 180 °C (355 °F) for 3–4 minutes deeply gold crisp; drain onto clean wire rack. Boost oil quickly to 190 °C (375 °F) frying rested chips 3–4 minutes crunchy bronze; toss briskly in sea salt and rush to plate with lemon and tartare.",
+      "timerMinutes": 8,
+      "sensoryCue": "Snapping crisp breaded scampi bursts piping succulent crustacean tenderness within."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Watery frozen mush leaks blowing crumb crust open",
+      "rootCause": "Thawed frozen shellfish wasn’t patted crisp dry and rested on towel beforehand.",
+      "immediateFix": "Spread thawed tails across triple kitchen towel in fridge 20 min before flouring."
+    },
+    {
+      "symptom": "Dark chocolate burnt crumbs over raw grey shellfish centres",
+      "rootCause": "Fryer oil crept above 200 °C or sweet sugary panko browned prematurely.",
+      "immediateFix": "Use true fine golden dried breadcrumbs over steady 180 °C digital oil thermometer."
+    },
+    {
+      "symptom": "Chips soften soggy waiting while seafood fries",
+      "rootCause": "Fried chips final high-temp round before breading tails.",
+      "immediateFix": "Blanch chips early cleanly, hold room temp rested, fry scampi first holding warm on rack, then crisp chips final 3 min."
+    }
+  ],
+  "chefTips": [
+    "A crisp dusting of ground cayenne and lemon zest inside final breadcrumb tray wakes sweet crustacean bites superbly.",
+    "Serve inside classic newspaper-lined pub wicker basket or hot porcelain dish alongside crushed buttered peas."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "fish-and-chips",
+    "mushy-peas",
+    "prawn-cocktail"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside UK/Ireland where cold-water whole Scottish langoustine tails are rare, use wild raw peeled cold-water Argentine red shrimp or jumbo wild king prawns.",
+    "structuralBreakers": "Never use tiny frozen pre-cooked pink salad shrimp—double-frying shrinks them to salty pencil erasers."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/scampi-chips-16x9.avif",
+    "hero16x9Webp": "/images/recipes/scampi-chips-16x9.webp",
+    "card4x3": "/images/recipes/scampi-chips-4x3.avif",
+    "card4x3Webp": "/images/recipes/scampi-chips-4x3.webp",
+    "square1x1": "/images/recipes/scampi-chips-1x1.webp",
+    "ogCard": "/images/og/scampi-chips.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Scampi & Chips plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/scampi-chips",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

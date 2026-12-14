@@ -1,0 +1,221 @@
+{
+  "id": "049",
+  "slug": "dressed-crab",
+  "status": "published",
+  "titleEn": "Cromer Dressed Crab",
+  "titleRegional": "Cromer, North Norfolk Chalk Reefs · Seaside classic",
+  "pronunciationEn": "[KROH-muh drest krab]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Cromer inshore boatmen land chalk-reef brown crabs prized for unusually high white-to-brown claw ratio served back inside the scrubbed shell.",
+  "spoSummary": "Cromer Dressed Crab picks sweet chalk-reef brown crabmeat separately from pure stringy claw white meat, binds nutty brown cream lightly with yolk, mayo, breadcrumbs, lemon, and Worcestershire sauce inside the scrubbed carapace shell, flanks with white flakes, and chills cleanly 15 minutes before brown bread service.",
+  "headnote": "Landed across North Norfolk’s chalk reefs by small inshore Cromer boats, whole English brown crab (Cancer pagurus) shines brightest when dark brown hepatopancreas cream and sweet flaky white claw meat receive completely separate treatment rather than scrambling uniformly together. Mixing the naturally mineral, mousse-rich brown body meat lightly with mashed hard-boiled egg yolk, good mayonnaise, squeeze lemon, dash Worcestershire sauce, subtle cayenne warmth, and one spoon fine soft white crumbs turns rich puddle spreadable inside the scrubbed domed carapace without masking coastal sweetness. Laying pure glistening white leg-and-claw meat distinctly along either shoulder sets classic visual contrast, chilled briefly 15 minutes right before slicing crisp thin buttered brown granary bread and sharp lemon wedges.",
+  "course": "pub-sides-peas-and-pickles",
+  "legacyCollection": "seafood",
+  "region": "east-anglia-and-newmarket",
+  "countyOrigin": "Cromer, North Norfolk Chalk Reefs",
+  "era": "Seaside classic",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "No-Cook",
+    "Coastal-Icon"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Fish",
+    "Crustaceans"
+  ],
+  "timings": {
+    "prepMinutes": 30,
+    "cookMinutes": 0,
+    "passiveMinutes": 15,
+    "restSummary": "15-minute chill set in scrubbed carapace shell before serving with thin granary brown bread and lemon.",
+    "totalMinutes": 45
+  },
+  "temperatures": [
+    {
+      "label": "Chilled Prep & Serving Temperature",
+      "celsius": 4,
+      "fahrenheit": 39,
+      "note": "Hold raw shellfish/dairy cold at <= 4 °C until service; temper aged cheeses to 18 °C (65 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Large cooked crab (about 1kg)",
+          "prepNote": "or 300g picked mixed crabmeat",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Mayonnaise",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Hard-boiled egg yolk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Lemon juice",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "ml",
+          "usQty": 0.5,
+          "usUnit": "tsp",
+          "item": "Worcestershire sauce",
+          "prepNote": "Dash",
+          "pantryKey": "worcestershire-mushroom",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Cayenne",
+          "prepNote": "salt, white pepper",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Fine breadcrumbs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "slices",
+          "usQty": 2,
+          "usUnit": "slices",
+          "item": "Brown bread and butter",
+          "prepNote": "lemon wedges, cucumber — to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Separate Brown Cream from Pure White Claws",
+      "instruction": "Crack boiled cooled coastal brown crab cleanly on board: scoop rich golden-brown mousse meat from domed upper shell into bowl one (discarding spongy greyish gills neatly), and carefully pick clean pearly-white flakes out of pincer claws and walking legs into chilled bowl two checking thoroughly for tiny cartilage chips.",
+      "timerMinutes": 18,
+      "sensoryCue": "Velvety hazelnut-coloured body mousse sits strictly separate from glistening sweet snow-white fibres."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Season Brown Cream & Scrub Shell Mound",
+      "instruction": "Beat rich brown crabmeat smoothly alongside crisp mashed cooked egg yolk, mayonnaise, fresh lemon juice, dash Worcestershire sauce, white pepper, pinch cayenne, and dry fine breadcrumbs just enough to hold creamy scoop body. Spoon cleanly down centre stripe of scrubbed dried upper carapace shell.",
+      "timerMinutes": 7,
+      "sensoryCue": "Velvety golden-brown cream holds soft arched ribbon neatly along middle."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "White Flank Garnish & 15-Min Chill Set",
+      "instruction": "Arrange flaked pure sweet white meat generously up both curving flanks alongside brown cream, chill tidy 15 minutes covered lightly so set firms cold, then plate cleanly with sliced cucumber, lemon wedges, and buttered wholemeal brown bread.",
+      "timerMinutes": 15,
+      "sensoryCue": "Two-tone pink-brown mousse and luminous crisp white meat contrast strikingly."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Watery brown soup spills sloppy over shell rim",
+      "rootCause": "Added liquid whole mayo excess or failed to drain soggy picked crabmeat.",
+      "immediateFix": "Stir 1 extra tbsp fine crustless fresh white breadcrumbs gently through loose brown paste to absorb extra liquid clean."
+    },
+    {
+      "symptom": "Fine crunchy grit or bitter sharp shell bits in mouthful",
+      "rootCause": "Picked legs rapidly without fingertip sweep across white flake bowl.",
+      "immediateFix": "Always spread picked white meat gently flat across clean white plate under good kitchen light checking twice by touch."
+    },
+    {
+      "symptom": "Harsh fishiness or bitter greenish sac left in shell",
+      "rootCause": "Did not remove bitter green stomach sac behind eyes and dead-man’s fingers lungs.",
+      "immediateFix": "Always discard spongy lungs (\"dead men’s fingers\") and mouth sac behind eye socket strictly before scooping."
+    }
+  ],
+  "chefTips": [
+    "A classic Cromer fisherman tip scrapes clean olive-oil rub lightly across scrubbed outside shell creating warm shiny polish for dining platters.",
+    "Serve alongside chilled dry Picpoul de Pinet or English sparkling Bacchus white."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Keep fresh fish/shellfish chilled <= 4 °C prior to cooking or shucking; serve dressed shellfish immediately over ice and verify cooked reheated fish reaches >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "oysters-shallot-vinegar",
+    "potted-shrimps",
+    "dover-sole"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Ask quality Atlantic/Pacific coastal markets for whole cooked Dungeness crab or Atlantic Jonah/brown crab retaining authentic separate brown body butter.",
+    "structuralBreakers": "Never build dressed crab from pasteurised tinned supermarket lump flakes lacking dark brown mousse richness."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/dressed-crab-16x9.avif",
+    "hero16x9Webp": "/images/recipes/dressed-crab-16x9.webp",
+    "card4x3": "/images/recipes/dressed-crab-4x3.avif",
+    "card4x3Webp": "/images/recipes/dressed-crab-4x3.webp",
+    "square1x1": "/images/recipes/dressed-crab-1x1.webp",
+    "ogCard": "/images/og/dressed-crab.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Cromer Dressed Crab plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/dressed-crab",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

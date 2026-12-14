@@ -1,0 +1,253 @@
+{
+  "id": "073",
+  "slug": "simnel-cake",
+  "status": "published",
+  "titleEn": "Simnel Cake",
+  "titleRegional": "Medieval Mothering Sunday & Easter Tradition · Medieval / Easter",
+  "pronunciationEn": "[SIM-nuhl kayk]",
+  "speechLang": "en-GB",
+  "etymologyNote": "From Latin \"simila\" (finest white flour), hiding a baked middle disc of marzipan beneath eleven toasted apostle spheres for Easter.",
+  "spoSummary": "Medieval Mothering Sunday Simnel Cake folds spiced brandy-steeped dried fruit and citrus zest cleanly into creamed almond batter baked in two halves round a hidden middle marzipan disc at low 150 °C for 1 hour 45 minutes, cooling 20 minutes before topping with crimped marzipan and eleven lightly toasted apostle spheres.",
+  "headnote": "Preserved across English households since medieval apprentices returned home on Mothering Sunday carrying spiced almond cake (\"simila\", Latin for finest wheat), festive Simnel Cake blends deep moist rich fruitcake craft alongside subtle marzipan baking science. Folding plump mixed fruit and fresh lemon zest cleanly inside slow-creamed brown sugar batter ensures fruits stay evenly suspended without sinking wet into tray corners over a patient 105-minute gentle 150 °C (300 °F) bake. Laying one rolled golden marzipan disc cleanly between cake halves mid-tin melts softly into luscious sweet almond cream straight through core slices—while crowning the cooled cake cleanly after a 20-minute settle under crimped marzipan and eleven hand-rolled apostle balls (traditionally omitting Judas) scorched lightly under overhead grill seals historic Easter craft.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "baking",
+  "region": "lincolnshire-and-midlands",
+  "countyOrigin": "Medieval Mothering Sunday & Easter Tradition",
+  "era": "Medieval / Easter",
+  "difficulty": "Involved",
+  "dietaryTags": [
+    "Vegetarian",
+    "Festive-Easter"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Tree Nuts (Almonds)",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 40,
+    "cookMinutes": 105,
+    "passiveMinutes": 20,
+    "restSummary": "20-minute cooling before crowning top marzipan disc and grilling almond apostles brown.",
+    "totalMinutes": 165
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 150,
+      "fanCelsius": 130,
+      "fahrenheit": 300,
+      "gasMark": "Gas 2",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 12,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 175,
+          "metricUnit": "g",
+          "usQty": 6,
+          "usUnit": "oz",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 175,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Soft brown sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "whole",
+          "usQty": 3,
+          "usUnit": "whole",
+          "item": "Eggs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 175,
+          "metricUnit": "g",
+          "usQty": 1.5,
+          "usUnit": "cups",
+          "item": "Plain flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.5,
+          "usUnit": "tsp",
+          "item": "Each cinnamon and mixed spice",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 500,
+          "metricUnit": "g",
+          "usQty": 17.5,
+          "usUnit": "oz",
+          "item": "Mixed dried fruit",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Lemon",
+          "prepNote": "Finely grated zest",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Brandy or milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 500,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "lb",
+          "item": "Marzipan",
+          "prepNote": "divided",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Apricot jam",
+          "prepNote": "warmed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Egg",
+          "prepNote": "beaten, for glazing",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Spiced Batter & Twin-Layer Marzipan Core",
+      "instruction": "Preheat oven gentle at 150 °C / 300 °F (fan 130 °C, gas 2); double-line deep 18 cm round cake tin with high parchment collar. Cream soft butter and dark brown sugar light, beat eggs slowly, fold plain flour, cinnamon, mixed spice, mixed fruit, lemon zest, and brandy. Spoon half batter level into tin; press rolled third of marzipan in exact 18 cm disc atop batter and spoon remaining batter neatly over top.",
+      "timerMinutes": 20,
+      "sensoryCue": "Dense fragrant spiced dark fruit batter completely hides clean flat marzipan waist."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "1 hr 45 Min Gentle Slow Bake & 20-Min Cool",
+      "instruction": "Bake slowly on lower middle shelf 1 hour 45 minutes until rich dark amber cake springs firm back and clean wooden skewer exits dry crumb-free (shield top paper gently at 75 min if browning deep). Cool 20+ minutes in tin then completely flat out on rack.",
+      "timerMinutes": 125,
+      "sensoryCue": "Deep dark golden almond-spiced loaf sets completely steady holding hidden cream ribbon inside."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Crimp Crown, 11 Apostles & Grill Torch",
+      "instruction": "Brush thin warmed apricot jam cleanly over top crust. Roll second marzipan disc laying smooth atop cake, crimp scalloped fluted edges neatly with thumb-and-forefinger, form final third into eleven even smooth balls spaced around rim affixed cleanly with egg wash, glaze top lightly, and grill gently 2–3 minutes (or kitchen torch!) until mottled golden bronze.",
+      "timerMinutes": 20,
+      "sensoryCue": "Lightly blistered warm toasted marzipan rim crowns deep rich Easter fruit cake."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Burnt scorched black crisp top around sloppy wet middle",
+      "rootCause": "Oven ran too hot past 175 °C cooking outside before dense slow fruit sponge baked through.",
+      "immediateFix": "Always hold calm low 150 °C (fan 130 °C) oven tying thick double newspaper/parchment band lightly round tin outside."
+    },
+    {
+      "symptom": "Middle marzipan melted cleanly vanished leaking sugary puddle",
+      "rootCause": "Pressed ultra-soft high-sugar supermarket fondant instead of 50%+ almond golden marzipan, or pressed right to hot bare tin walls.",
+      "immediateFix": "Cut internal marzipan disc strictly 1 cm narrower than tin diameter leaving batter sealing edge completely."
+    },
+    {
+      "symptom": "Top marzipan burns jet bitter black under grill",
+      "rootCause": "Glazed egg white violently high right beneath red-hot 250 °C grill bars unchecked.",
+      "immediateFix": "Hold shelf low beneath broiler rotating continuously for strictly 90–120 seconds watching vigilantly."
+    }
+  ],
+  "chefTips": [
+    "Genuine pale golden high-almond English marzipan imparts deep authentic baked custard taste inside middle slice contrast.",
+    "Keeps magnificently airtight inside foil-lined cake tin up to two crisp Easter weeks."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "christmas-pudding",
+    "battenberg",
+    "dorset-apple-cake"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose quality >50% almond paste golden marzipan, muscovado dark sugar, mixed sultanas/currants/candied peel, and brandy.",
+    "structuralBreakers": "Never bake using pure white decorative sugar fondant rolled plastic in place of genuine nut-dense almond marzipan."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/simnel-cake-16x9.avif",
+    "hero16x9Webp": "/images/recipes/simnel-cake-16x9.webp",
+    "card4x3": "/images/recipes/simnel-cake-4x3.avif",
+    "card4x3Webp": "/images/recipes/simnel-cake-4x3.webp",
+    "square1x1": "/images/recipes/simnel-cake-1x1.webp",
+    "ogCard": "/images/og/simnel-cake.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Simnel Cake plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/simnel-cake",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

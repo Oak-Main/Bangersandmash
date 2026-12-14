@@ -1,0 +1,233 @@
+{
+  "id": "043",
+  "slug": "welsh-rarebit",
+  "status": "published",
+  "titleEn": "Welsh Rarebit",
+  "titleRegional": "Wales & 1725 London Coffee-Houses · Georgian",
+  "pronunciationEn": "[welsh RAIR-bit]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Recorded in 1725 as joking \"Welsh Rabbit\", later dignified to \"rarebit\" for roasted cheddar beaten with bitter ale, Worcestershire, and egg yolk.",
+  "spoSummary": "Authentic Welsh Rarebit melts grated aged Cheddar slowly into a bitter-ale and butter-flour paste off-heat with sharp English mustard, Worcestershire sauce, and rich egg yolk before spreading edge-to-edge over dry toast and blistering crisp 3 minutes under a blazing 230 °C grill, resting 2 minutes.",
+  "headnote": "Recorded mischievously inside 1725 London taverns as \"Welsh Rabbit\", classic Rarebit rises leagues above soggy melted slab cheese on toast through simple emulsified roux chemistry. Whisking plain flour cooked briefly in butter with dark malty English bitter ale forms a glossy starch-protein net capable of cradling sharply aged clothbound cheddar without releasing pools of oily yellow grease. Two mechanical guards guarantee molten restaurant bubbles cleanly to every bread corner: first, whisk in hot Colman’s English mustard, smoky Worcestershire sauce, and one rich golden egg yolk OFF direct heat so delicate yolk emulsifies custard-thick without curdling; second, toast sourdough lightly crisp BEFORE spreading thick cheese paste entirely out over crusts so overhead 230 °C (450 °F) grill flames bronze crisp spots cleanly rather than curling blackened rims. Rest 2 minutes.",
+  "course": "pub-sides-peas-and-pickles",
+  "legacyCollection": "pub",
+  "region": "scotland-and-borders",
+  "countyOrigin": "Wales & 1725 London Coffee-Houses (\"Welsh Rabbit\")",
+  "era": "Georgian",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian (w/ veg Worcester)",
+    "25-Minute"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Mustard",
+    "Fish",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 10,
+    "passiveMinutes": 2,
+    "restSummary": "2-minute residual melt set out of the salamander grill so molten ale cheddar doesn’t scald the palate.",
+    "totalMinutes": 22
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7,
+          "usUnit": "oz",
+          "item": "Mature cheddar",
+          "prepNote": "grated",
+          "pantryKey": "glamorgan-caerphilly-expat",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "ml",
+          "usQty": 1.75,
+          "usUnit": "fl oz",
+          "item": "Ale or stout",
+          "prepNote": "",
+          "pantryKey": "malty-english-ale",
+          "scalable": true
+        },
+        {
+          "metricQty": 25,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "tbsp",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "English mustard",
+          "prepNote": "",
+          "pantryKey": "english-mustard",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "dashes",
+          "usQty": 3,
+          "usUnit": "dashes",
+          "item": "Shakes Worcestershire sauce",
+          "prepNote": "",
+          "pantryKey": "worcestershire-mushroom",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Egg yolk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Thick slices sourdough",
+          "prepNote": "toasted",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "A fried egg each",
+          "prepNote": "for buck rabbits (optional)",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Dry Toast Base & Bitter Ale Roux",
+      "instruction": "Preheat overhead grill/broiler scorching hot at 230 °C (450 °F). Toast thick sourdough slices crisp light pale. In small saucepan melt butter over gentle heat, stir flour 60s sandy, then whisk dark ale gradually into thick smooth shiny paste.",
+      "timerMinutes": 5,
+      "sensoryCue": "Malty ale paste coats back of wooden spoon clean without lumps."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Low Cheddar Melt & Off-Heat Yolk Bind",
+      "instruction": "Lower heat right down, folding finely grated sharp Cheddar gently until utterly velvety smooth (NEVER let simmer boil!). Lift pan COMPLETELY OFF heat and beat crisp English mustard, dashes Worcestershire, and beaten egg yolk until glossy custard.",
+      "timerMinutes": 4,
+      "sensoryCue": "Thick fragrant amber cheese-custard leaves glossy heavy tracks across spoon."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Edge-to-Edge Grill Blister & 2-Min Cool",
+      "instruction": "Pile molten paste thick over warm dry toast covering straight out over outer crust edges so rims never torch crisp black; grill 3–4 minutes close beneath broiler element until mahogany-freckled bubbling. Rest 2 minutes off grill before eating warm.",
+      "timerMinutes": 6,
+      "sensoryCue": "Puffed brown tiger-blisters glow rich across melting thick sourdough slice."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Oily orange grease pools separately leaving rubber cheese lump",
+      "rootCause": "Boiled cheddar hard directly on stove burner or coated cheese with bagged starch.",
+      "immediateFix": "Always shred fresh cold block clothbound cheddar and melt gently off roaring boil."
+    },
+    {
+      "symptom": "Scrambled egg specks inside lumpy ale paste",
+      "rootCause": "Whipped cold egg yolk directly into simmering hot pot over burner.",
+      "immediateFix": "Lift pot off stove first 60s before swirling egg yolk cleanly with Worcestershire."
+    },
+    {
+      "symptom": "Burnt black bread rims around raw gooey centre",
+      "rootCause": "Bread left uncoated near edges beneath fiercely glowing radiant broiler.",
+      "immediateFix": "Spread thick cheese emulsion strictly right over outer sourdough crusts sealing whole edge clean."
+    }
+  ],
+  "chefTips": [
+    "Slip one golden runny-yolk poached or fried egg on top right after broiling to transform cleanly into classic Buck Rarebit.",
+    "Freshly dashed Lea & Perrins Worcestershire directly onto blistered molten spots just before first forkful works magic."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "glamorgan-caerphilly-expat",
+  "pairedRecipeSlugs": [
+    "ploughmans-lunch",
+    "staffordshire-oatcakes",
+    "onion-gravy"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use genuinely aged extra-sharp English/Vermont white cheddar + dark brown English ale/porter + sharp mustard.",
+    "structuralBreakers": "Never substitute processed yellow sliced cheese, bagged anti-caked shredded cheese, or citrus-bitter craft IPAs."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/welsh-rarebit-16x9.avif",
+    "hero16x9Webp": "/images/recipes/welsh-rarebit-16x9.webp",
+    "card4x3": "/images/recipes/welsh-rarebit-4x3.avif",
+    "card4x3Webp": "/images/recipes/welsh-rarebit-4x3.webp",
+    "square1x1": "/images/recipes/welsh-rarebit-1x1.webp",
+    "ogCard": "/images/og/welsh-rarebit.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Welsh Rarebit plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/welsh-rarebit",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

@@ -1,0 +1,325 @@
+{
+  "id": "010",
+  "slug": "roast-beef-yorkshire",
+  "status": "published",
+  "titleEn": "Roast Beef & Yorkshire Pudding",
+  "titleRegional": "Georgian England · Georgian",
+  "pronunciationEn": "[rohst beef uhnd YAWK-shuh PUD-ing]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Coined \"dripping pudding\" by Sir George Strickland’s cook in 1737 before Hannah Glasse immortalised \"Yorkshire pudding\" ten years later.",
+  "spoSummary": "Roast Beef & Yorkshire Pudding pairs a room-tempered dry-aged wing rib or sirloin blasted at 220 °C then dropped to 180 °C until probing 52 °C (or 63 °C USDA minimum), utilizing the mandatory 35-minute beef rest window to bake dripping Yorkshire puddings crisp.",
+  "headnote": "Nothing defines the Sunday English dinner table like dry-aged beef roasted over root aromatics alongside billowing dripping Yorkshire puddings. Two operational clocks rule this roast: first, tempering salted beef out of refrigeration for 60 minutes prior to blasting at 220 °C (425 °F) creates deep golden-crusted outer cap fat before lowering to 180 °C; second, resting the finished joint loosely tented under foil for a non-negotiable 35 minutes relaxes compressed muscle fibres so crimson juices redistribute cleanly instead of flooding your carving board. That exact 35-minute beef rest doubles as your blazing 230 °C oven window to crisp parboiled Maris Pipers and puff 30-minute hydrated batter inside smoking tallow tins. Reserve every meat drop on the carving board to stir straight into nutty roasting-tin gravy.",
+  "course": "toad-in-the-hole-bakes-and-pies",
+  "legacyCollection": "roasts",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "Georgian England (1737 Dripping Pudding Heritage)",
+  "era": "Georgian",
+  "difficulty": "Involved",
+  "dietaryTags": [
+    "Sunday-Roast",
+    "Flagship",
+    "Two-Clock Oven"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Mustard",
+    "Fish"
+  ],
+  "timings": {
+    "prepMinutes": 25,
+    "cookMinutes": 105,
+    "passiveMinutes": 95,
+    "restSummary": "60-minute pre-roast fridge tempering + mandatory 35-minute foil-tent beef rest (which serves as the exact Yorkshire pudding & dripping-roastie oven window).",
+    "totalMinutes": 225
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 220,
+      "fanCelsius": 200,
+      "fahrenheit": 425,
+      "gasMark": "Gas 7",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 6,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 1.8,
+          "metricUnit": "kg",
+          "usQty": 4,
+          "usUnit": "lb",
+          "item": "Beef sirloin or rib joint",
+          "prepNote": "on the bone if possible",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Beef dripping",
+          "prepNote": "",
+          "pantryKey": "beef-dripping-suet",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "English mustard powder",
+          "prepNote": "",
+          "pantryKey": "english-mustard",
+          "scalable": true
+        },
+        {
+          "metricQty": 1.5,
+          "metricUnit": "kg",
+          "usQty": 3.25,
+          "usUnit": "lb",
+          "item": "Maris Piper potatoes",
+          "prepNote": "peeled and chunked",
+          "pantryKey": "maris-piper-king-edward",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Onions",
+          "prepNote": "halved",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Carrot",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Flour and 500ml beef stock for the gravy",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Horseradish sauce and seasonal greens",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "Yorkshires",
+      "items": [
+        {
+          "metricQty": 140,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Plain flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "whole",
+          "usQty": 4,
+          "usUnit": "whole",
+          "item": "Eggs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "tsp",
+          "item": "Salt",
+          "prepNote": "Pinch",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "1-Hr Beef Temper & Batter Hydrate",
+      "instruction": "Remove sirloin or bone-in wing rib from fridge 60 minutes before roasting; whisk plain flour, eggs, milk, and salt smooth and let batter hydrate cleanly at room temperature. Preheat oven to 220 °C / 425 °F (fan 200 °C, gas 7).",
+      "timerMinutes": 60,
+      "sensoryCue": "Batter sits glassy ribbon-smooth with flour lumps completely dissolved."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Two-Clock Sear & Root Tray",
+      "instruction": "Coat beef lightly in beef dripping, English mustard powder, and cracked pepper atop halved onions and carrot; blast 20 min at 220 °C then drop to 180 °C / 350 °F (fan 160 °C, gas 4) roasting ~15–20 min per 450 g until probe hits 50–52 °C (medium-rare) or 63 °C (USDA safe).",
+      "timerMinutes": 65,
+      "sensoryCue": "Roasting tin renders aromatic chestnut fat over sweated onions without scorching pan bottom."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Mandatory 35-Min Rest & Smoking Yorkshires",
+      "instruction": "Lift beef onto warm board, tent loosely with foil for 35 full minutes while cranking oven to 230 °C / 445 °F. Parboil and bake rough dripping roasties; heat dripping inside Yorkshire tin 8 min smoking hot, pour batter 2/3 full and bake 20 min untouched.",
+      "timerMinutes": 35,
+      "sensoryCue": "Yorkshires triple in crisp airy height; beef cuts succulent rosy slices shedding tasty gravy juices."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Tin Gravy & Carving Board Jus",
+      "instruction": "On hob heat over beef roasting tray, stir plain flour 60s into pan fat, whisk hot beef stock and resting board juices gradually until rich shiny gravy coats a spoon; serve thickly sliced beside horseradish and steamed Savoy.",
+      "timerMinutes": 8,
+      "sensoryCue": "Dark nutty meat gravy coats blade without grease slick."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Yorkshires squat flat and doughy in the middle",
+      "rootCause": "Dripping didn’t reach smoking flash temperature or oven door opened inside first 15 minutes.",
+      "immediateFix": "Confirm tin heats empty full 8–10 minutes until faint smoke curls before pouring cold/ambient rested batter."
+    },
+    {
+      "symptom": "Dry chalky grey outer beef ring with bloody board leak",
+      "rootCause": "Roasted ice-cold straight from fridge and carved immediately with zero rest.",
+      "immediateFix": "Always allow 60 min room temper pre-heat and enforce strict 35-minute tented carving rest."
+    },
+    {
+      "symptom": "Scorched bitter gravy base on roasting tray",
+      "rootCause": "Dry metal tray bottom lacked halved onions and splash of water/stock underneath joint.",
+      "immediateFix": "Always elevate roast over onions/carrots and skim excess pure tallow leaving only 2 tbsp for flour roux."
+    }
+  ],
+  "chefTips": [
+    "Use a digital instant-read thermometer rather than minutes-per-pound estimation; shape variation changes bone conductivity.",
+    "Save pure rendered beef dripping drained off into a chilled clean ceramic pot for all midweek chippy fries and bubble cakes."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "plateSystem": {
+    "anchorRole": "Dry-aged bone-in beef sirloin/wing rib carved 1 cm thick after mandatory 35-minute board rest.",
+    "mashSlug": "roast-potatoes",
+    "mashNote": "Beef-dripping Maris Piper roast potatoes raked rough in the colander and baked shattering crisp.",
+    "gravySlug": "onion-gravy",
+    "gravyNote": "Sandy-flour roasting-tin gravy built over caramelised tray onions + reserved resting plate juices.",
+    "sideCutSlug": "yorkshire-pudding",
+    "sideCutNote": "Towering golden Yorkshire puddings and fiercely nasal fresh grated horseradish cream.",
+    "combinedPrepOrder": [
+      "Pull beef out to temper at T-3 hr and whisk Yorkshire batter to rest hydrated.",
+      "Roast beef (220°C blast then 180°C) while parboiling Maris Pipers at T-80 min.",
+      "Pull roast at 52°C for mandatory 35-minute tented rest—use hot oven now for 230°C dripping Yorkshires.",
+      "Fold resting board juices into roasting-tin gravy, carve across the grain, and plate hot."
+    ]
+  },
+  "butcherSpecKey": "sirloin-braising-skirt",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Ambient Tempering & Smooth Rested Batter",
+      "tempC": 20,
+      "tempF": 68,
+      "textureCue": "Tempered sirloin seasoned dry; four-egg batter hydrated bubble-free while beef rests before roasting.",
+      "imageAvif": "/images/process/roast-beef-yorkshire-s1.avif",
+      "imageWebp": "/images/process/roast-beef-yorkshire-s1.webp",
+      "alt": "Roast Beef & Yorkshire Pudding Stage 1 (Ambient Tempering & Smooth Rested Batter): Tempered sirloin seasoned dry; four-egg batter hydrated bubble-free while beef rests before roasting."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Two-Clock Sear & 52°C Probe Pull",
+      "tempC": 220,
+      "tempF": 425,
+      "textureCue": "220°C 20-min fat blast drops to 180°C until core hits 50–52°C medium-rare (or 63°C USDA well-done).",
+      "imageAvif": "/images/process/roast-beef-yorkshire-s2.avif",
+      "imageWebp": "/images/process/roast-beef-yorkshire-s2.webp",
+      "alt": "Roast Beef & Yorkshire Pudding Stage 2 (Two-Clock Sear & 52°C Probe Pull): 220°C 20-min fat blast drops to 180°C until core hits 50–52°C medium-rare (or 63°C USDA well-done)."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "35-Min Beef Rest & 230°C Smoking Tin",
+      "tempC": 230,
+      "tempF": 445,
+      "textureCue": "While tented beef relaxes 35 min freeing board juices, hydrated batter puffs crisp in smoking dripping.",
+      "imageAvif": "/images/process/roast-beef-yorkshire-s3.avif",
+      "imageWebp": "/images/process/roast-beef-yorkshire-s3.webp",
+      "alt": "Roast Beef & Yorkshire Pudding Stage 3 (35-Min Beef Rest & 230°C Smoking Tin): While tented beef relaxes 35 min freeing board juices, hydrated batter puffs crisp in smoking dripping."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "yorkshire-pudding",
+    "roast-potatoes",
+    "onion-gravy",
+    "cauliflower-cheese"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose 28-day dry-aged prime bone-in ribeye roast (standing rib) or strip-loin roast with generous dorsal fat cap.",
+    "structuralBreakers": "Never roast ultra-lean supermarket eye-round or silver-side naked in dry oven heat; it turns sawdust dry."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/roast-beef-yorkshire-16x9.avif",
+    "hero16x9Webp": "/images/recipes/roast-beef-yorkshire-16x9.webp",
+    "card4x3": "/images/recipes/roast-beef-yorkshire-4x3.avif",
+    "card4x3Webp": "/images/recipes/roast-beef-yorkshire-4x3.webp",
+    "square1x1": "/images/recipes/roast-beef-yorkshire-1x1.webp",
+    "ogCard": "/images/og/roast-beef-yorkshire.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Roast Beef & Yorkshire Pudding plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/roast-beef-yorkshire",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

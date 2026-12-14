@@ -1,0 +1,219 @@
+{
+  "id": "044",
+  "slug": "potted-shrimps",
+  "status": "published",
+  "titleEn": "Morecambe Bay Potted Shrimps",
+  "titleRegional": "Morecambe Bay, Lancashire · Georgian",
+  "pronunciationEn": "[POT-id shrimps]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Lancashire tidal-flat fisherman heritage sealing sweet tiny brown shrimp tails in mace-and-cayenne spiced clarified butter to preserve freshness.",
+  "spoSummary": "Morecambe Bay Potted Shrimps clarifies unsalted English butter gently by skimming white milk solids clean, warms sweet tiny brown shrimp tails briefly for 2 minutes with mace, cayenne, nutmeg, and lemon, packs neatly into ramekins sealed under pure clarified butterfat for a mandatory 2-hour chill set.",
+  "headnote": "Harvested across Lancashire’s shifting Morecambe Bay sands for centuries, true Potted Shrimps trace back to fisherman preservation craft: sealing delicately sweet tiny peeled brown shrimps (Crangon crangon) airtight inside spiced clarified butter. Clarifying unsalted butter gently by letting watery white whey settle downward before skimming foam removes milk solids that would turn rancid cloudy fast, leaving golden pure butterfat spiced warmly with ground mace, grated nutmeg, subtle cayenne heat, and bright lemon juice. Never boil delicate cooked brown shrimp—merely warm through 2 minutes inside fragrant golden spice-butter before packing ramekins snug and cooling cleanly beneath leftover poured clarified butter for at least 2 hours fridge firming. Pull out 15 minutes before spreading warm over crisp wholemeal toast.",
+  "course": "pub-sides-peas-and-pickles",
+  "legacyCollection": "seafood",
+  "region": "cumbria-and-northern-fells",
+  "countyOrigin": "Morecambe Bay, Lancashire",
+  "era": "Georgian",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Make-Ahead",
+    "Lancashire-Classic"
+  ],
+  "allergens": [
+    "Dairy",
+    "Fish",
+    "Crustaceans"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 10,
+    "passiveMinutes": 120,
+    "restSummary": "2-hour fridge chill setting clarified nutmeg butter seal, then 15-min counter temper before spreading on hot toast.",
+    "totalMinutes": 145
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14,
+          "usUnit": "oz",
+          "item": "Cooked brown shrimps (peeled)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.25,
+          "usUnit": "oz",
+          "item": "Unsalted butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "tsp",
+          "item": "Ground mace",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "tsp",
+          "item": "Cayenne",
+          "prepNote": "Pinch",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "tsp",
+          "item": "Grated nutmeg",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 0.5,
+          "metricUnit": "whole",
+          "usQty": 0.5,
+          "usUnit": "whole",
+          "item": "Lemon",
+          "prepNote": "Fresh juice",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Salt and white pepper",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "slices",
+          "usQty": 2,
+          "usUnit": "slices",
+          "item": "Hot buttered toast",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Clarify Butter Cleanly of Milk Solids",
+      "instruction": "Melt unsalted butter slowly over lowest flame in clean saucepan until crisp white froth rises; leave settle 3 minutes off heat, skim milk foam cleanly from surface, and carefully ladle clear amber golden butterfat off white bottom whey solids.",
+      "timerMinutes": 6,
+      "sensoryCue": "Crystal clear bright yellow spiced oil smells intensely nutty pure."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "2-Min Spice Warm & Ramekin Seal",
+      "instruction": "Pour clear clarified butter gently back into dry clean pan over low heat; swirl ground mace, grated nutmeg, cayenne pinch, lemon juice, salt, and white pepper aromatic, fold drained cooked brown shrimps briefly 2 minutes warm only—never boil tough—then pack neatly into four chilled ramekins and flood leftover butter right over tops sealing airless.",
+      "timerMinutes": 5,
+      "sensoryCue": "Smooth glossy golden fat blankets pink-brown sweet shrimp cleanly inside pots."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "2-Hr Fridge Chill & Crisp Toast Service",
+      "instruction": "Chill ramekins undisturbed 2 hours until bright spiced butter caps harden waxy gold. Temper 15 minutes at cool kitchen room temperature before turning upside down or digging warm right atop crisp buttered granary toast.",
+      "timerMinutes": 120,
+      "sensoryCue": "Cool spiced aromatic butter seal melts immediately into steaming crunchy toast."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Dry chalky rubber pellets shrinking hard in fat",
+      "rootCause": "Boiled pre-cooked brown shrimps aggressively inside butter over 5 minutes.",
+      "immediateFix": "Remember tiny brown shrimps arrive boiled off the trawler; warm gently 90–120 seconds only below simmering."
+    },
+    {
+      "symptom": "Cloudy greyish greasy layer splits at bottom of dish",
+      "rootCause": "Skipped clarifying white milk whey solids cleanly before potting.",
+      "immediateFix": "Pour melted butter gently off milk sediments leaving white bottom fraction behind."
+    },
+    {
+      "symptom": "Impossible hard fat brick ripping fresh toast crumbs",
+      "rootCause": "Tried spreading stone-cold 4 °C potted butter straight onto crisp bread.",
+      "immediateFix": "Pull small ceramic pots out on board 15–20 min before breakfast/dinner starter service."
+    }
+  ],
+  "chefTips": [
+    "Morecambe Bay’s signature spice profile rests explicitly on ground mace rather than cloves—keep mace delicate and lemon bright.",
+    "Press whole sprig of picked lemon thyme or crisp green bay leaf nicely under clear butter top glaze."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Keep fresh fish/shellfish chilled <= 4 °C prior to cooking or shucking; serve dressed shellfish immediately over ice and verify cooked reheated fish reaches >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "dressed-crab",
+    "kippers-butter",
+    "mackerel-horseradish"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside northern England, substitute tiny wild cooked Arctic/North Atlantic cold-water pink salad shrimp (dried bone-dry on linen first) + pure European cultured clarified butter.",
+    "structuralBreakers": "Never substitute huge woody farmed warm-water tiger prawns chopped into pieces—texture and mineral sweetness vanish entirely."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/potted-shrimps-16x9.avif",
+    "hero16x9Webp": "/images/recipes/potted-shrimps-16x9.webp",
+    "card4x3": "/images/recipes/potted-shrimps-4x3.avif",
+    "card4x3Webp": "/images/recipes/potted-shrimps-4x3.webp",
+    "square1x1": "/images/recipes/potted-shrimps-1x1.webp",
+    "ogCard": "/images/og/potted-shrimps.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Morecambe Bay Potted Shrimps plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/potted-shrimps",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}
