@@ -2,13 +2,20 @@
 #
 # Source of truth rescued from the live Worker on 2026-09-28 (it had been
 # built in-session with no repo). Deploy settings mirror the live Worker:
-# no bindings, standard usage model, compat date 2026-09-01, no workers.dev.
+# AEO_MD_KV read-only Markdown mirror binding only (zero D1 telemetry bindings),
+# standard usage model, compat date 2026-09-01, no workers.dev.
 #
 # Deploy (owner only):  npx wrangler deploy
 name = "bangersandmash-v2"
 main = "worker.js"
 compatibility_date = "2026-09-01"
 workers_dev = false
+
+# Read-only Markdown mirror KV namespace for /llms.txt, /*.md, and Accept: text/markdown.
+# Zero telemetry: no D1 database bindings while application analytics remain paused.
+[[kv_namespaces]]
+binding = "AEO_MD_KV"
+id = "acdfe3e449874e9482758b647bac0559"
 
 # Routes live in the Cloudflare dashboard (apex + www on zone bangersandmash.uk)
 # and are deliberately NOT declared here, so a deploy only updates the script

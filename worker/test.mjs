@@ -284,6 +284,119 @@ check('goose visible method puts the thermometer before resting', probe >= 0 && 
   visibleGooseSteps[probe] === gooseSteps[probe].text && visibleGooseSteps[probe + 1] === gooseSteps[probe + 1].text &&
   !gooseMethod.includes('leg juices run clear'));
 
+// ---- Wave 3B1 Zero-Telemetry Edge AX & CITABLE DOM checks ----------------
+let dbTouched = false;
+const mockEnv = {
+  AEO_MD_KV: {
+    async get(key) {
+      const store = new Map([
+        ['bangersandmash.uk/llms.txt', '# Bangers & Mash\n\n> KV mirror index.\n'],
+        ['bangersandmash.uk/index.md', '---\ntitle: "KV Home"\n---\n\n# Bangers & Mash KV\n'],
+        ['bangersandmash.uk/aeo/collections-roasts.md', '---\ntitle: "KV Roasts Alias"\n---\n\n# The Sunday Roast\n']
+      ]);
+      return store.get(key) ?? null;
+    }
+  },
+  AEO_DB: { prepare() { dbTouched = true; throw new Error('AEO_DB must never be called'); } }
+};
+
+for (const [method, path] of [
+  ['POST', '/_aeo/attribution'],
+  ['GET', '/_aeo/attribution'],
+  ['POST', '/_aeo/events'],
+  ['OPTIONS', '/_aeo/attribution']
+]) {
+  const blocked = await worker.fetch(new Request('https://bangersandmash.uk' + path, { method }), mockEnv);
+  check(method + ' ' + path + ' returns 405 with Cache-Control: no-store and zero DB writes',
+    blocked.status === 405 &&
+    blocked.headers.get('cache-control') === 'no-store' &&
+    blocked.headers.get('x-content-type-options') === 'nosniff' &&
+    !dbTouched);
+}
+
+const llmsRes = await worker.fetch(new Request('https://bangersandmash.uk/llms.txt'), mockEnv);
+const llmsBody = await llmsRes.text();
+check('GET /llms.txt serves from AEO_MD_KV with AX headers',
+  llmsRes.status === 200 &&
+  llmsRes.headers.get('content-type') === 'text/markdown; charset=utf-8' &&
+  llmsRes.headers.get('x-robots-tag') === 'noindex' &&
+  llmsRes.headers.get('x-content-type-options') === 'nosniff' &&
+  llmsRes.headers.get('vary') === 'Accept' &&
+  llmsBody.includes('# Bangers & Mash'));
+
+const llmsHead = await worker.fetch(new Request('https://bangersandmash.uk/llms.txt', { method: 'HEAD' }), mockEnv);
+check('HEAD /llms.txt returns 200 markdown headers with empty body',
+  llmsHead.status === 200 &&
+  llmsHead.headers.get('content-type') === 'text/markdown; charset=utf-8' &&
+  (await llmsHead.text()) === '');
+
+const kvHomeMd = await worker.fetch(new Request('https://bangersandmash.uk/index.md'), mockEnv);
+check('GET /index.md serves from AEO_MD_KV with AX headers',
+  kvHomeMd.status === 200 &&
+  kvHomeMd.headers.get('content-type') === 'text/markdown; charset=utf-8' &&
+  kvHomeMd.headers.get('x-robots-tag') === 'noindex' &&
+  (await kvHomeMd.text()).includes('Bangers & Mash KV'));
+
+const kvAliasMd = await worker.fetch(new Request('https://bangersandmash.uk/collections/roasts.md'), mockEnv);
+check('GET /collections/roasts.md resolves /aeo/ KV alias',
+  kvAliasMd.status === 200 &&
+  (await kvAliasMd.text()).includes('KV Roasts Alias'));
+
+const fallbackRecipeMd = await worker.fetch(new Request('https://bangersandmash.uk/recipe/bangers-and-mash.md'), {});
+const fallbackRecipeBody = await fallbackRecipeMd.text();
+check('GET /recipe/bangers-and-mash.md falls back cleanly when KV has no entry',
+  fallbackRecipeMd.status === 200 &&
+  fallbackRecipeMd.headers.get('content-type') === 'text/markdown; charset=utf-8' &&
+  fallbackRecipeMd.headers.get('x-robots-tag') === 'noindex' &&
+  fallbackRecipeBody.includes('# Bangers & Mash with Onion Gravy'));
+
+const acceptMdHome = await worker.fetch(new Request('https://bangersandmash.uk/', { headers: { Accept: 'text/markdown, text/html;q=0.8' } }), mockEnv);
+check('Accept: text/markdown on / serves KV Markdown with Vary: Accept',
+  acceptMdHome.status === 200 &&
+  acceptMdHome.headers.get('content-type') === 'text/markdown; charset=utf-8' &&
+  acceptMdHome.headers.get('x-robots-tag') === 'noindex' &&
+  acceptMdHome.headers.get('vary') === 'Accept' &&
+  (await acceptMdHome.text()).includes('Bangers & Mash KV'));
+
+for (const badMd of ['/recipe/__missing__.md', '/collections/__missing__.md', '/UPPER.md']) {
+  const badRes = await worker.fetch(new Request('https://bangersandmash.uk' + badMd), mockEnv);
+  check(badMd + ' returns 404', badRes.status === 404);
+}
+
+for (const [route, expectedMd] of [
+  ['/', '/index.md'],
+  ['/recipes', '/recipes.md'],
+  ['/collections/roasts', '/collections/roasts.md'],
+  ['/recipe/bangers-and-mash', '/recipe/bangers-and-mash.md'],
+  ['/recipe/roast-beef-yorkshire', '/recipe/roast-beef-yorkshire.md']
+]) {
+  const docRes = await worker.fetch(new Request('https://bangersandmash.uk' + route), mockEnv);
+  check(route + ' 200 HTML carries Link rel=alternate markdown and Vary: Accept',
+    docRes.status === 200 &&
+    docRes.headers.get('link') === `<https://bangersandmash.uk${expectedMd}>; rel="alternate"; type="text/markdown"` &&
+    docRes.headers.get('vary') === 'Accept');
+}
+
+const homeLdRaw = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1];
+const homeLd = homeLdRaw ? JSON.parse(homeLdRaw) : null;
+const homeGraph = homeLd?.['@graph'] ?? [];
+const homeExternalHosts = [...html.matchAll(/href="(https:\/\/[^"]+)"/g)].map(m => new URL(m[1]).hostname);
+check('home includes CITABLE landmarks, oven table, conditional hook, and synchronized JSON-LD',
+  html.includes('<article id="bangers-and-mash-home">') &&
+  html.includes('Last updated: 2026-12-14') &&
+  html.includes('id="uk-oven-temperature-and-roast-reference"') &&
+  html.includes('id="when-to-use-bangers-and-mash"') &&
+  html.includes('Gas Mark 1') &&
+  html.includes('Gas Mark 7') &&
+  homeExternalHosts.some(host => host === 'www.food.gov.uk') &&
+  homeGraph.some(n => n['@type'] === 'Organization' && n.name === 'Oak and Main Developers LLC') &&
+  homeGraph.some(n => n['@type'] === 'ItemList' && n.numberOfItems === 12) &&
+  homeGraph.some(n => n['@type'] === 'FAQPage' && Array.isArray(n.mainEntity) && n.mainEntity.length === 3));
+
+const privacyHtml = await (await worker.fetch(new Request('https://bangersandmash.uk/privacy'))).text();
+check('/privacy keeps paused analytics declaration verbatim',
+  privacyHtml.includes('Application Google Analytics is paused pending reviewed visitor controls.'));
+
 const failed = checks.filter(([, ok]) => !ok).length;
 console.log(`\n${checks.length - failed}/${checks.length} passed`);
 process.exit(failed ? 1 : 0);

@@ -1,0 +1,243 @@
+{
+  "version": 2,
+  "master_checks": true,
+  "origin": "https://bangersandmash.uk",
+  "name": "Bangers & Mash",
+  "description": "92 English heritage recipes with UK metric weights, honest prep/rest timings, and 4-scale oven temperatures (C, F, Fan, Gas Mark).",
+  "stale_blacklist": [
+    "20 minutes per 500g for pink",
+    "roasted to a blush",
+    "stay pink",
+    "pink inside",
+    "sear 2–3 minutes",
+    "flashed in the pan",
+    "G-Z389F0DBM8W",
+    "aggregateRating"
+  ],
+  "pages": [
+    {
+      "id": "home",
+      "path": "/",
+      "file": "index.html",
+      "title": "Bangers & Mash — 92 English Heritage Recipes",
+      "description": "92 English heritage recipes with UK metric quantities, resting schedules, and 4-scale oven temperature conversions."
+    },
+    {
+      "id": "recipes",
+      "path": "/recipes",
+      "file": "recipes/index.html",
+      "title": "All 92 English Heritage Recipes",
+      "description": "Complete metric index of 92 English heritage recipes across nine traditional collections."
+    },
+    {
+      "id": "heritage",
+      "path": "/heritage",
+      "file": "heritage/index.html",
+      "title": "English Culinary Heritage by Era",
+      "description": "All 92 English recipes organised from Medieval and Georgian classics through Victorian and modern dishes."
+    },
+    {
+      "id": "collection-breakfast",
+      "path": "/collections/breakfast",
+      "file": "collections/breakfast/index.html",
+      "title": "Breakfast & Brunch Recipes",
+      "description": "Traditional English fry-ups, kippers, porridge, crumpets, and regional griddle cakes."
+    },
+    {
+      "id": "collection-roasts",
+      "path": "/collections/roasts",
+      "file": "collections/roasts/index.html",
+      "title": "The Sunday Roast Recipes",
+      "description": "Roast beef, lamb, pork crackling, chicken, goose, Yorkshire puddings, and dripping trimmings."
+    },
+    {
+      "id": "collection-pies",
+      "path": "/collections/pies",
+      "file": "collections/pies/index.html",
+      "title": "Pies & Savoury Puddings",
+      "description": "Shortcrust, puff, hot-water crust, and steamed suet pies from across England."
+    },
+    {
+      "id": "collection-pub",
+      "path": "/collections/pub",
+      "file": "collections/pub/index.html",
+      "title": "Pub Classics Recipes",
+      "description": "Bangers and mash, fish and chips, ploughman's, Scotch eggs, and coaching-inn staples."
+    },
+    {
+      "id": "collection-seafood",
+      "path": "/collections/seafood",
+      "file": "collections/seafood/index.html",
+      "title": "Fish & Seafood Recipes",
+      "description": "Coastal English fish dishes from Dover sole and potted shrimps to jellied eels."
+    },
+    {
+      "id": "collection-soups",
+      "path": "/collections/soups",
+      "file": "collections/soups/index.html",
+      "title": "Soups & Starters Recipes",
+      "description": "Warming heritage broths, Welsh rarebit, and measured-endpoint chicken liver pâté."
+    },
+    {
+      "id": "collection-sides",
+      "path": "/collections/sides",
+      "file": "collections/sides/index.html",
+      "title": "Sides & Sauces Recipes",
+      "description": "Dripping roast potatoes, medieval bread sauce, onion gravy, piccalilli, and mushy peas."
+    },
+    {
+      "id": "collection-baking",
+      "path": "/collections/baking",
+      "file": "collections/baking/index.html",
+      "title": "Baking & Afternoon Tea Recipes",
+      "description": "Victoria sponge, scones, lemon drizzle, Bakewell tart, and British teatime bakes."
+    },
+    {
+      "id": "collection-desserts",
+      "path": "/collections/desserts",
+      "file": "collections/desserts/index.html",
+      "title": "Puddings & Desserts Recipes",
+      "description": "Sticky toffee pudding, Christmas pudding, trifle, crumbles, and steamed British desserts."
+    },
+    {
+      "id": "recipe-roast-beef-yorkshire",
+      "path": "/recipe/roast-beef-yorkshire",
+      "file": "recipe/roast-beef-yorkshire/index.html",
+      "title": "Roast Beef & Yorkshire Pudding",
+      "description": "Sunday sirloin roast schedule with dry brine, resting carryover, beef dripping Yorkshires, and pan gravy."
+    },
+    {
+      "id": "recipe-full-english-breakfast",
+      "path": "/recipe/full-english-breakfast",
+      "file": "recipe/full-english-breakfast/index.html",
+      "title": "The Full English Breakfast",
+      "description": "Ordered one-pan full English fry-up with sausages, back bacon, black pudding, fried bread, and eggs."
+    },
+    {
+      "id": "recipe-bangers-and-mash",
+      "path": "/recipe/bangers-and-mash",
+      "file": "recipe/bangers-and-mash/index.html",
+      "title": "Bangers & Mash with Onion Gravy",
+      "description": "Gently cooked pork sausages, Maris Piper buttery mash, and slow-caramelised onion gravy."
+    },
+    {
+      "id": "recipe-fish-and-chips",
+      "path": "/recipe/fish-and-chips",
+      "file": "recipe/fish-and-chips/index.html",
+      "title": "Fish & Chips",
+      "description": "Twice-fried thick-cut Maris Piper chips and crisp cold-lager battered cod or haddock."
+    },
+    {
+      "id": "recipe-yorkshire-pudding",
+      "path": "/recipe/yorkshire-pudding",
+      "file": "recipe/yorkshire-pudding/index.html",
+      "title": "Perfect Yorkshire Puddings",
+      "description": "Rested batter poured into smoking beef dripping at 220°C / 425°F / Fan 200°C / Gas Mark 7."
+    },
+    {
+      "id": "recipe-toad-in-the-hole",
+      "path": "/recipe/toad-in-the-hole",
+      "file": "recipe/toad-in-the-hole/index.html",
+      "title": "Toad in the Hole",
+      "description": "Pork sausages baked in rested Yorkshire pudding batter with onion gravy at Gas Mark 7."
+    },
+    {
+      "id": "recipe-steak-ale-pie",
+      "path": "/recipe/steak-ale-pie",
+      "file": "recipe/steak-ale-pie/index.html",
+      "title": "Steak & Ale Pie",
+      "description": "Slow-braised beef in dark ale cooled before lidding with all-butter shortcrust pastry."
+    },
+    {
+      "id": "recipe-shepherds-pie",
+      "path": "/recipe/shepherds-pie",
+      "file": "recipe/shepherds-pie/index.html",
+      "title": "Shepherd's Pie",
+      "description": "Minced lamb simmered in rich stock beneath furrowed egg-yolk mash baked at Gas Mark 6."
+    },
+    {
+      "id": "recipe-sticky-toffee-pudding",
+      "path": "/recipe/sticky-toffee-pudding",
+      "file": "recipe/sticky-toffee-pudding/index.html",
+      "title": "Sticky Toffee Pudding",
+      "description": "Date-rich Lake District sponge pudding served warm with dark muscovado butterscotch sauce."
+    },
+    {
+      "id": "recipe-chicken-tikka-masala",
+      "path": "/recipe/chicken-tikka-masala",
+      "file": "recipe/chicken-tikka-masala/index.html",
+      "title": "Chicken Tikka Masala",
+      "description": "Marinated spiced chicken finished in a rich tomato and cream masala sauce."
+    },
+    {
+      "id": "recipe-victoria-sponge",
+      "path": "/recipe/victoria-sponge",
+      "file": "recipe/victoria-sponge/index.html",
+      "title": "Victoria Sponge Cake",
+      "description": "Equal-weight English sponge filled with raspberry jam and buttercream at Gas Mark 4."
+    },
+    {
+      "id": "recipe-roast-potatoes",
+      "path": "/recipe/roast-potatoes",
+      "file": "recipe/roast-potatoes/index.html",
+      "title": "Crisp Roast Potatoes in Dripping",
+      "description": "Parboiled, chuffed Maris Piper potatoes roasted in hot beef dripping."
+    },
+    {
+      "id": "recipe-lemon-drizzle",
+      "path": "/recipe/lemon-drizzle",
+      "file": "recipe/lemon-drizzle/index.html",
+      "title": "Lemon Drizzle Cake",
+      "description": "Classic British tea-time sponge finished hot with crunchy lemon-sugar glaze."
+    },
+    {
+      "id": "recipe-roast-lamb-mint",
+      "path": "/recipe/roast-lamb-mint",
+      "file": "recipe/roast-lamb-mint/index.html",
+      "title": "Roast Leg of Lamb with Mint Sauce",
+      "description": "Garlic-and-rosemary studded roast lamb cooked to a measured 70°C / 2-minute thermometer endpoint."
+    },
+    {
+      "id": "recipe-roast-chicken-bread-sauce",
+      "path": "/recipe/roast-chicken-bread-sauce",
+      "file": "recipe/roast-chicken-bread-sauce/index.html",
+      "title": "Roast Chicken with Bread Sauce",
+      "description": "Free-range roast chicken at Gas Mark 5 with clove-and-onion medieval bread sauce."
+    },
+    {
+      "id": "recipe-roast-pork-crackling",
+      "path": "/recipe/roast-pork-crackling",
+      "file": "recipe/roast-pork-crackling/index.html",
+      "title": "Roast Pork with Crackling & Apple Sauce",
+      "description": "High-heat Gas Mark 9 crackling blast followed by slow Gas Mark 3 shoulder roasting and Bramley apple sauce."
+    },
+    {
+      "id": "recipe-roast-goose",
+      "path": "/recipe/roast-goose",
+      "file": "recipe/roast-goose/index.html",
+      "title": "Roast Goose with Sage & Onion Stuffing",
+      "description": "Stuffed roast goose checked with a food thermometer to 74°C (165°F) before its 30-minute rest."
+    },
+    {
+      "id": "recipe-chicken-liver-pate",
+      "path": "/recipe/chicken-liver-pate",
+      "file": "recipe/chicken-liver-pate/index.html",
+      "title": "Chicken Liver Pâté",
+      "description": "Rich buttered chicken liver pâté cooked to the UK FSA 70°C / 2-minute thermometer endpoint."
+    },
+    {
+      "id": "recipe-liver-onions-bacon",
+      "path": "/recipe/liver-onions-bacon",
+      "file": "recipe/liver-onions-bacon/index.html",
+      "title": "Liver, Bacon & Onions",
+      "description": "Pan-fried calves' liver with crisp bacon and onions cooked to the 70°C / 2-minute thermometer endpoint."
+    },
+    {
+      "id": "recipe-cornish-pasty",
+      "path": "/recipe/cornish-pasty",
+      "file": "recipe/cornish-pasty/index.html",
+      "title": "The Cornish Pasty",
+      "description": "Hand-crimped beef skirt, potato, swede, and onion shortcrust pasty baked at Gas Mark 4."
+    }
+  ]
+}
