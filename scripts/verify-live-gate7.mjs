@@ -126,7 +126,7 @@ async function main() {
   // 6. Strict D1 Ledger JSON Check
   try {
     const raw = execSync(
-      'npx --yes wrangler d1 execute master-aeo-db --remote --command "SELECT d.id, d.domain, d.status, q.id as queue_id, q.status as queue_status FROM domains d JOIN action_queue q ON q.domain_id = d.id WHERE d.id = \'dom_bangersandmash\' AND q.id = 30 LIMIT 1;" --json',
+      'npx --yes wrangler d1 execute master-aeo-db --remote --command "SELECT d.id, d.domain, d.status, q.id as queue_id, q.issue_state as queue_status FROM domains d JOIN action_queue q ON q.domain_id = d.id WHERE d.id = \'dom_bangersandmash\' AND q.id = 30 LIMIT 1;" --json',
       { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] },
     );
     const parsed = JSON.parse(raw);

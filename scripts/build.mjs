@@ -322,12 +322,8 @@ fs.writeFileSync(
 
 fs.writeFileSync(
   path.join(DIST, '_redirects'),
-  `https://www.bangersandmash.uk/* https://bangersandmash.uk/:splat 301!
-http://www.bangersandmash.uk/* https://bangersandmash.uk/:splat 301!
-/seasonal /recipes 301
+  `/seasonal /recipes 301
 /cookies /privacy 302
-/categories/* /courses/:splat 301
-/recipes/:slug /recipe/:slug 301
 `,
   'utf8',
 );
