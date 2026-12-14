@@ -26,16 +26,20 @@
 - **Micro-Tool B:** Regional Sausage-to-Gravy Pairing & Casing Heat Calculator + 8 full-screen Butcher & Deli Counter Spec Modals.
 - **End-to-End Kitchen Utility:** `0.5x–3x` dual-unit scaler, Screen Wake Lock Cook Mode, Web Audio step timers, 4-Slot Anatomy of the Pub Plate, Count-Backwards Hosting Blueprint Clocks, 5-Aisle Smart Grocery Aggregator (`grocery-index.json`), Reverse-Pantry Matcher, **54-term** Gastropub Glossary (`/glossary/` + `/glossary.md` + `DefinedTermSet` JSON-LD), and AEO-safe Offline PWA (`/manifest.webmanifest`, `/sw.js`).
 - **AEO & Edge Contract (`fnd_bm_01`):** `134` AX `.md` mirrors (`133` indexed HTML routes + `/offline/` HTML/MD parity verified), `5` CITABLE landmarks + `#uk-oven-temperature-and-roast-reference`, `8` `navigator.modelContext` WebMCP tools, `/llms.txt` (`3609` bytes), `X-Robots-Tag: noindex` on `.md` and `/llms*.txt`, `/_aeo/*` `405` isolation, inert `/ga4.js`, and verbatim `/privacy` pause notice.
+- **Workers Static Assets Edge Fix:** Removed conflicting `_redirects` wildcard rules from [`scripts/build.mjs`](scripts/build.mjs) (preventing Workers Assets from rewriting `/recipes/index.html` via `/recipes/:slug`) and added directory fallback resolution (`${clean}/`) inside [`worker/worker.js`](worker/worker.js) so both extensionless (`/recipes`) and trailing-slash routes return `200 OK` on Cloudflare Edge.
 
 ---
 
-## 2. Verified Gate Results (Gates 1–4B)
+## 2. Verified Gate Results (Gates 1–7)
 
 - **Gate 1 (`npm run validate:recipes`):** `92/92` published recipes (`0` quarantined), `75` process plates, `54` glossary terms, `0` banned AI-slop terms, `0` external hotlinks, passive-rest & UK FSA checks verified.
 - **Gate 2 & Unit/Worker Tests:** Legal hygiene verified (`Oak & Main Developers LLC`, `contact@bangersandmash.uk`, corporate postal address only, FTC/UK ASA `rel="sponsored noopener noreferrer"`, `PUBLIC_MONETIZATION_ADS="false"`, `0` `AggregateRating`). `tests/unit/safety-and-rest-parity.test.mjs`: `4/4 passed`. `worker/test.mjs`: `4/4 passed`.
 - **Gate 3 (`npm run lint:aeo`):** `134` HTML pages paired `1:1` with `134` AX `.md` mirrors (`92` `Recipe` JSON-LD verified), `5` CITABLE landmarks + `#uk-oven-temperature-and-roast-reference`, `/llms.txt = 3609 B`, `8` WebMCP tools, `0` telemetry or rating violations.
 - **Gate 4A (`scripts/verify-gate4-browser.mjs`):** Headless Chrome Desktop (`1440x900`) & Mobile (`390x844`) across all `12` audited views: `CLS = 0` (`0` console/404 errors, `0` mobile overflow, `headerH = 68px`, `stageBroken = 0`, Mash/Gravy/Pantry/Search/Offline SW verified).
-- **Gate 4B (`scripts/verify-monetization-dryrun.mjs`):** Temporary `PUBLIC_MONETIZATION_ADS="true"` Headless Chrome dry-run passed with `CLS = 0`, `rectHeight = 110`, `insideWorkspace = false` on Desktop `/`, Desktop `/recipe/bangers-and-mash`, and Mobile `/recipe/bangersandmash`, and cleanly restored production `PUBLIC_MONETIZATION_ADS="false"`.
+- **Gate 4B (`scripts/verify-monetization-dryrun.mjs`):** Temporary `PUBLIC_MONETIZATION_ADS="true"` Headless Chrome dry-run passed with `CLS = 0`, `rectHeight = 110`, `insideWorkspace = false` on Desktop `/`, Desktop `/recipe/bangers-and-mash`, and Mobile `/recipe/bangers-and-mash`, and cleanly restored production `PUBLIC_MONETIZATION_ADS="false"`.
+- **Gate 5 (GitHub PR #30 & Edge Lock PR):** Merged PR #30 (`dc3903c`) into `claude/frontend-site-audit-g8zkms` with `7/7` checks passing/neutral (`CodeQL`, `aeo-gate`, `build-and-safety`, `Analyze (python)`, `Analyze (javascript-typescript)`, `Analyze (actions)`).
+- **Gate 6 (Cloudflare Pages, Worker & KV):** Deployed fallback Pages [`206e1525.bangersandmash.pages.dev`](https://206e1525.bangersandmash.pages.dev), Edge Worker `bangersandmash-v2` (Version ID `01f04777-5f86-45a2-94b2-97d50e99550a`), and synced `271` KV keys to `acdfe3e449874e9482758b647bac0559` via [`scripts/sync-portfolio-kv.mjs`](scripts/sync-portfolio-kv.mjs).
+- **Gate 7 (Live HTTPS & D1 Lock):** `node scripts/verify-live-gate7.mjs` passed `48/48` live checks on `https://bangersandmash.uk` (`0` failures: `www` -> apex `301`, `/_aeo/attribution` `405`, inert `/ga4.js`, `/privacy` notice, all core routes & `/recipes` `200`, `text/markdown` mirrors + `Accept` negotiation, `/llms.txt < 4096 B`, OG/process media, UK FSA endpoints, `404` on invalid slug, D1 ledger verification).
 
 ---
 

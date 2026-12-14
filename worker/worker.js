@@ -177,9 +177,10 @@ export default {
 
     // 8. HTML Page Route Resolution (supports both preserved extensionless and trailing-slash routes)
     if (!hasFileExt) {
+      const clean = pathname.replace(/\/$/, '');
       const candidateHtmlPaths = pathname === '/'
-        ? ['/index.html']
-        : [`${pathname.replace(/\/$/, '')}/index.html`, pathname];
+        ? ['/index.html', '/']
+        : [`${clean}/index.html`, `${clean}/`, pathname];
 
       for (const candidate of candidateHtmlPaths) {
         const pageRes = await fetchAssetPath(env, candidate);

@@ -10,7 +10,7 @@
   "ownerApproval": "GRANTED_KEVYN_JOHNSON_OAK_AND_MAIN_DEVELOPERS_LLC",
   "d1DatabaseId": "08051b3e-2423-4900-813b-774f368ec210",
   "kvNamespaceId": "acdfe3e449874e9482758b647bac0559",
-  "currentPhase": "GATE_5_PR_AND_CI",
+  "currentPhase": "RESOLVED_PRODUCTION_LOCKED",
   "recipeBatches": {
     "batch_1_001_031": "COMPLETED",
     "batch_2_032_062": "COMPLETED",
@@ -21,7 +21,10 @@
     "GATE_2_LEGAL_ZERO_TELEMETRY_PRIVACY",
     "GATE_3_BUILD_AEO_MIRRORS_WEBMCP",
     "GATE_4A_BROWSER_CLS_ZERO_UX",
-    "GATE_4B_MONETIZATION_DRYRUN_CLS_ZERO"
+    "GATE_4B_MONETIZATION_DRYRUN_CLS_ZERO",
+    "GATE_5_PR_AND_GREEN_CI",
+    "GATE_6_CLOUDFLARE_PAGES_WORKER_KV",
+    "GATE_7_LIVE_HTTPS_D1_LOCK"
   ],
   "publishedRecipeCount": 92,
   "quarantinedStubCount": 0,
@@ -29,5 +32,9 @@
   "ogSocialCardCount": 105,
   "processPlateCount": 75,
   "axMirrorPairCount": 134,
-  "status": "LOCAL_GATES_1_4_VERIFIED"
+  "cloudflareWorkerVersionId": "01f04777-5f86-45a2-94b2-97d50e99550a",
+  "cloudflarePagesUrl": "https://206e1525.bangersandmash.pages.dev",
+  "kvSyncedKeys": 271,
+  "liveGate7ChecksPassed": "48/48",
+  "status": "GOLDEN_MASTER_LOCKED"
 }
