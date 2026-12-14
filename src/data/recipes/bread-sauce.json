@@ -1,0 +1,208 @@
+{
+  "id": "064",
+  "slug": "bread-sauce",
+  "status": "published",
+  "titleEn": "Bread Sauce",
+  "titleRegional": "Medieval Manor Houses · Medieval",
+  "pronunciationEn": "[bred sawss]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Last living survivor of medieval thickened sauces in Britain, swapping almond milk for whole milk infused slowly with a clove-studded onion.",
+  "spoSummary": "England’s surviving medieval Bread Sauce infuses whole milk gently below simmer with a clove-studded onion and two bay leaves across a mandatory 30-minute off-heat soak before straining cleanly, stirring fresh crustless white crumbs 4 minutes thick, and finishing velvety with salted butter, double cream, and freshly grated nutmeg.",
+  "headnote": "Traceable virtually unbroken straight back to Tudor and medieval banquet thickened \"sops in milke\" predating wheat-flour roux entirely, classic English Bread Sauce turns five store-cupboard staples into aromatic comfort beside crisp roast chicken and Christmas goose. Two critical technique steps elevate humble milk-and-crumbs into culinary excellence: first, pushing six crisp cloves firmly into a peeled whole brown onion before bringing whole milk just to a steaming shiver and steeping covered OFF heat for 30 full minutes fills cold dairy evenly with fragrant eugenol warmth without scalding thin protein skins onto the pan bottom; second, cutting crusty brown bread edges cleanly off day-old white Pullman loaf before crumbling fresh soft crumbs keeps sauce glistening pure snowy ivory beside gentle double cream and fresh grated nutmeg.",
+  "course": "onion-gravies-ale-jus-and-liquor",
+  "legacyCollection": "sides",
+  "region": "lincolnshire-and-midlands",
+  "countyOrigin": "Medieval Manor Houses (Cloved-Milk Tradition)",
+  "era": "Medieval",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Medieval-Heritage"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "passiveMinutes": 30,
+    "restSummary": "Mandatory 30-minute off-heat milk infusion so clove, bay leaf, and sweet onion permeate dairy cleanly.",
+    "totalMinutes": 65
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 6,
+    "unitLabel": "servings",
+    "portionSizeMetric": "300 ml generous ladle",
+    "portionSizeUs": "1 1/4 cups ladle",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 500,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "cups",
+          "item": "Whole milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Onion studded with 6 cloves",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Bay leaves",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Fresh white breadcrumbs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 25,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "tbsp",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Double cream",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Salt",
+          "prepNote": "white pepper, grated nutmeg",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "30-Min Cloved-Onion & Bay Milk Steep",
+      "instruction": "Peel whole onion leaving root neat and firmly jab six whole dried cloves into upper rings cleanly alongside two crisp bay leaves. Submerge inside cold whole milk inside heavy saucepan, warm carefully strictly up to faint edge simmer (zero vigorous rolling boil!), cover lid tight and steep completely off flame 30 full minutes.",
+      "timerMinutes": 35,
+      "sensoryCue": "Warm dairy perfumed deeply aromatic sweet spice smells distinctly comforting winter roast."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Strain Clear & Fresh White Crumb Simmer",
+      "instruction": "Remove clove-onion and bay leaves cleanly from aromatic warm milk. Stir fresh fine crustless white bread crumbs steadily inside over low-medium heat, simmering patiently 3–4 minutes stirring slowly as fresh breadcrumbs swell thick velvety porridge.",
+      "timerMinutes": 8,
+      "sensoryCue": "Lumpy wet crumbs plump cleanly into smooth satin ivory thickness."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Salted Butter, Double Cream & White Pepper",
+      "instruction": "Pull saucepan clean off flame folding cold salted butter knob, double cream, bright white pepper, freshly grated nutmeg, and bold sea salt gently through before ladling into warm sauceboat.",
+      "timerMinutes": 2,
+      "sensoryCue": "Glistening velvet pure ivory sauce holds soft spoon ribbons cleanly without dark speckling."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Heavy stiff concrete cement brick rather than flowing sauce",
+      "rootCause": "Picked dusty bone-dry packaged toasted panko crumbs absorbing triple normal milk.",
+      "immediateFix": "Always mill day-old soft white supermarket/bakery loaf crustless fresh, thinning stiff pot effortlessly with warm milk splashes."
+    },
+    {
+      "symptom": "Burnt brown scorched dairy crust ruining delicate milk colour",
+      "rootCause": "Boiled uncovered whole milk rapidly while neglecting bottom scrape.",
+      "immediateFix": "Wait strictly at faint tremble point killing flame immediately to steep covered 30 minutes cleanly."
+    },
+    {
+      "symptom": "Dark peppery dirt specks marring snowy white bowl",
+      "rootCause": "Used dark brown toast crusts or ground black pepper.",
+      "immediateFix": "Trim firm outer brown bread rims completely off and strictly grind bright white peppercorns + fresh whole nutmeg."
+    }
+  ],
+  "chefTips": [
+    "Make entire cloved milk-and-crumb base seamlessly 24 hours before Sunday dinner; gentle warming on back burner with splash whole milk revives it effortlessly.",
+    "Leftovers bake superbly spread underneath roasted cheddar-topped chicken sandwiches."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "roast-chicken-bread-sauce",
+    "roast-goose",
+    "roast-potatoes"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose crustless day-old firm white sandwich Pullman or bakery French loaf blitzed roughly fresh alongside whole dairy milk and whole cloves.",
+    "structuralBreakers": "Never build medieval bread sauce with dried seasoned Italian croutons or orange boxed panko."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/bread-sauce-16x9.avif",
+    "hero16x9Webp": "/images/recipes/bread-sauce-16x9.webp",
+    "card4x3": "/images/recipes/bread-sauce-4x3.avif",
+    "card4x3Webp": "/images/recipes/bread-sauce-4x3.webp",
+    "square1x1": "/images/recipes/bread-sauce-1x1.webp",
+    "ogCard": "/images/og/bread-sauce.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Bread Sauce plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/bread-sauce",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

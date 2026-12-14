@@ -1,0 +1,232 @@
+{
+  "id": "078",
+  "slug": "dorset-apple-cake",
+  "status": "published",
+  "titleEn": "Dorset Apple Cake",
+  "titleRegional": "Dorset Cider Orchards & Tearooms · Orchard country tradition",
+  "pronunciationEn": "[DAW-sit AP-uhl kayk]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Country tearoom slab packing tart diced Bramley apples thickly into spiced butter batter baked under crunchy demerara.",
+  "spoSummary": "Tearoom Dorset Apple Cake crowds sour diced Bramley or sharp eating apples lavishly into spiced butter pound cake batter crowned cleanly with crunchy demerara sugar crystals baked 55 minutes at 180 °C and settled 15 minutes before slabbing hot beside melting clotted cream.",
+  "headnote": "Anchoring country orchard tearooms straight along the Jurassic Coast since nineteenth-century cider farms thrived, comforting Dorset Apple Cake celebrates stark ratio inversion: piling twice as much crisp sour fruit inside gently spiced butter batter until baked sponge essentially becomes creamy apple pudding cake crusted cleanly with burnt amber sugar. Choosing authentic tart high-malic Bramley or sharp sharp-tasting apples peeled and chopped into sturdy 1.5 cm dice ensures juicy fruit chunks soften tender cleanly inside 55 minutes at 180 °C (350 °F) instead of disappearing into mushy bland sweet syrup. Sticking strictly to firm salted butter-and-sugar creaming topped generously with coarse raw demerara crystals creates nutty crisp crust, settling 15 brief minutes inside tin before slicing generous squares melted thickly under Cornish or Devon clotted cream.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "baking",
+  "region": "west-country-and-gloucester",
+  "countyOrigin": "Dorset Cider Orchards & Tearooms",
+  "era": "Orchard country tradition",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Tearoom-Favourite"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Fish"
+  ],
+  "timings": {
+    "prepMinutes": 20,
+    "cookMinutes": 55,
+    "passiveMinutes": 15,
+    "restSummary": "15-minute tin settle so apple-dense crumb holds clean wedge structure beneath melted clotted cream.",
+    "totalMinutes": 90
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 180,
+      "fanCelsius": 160,
+      "fahrenheit": 350,
+      "gasMark": "Gas 4",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 8,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 225,
+          "metricUnit": "g",
+          "usQty": 8,
+          "usUnit": "oz",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 225,
+          "metricUnit": "g",
+          "usQty": 1.25,
+          "usUnit": "cups",
+          "item": "Caster sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "whole",
+          "usQty": 3,
+          "usUnit": "whole",
+          "item": "Eggs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 225,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "cups",
+          "item": "Self-raising flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 8,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Baking powder",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Mixed spice",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Bramley or sharp eating apples",
+          "prepNote": "peeled and diced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Demerara sugar",
+          "prepNote": "to finish",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Clotted cream",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Spiced Pound Batter & Generous Apple Fold",
+      "instruction": "Preheat oven to 180 °C / 350 °F (fan 160 °C, gas 4); grease and parchment-line deep 20 cm round cake tin. Beat soft butter and caster sugar pale creamy, add free-range eggs gradually cleanly beating smooth, then fold sifted self-raising flour, baking powder, and warm mixed spice together. Gently stir peeled cored crisp diced sour apples through thick stiff batter.",
+      "timerMinutes": 15,
+      "sensoryCue": "Heavily laden fruit clumps visibly inside thick pale spiced sponge paste."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Demerara Crust Scatter & 55-Min Bake",
+      "instruction": "Spoon fruit-heavy batter level across lined tin smoothing top neatly, scatter generous demerara crystal coat across whole crown, and bake 50–55 minutes evenly golden until puffed amber and skewer inserted carefully through central sponge comes out crumb-clean.",
+      "timerMinutes": 55,
+      "sensoryCue": "Crunchy caramelised brown sugar sparkles across puffy orchard spice sponge."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "15-Min Settling Rest & Clotted Cream Serve",
+      "instruction": "Leave settled inside warm cake tin on wire rack 15 full minutes so steamed orchard fruit moisture settles peacefully into surrounding sponge before lifting neatly for warm slabs topped generously under cool clotted cream or vanilla custard.",
+      "timerMinutes": 15,
+      "sensoryCue": "Tender melting warm apples contrast briskly against crisp crunchy brown-sugar top."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Damp heavy soggy wet grey line running across bottom plate",
+      "rootCause": "Picked overly juicy watery dessert eating pears/apples or diced fruit tiny 2 mm leaking juices fast.",
+      "immediateFix": "Stick strictly to tart firm cooking apples chopped generous 1.5 cm chunks dusted lightly inside measured flour before folding."
+    },
+    {
+      "symptom": "Sweet cloying plain pudding lacking sharp orchard bounce",
+      "rootCause": "Baked bland sweet Red Delicious apples leaving out sour tart edge.",
+      "immediateFix": "Choose sharp green Bramley or Granny Smith apples splashed gently with quick lemon toss pre-fold."
+    },
+    {
+      "symptom": "Charred dark burnt bitter top over liquid core",
+      "rootCause": "Poured heavy demerara over high oven element without lower centre shelf.",
+      "immediateFix": "Bake calmly mid-shelf shielding lightly with loose parchment tent over last 15 min if needed."
+    }
+  ],
+  "chefTips": [
+    "A handful of cold plump sultanas tossed softly inside apples gives delightful classic tearoom variation.",
+    "Reheat cooled chilled squares briefly inside toaster oven or warm oven returning crunchy demerara gloss magically."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "scones-clotted-cream",
+    "apple-crumble",
+    "lardy-cake"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Combine tart Granny Smith or Northern Spy apples, European 82% salted butter, English mixed spice, and coarse golden turbinado/demerara sugar.",
+    "structuralBreakers": "Never bake with soft tinned wet pie-apple mush or mealy sweet supermarket apples."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/dorset-apple-cake-16x9.avif",
+    "hero16x9Webp": "/images/recipes/dorset-apple-cake-16x9.webp",
+    "card4x3": "/images/recipes/dorset-apple-cake-4x3.avif",
+    "card4x3Webp": "/images/recipes/dorset-apple-cake-4x3.webp",
+    "square1x1": "/images/recipes/dorset-apple-cake-1x1.webp",
+    "ogCard": "/images/og/dorset-apple-cake.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Dorset Apple Cake plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/dorset-apple-cake",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

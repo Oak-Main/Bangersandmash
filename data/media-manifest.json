@@ -1,0 +1,4305 @@
+{
+  "generatedAt": "2026-12-14T17:26:10.139Z",
+  "recipeCount": 92,
+  "ogCardCount": 105,
+  "processPlateCount": 75,
+  "minContrastRatio": 7.97,
+  "maxHeroBytes": 116406,
+  "maxCardBytes": 72344,
+  "maxOgBytes": 76230,
+  "maxPlateAvif": 26742,
+  "maxPlateWebp": 31800,
+  "zeroExternalHotlinks": true,
+  "assets": {
+    "/images/recipes/apple-crumble-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 89624,
+      "sourceUrl": "https://bangersandmash.uk/recipe/apple-crumble"
+    },
+    "/images/recipes/apple-crumble-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 106130,
+      "sourceUrl": "https://bangersandmash.uk/recipe/apple-crumble"
+    },
+    "/images/recipes/apple-crumble-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 38282,
+      "sourceUrl": "https://bangersandmash.uk/recipe/apple-crumble"
+    },
+    "/images/recipes/apple-crumble-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 49490,
+      "sourceUrl": "https://bangersandmash.uk/recipe/apple-crumble"
+    },
+    "/images/recipes/apple-crumble-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 51190,
+      "sourceUrl": "https://bangersandmash.uk/recipe/apple-crumble"
+    },
+    "/images/og/apple-crumble.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 62286,
+      "sourceUrl": "https://bangersandmash.uk/recipe/apple-crumble"
+    },
+    "/images/recipes/bacon-butty-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 70157,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bacon-butty"
+    },
+    "/images/recipes/bacon-butty-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 81462,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bacon-butty"
+    },
+    "/images/recipes/bacon-butty-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 50129,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bacon-butty"
+    },
+    "/images/recipes/bacon-butty-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 47106,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bacon-butty"
+    },
+    "/images/recipes/bacon-butty-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 43538,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bacon-butty"
+    },
+    "/images/og/bacon-butty.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 41580,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bacon-butty"
+    },
+    "/images/recipes/bakewell-tart-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 80738,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bakewell-tart"
+    },
+    "/images/recipes/bakewell-tart-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 101062,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bakewell-tart"
+    },
+    "/images/recipes/bakewell-tart-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 54326,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bakewell-tart"
+    },
+    "/images/recipes/bakewell-tart-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 54898,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bakewell-tart"
+    },
+    "/images/recipes/bakewell-tart-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 48510,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bakewell-tart"
+    },
+    "/images/og/bakewell-tart.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 67504,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bakewell-tart"
+    },
+    "/images/recipes/bangers-and-mash-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 83466,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bangers-and-mash"
+    },
+    "/images/recipes/bangers-and-mash-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 97178,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bangers-and-mash"
+    },
+    "/images/recipes/bangers-and-mash-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53667,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bangers-and-mash"
+    },
+    "/images/recipes/bangers-and-mash-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 50410,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bangers-and-mash"
+    },
+    "/images/recipes/bangers-and-mash-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 43876,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bangers-and-mash"
+    },
+    "/images/og/bangers-and-mash.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 60294,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bangers-and-mash"
+    },
+    "/images/process/bangers-and-mash-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 14191,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bangers-and-mash"
+    },
+    "/images/process/bangers-and-mash-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17326,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bangers-and-mash"
+    },
+    "/images/process/bangers-and-mash-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16743,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bangers-and-mash"
+    },
+    "/images/process/bangers-and-mash-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 20674,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bangers-and-mash"
+    },
+    "/images/process/bangers-and-mash-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 21851,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bangers-and-mash"
+    },
+    "/images/process/bangers-and-mash-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 24862,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bangers-and-mash"
+    },
+    "/images/recipes/banoffee-pie-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 94426,
+      "sourceUrl": "https://bangersandmash.uk/recipe/banoffee-pie"
+    },
+    "/images/recipes/banoffee-pie-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 112902,
+      "sourceUrl": "https://bangersandmash.uk/recipe/banoffee-pie"
+    },
+    "/images/recipes/banoffee-pie-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 39925,
+      "sourceUrl": "https://bangersandmash.uk/recipe/banoffee-pie"
+    },
+    "/images/recipes/banoffee-pie-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53202,
+      "sourceUrl": "https://bangersandmash.uk/recipe/banoffee-pie"
+    },
+    "/images/recipes/banoffee-pie-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 53644,
+      "sourceUrl": "https://bangersandmash.uk/recipe/banoffee-pie"
+    },
+    "/images/og/banoffee-pie.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 68238,
+      "sourceUrl": "https://bangersandmash.uk/recipe/banoffee-pie"
+    },
+    "/images/recipes/battenberg-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 73532,
+      "sourceUrl": "https://bangersandmash.uk/recipe/battenberg"
+    },
+    "/images/recipes/battenberg-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 87000,
+      "sourceUrl": "https://bangersandmash.uk/recipe/battenberg"
+    },
+    "/images/recipes/battenberg-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 46842,
+      "sourceUrl": "https://bangersandmash.uk/recipe/battenberg"
+    },
+    "/images/recipes/battenberg-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53564,
+      "sourceUrl": "https://bangersandmash.uk/recipe/battenberg"
+    },
+    "/images/recipes/battenberg-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 44382,
+      "sourceUrl": "https://bangersandmash.uk/recipe/battenberg"
+    },
+    "/images/og/battenberg.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 42370,
+      "sourceUrl": "https://bangersandmash.uk/recipe/battenberg"
+    },
+    "/images/recipes/beef-ale-casserole-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 75242,
+      "sourceUrl": "https://bangersandmash.uk/recipe/beef-ale-casserole"
+    },
+    "/images/recipes/beef-ale-casserole-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 91094,
+      "sourceUrl": "https://bangersandmash.uk/recipe/beef-ale-casserole"
+    },
+    "/images/recipes/beef-ale-casserole-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 50808,
+      "sourceUrl": "https://bangersandmash.uk/recipe/beef-ale-casserole"
+    },
+    "/images/recipes/beef-ale-casserole-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 50928,
+      "sourceUrl": "https://bangersandmash.uk/recipe/beef-ale-casserole"
+    },
+    "/images/recipes/beef-ale-casserole-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 45510,
+      "sourceUrl": "https://bangersandmash.uk/recipe/beef-ale-casserole"
+    },
+    "/images/og/beef-ale-casserole.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 54856,
+      "sourceUrl": "https://bangersandmash.uk/recipe/beef-ale-casserole"
+    },
+    "/images/recipes/beef-wellington-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 88837,
+      "sourceUrl": "https://bangersandmash.uk/recipe/beef-wellington"
+    },
+    "/images/recipes/beef-wellington-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 105668,
+      "sourceUrl": "https://bangersandmash.uk/recipe/beef-wellington"
+    },
+    "/images/recipes/beef-wellington-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 39986,
+      "sourceUrl": "https://bangersandmash.uk/recipe/beef-wellington"
+    },
+    "/images/recipes/beef-wellington-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51574,
+      "sourceUrl": "https://bangersandmash.uk/recipe/beef-wellington"
+    },
+    "/images/recipes/beef-wellington-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 52254,
+      "sourceUrl": "https://bangersandmash.uk/recipe/beef-wellington"
+    },
+    "/images/og/beef-wellington.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 46454,
+      "sourceUrl": "https://bangersandmash.uk/recipe/beef-wellington"
+    },
+    "/images/recipes/black-pudding-egg-toast-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 72013,
+      "sourceUrl": "https://bangersandmash.uk/recipe/black-pudding-egg-toast"
+    },
+    "/images/recipes/black-pudding-egg-toast-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 86536,
+      "sourceUrl": "https://bangersandmash.uk/recipe/black-pudding-egg-toast"
+    },
+    "/images/recipes/black-pudding-egg-toast-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51524,
+      "sourceUrl": "https://bangersandmash.uk/recipe/black-pudding-egg-toast"
+    },
+    "/images/recipes/black-pudding-egg-toast-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 50682,
+      "sourceUrl": "https://bangersandmash.uk/recipe/black-pudding-egg-toast"
+    },
+    "/images/recipes/black-pudding-egg-toast-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 47236,
+      "sourceUrl": "https://bangersandmash.uk/recipe/black-pudding-egg-toast"
+    },
+    "/images/og/black-pudding-egg-toast.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 37574,
+      "sourceUrl": "https://bangersandmash.uk/recipe/black-pudding-egg-toast"
+    },
+    "/images/recipes/braised-red-cabbage-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 91304,
+      "sourceUrl": "https://bangersandmash.uk/recipe/braised-red-cabbage"
+    },
+    "/images/recipes/braised-red-cabbage-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 109320,
+      "sourceUrl": "https://bangersandmash.uk/recipe/braised-red-cabbage"
+    },
+    "/images/recipes/braised-red-cabbage-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 42593,
+      "sourceUrl": "https://bangersandmash.uk/recipe/braised-red-cabbage"
+    },
+    "/images/recipes/braised-red-cabbage-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 54612,
+      "sourceUrl": "https://bangersandmash.uk/recipe/braised-red-cabbage"
+    },
+    "/images/recipes/braised-red-cabbage-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 54608,
+      "sourceUrl": "https://bangersandmash.uk/recipe/braised-red-cabbage"
+    },
+    "/images/og/braised-red-cabbage.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 56468,
+      "sourceUrl": "https://bangersandmash.uk/recipe/braised-red-cabbage"
+    },
+    "/images/recipes/bread-butter-pudding-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 89175,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bread-butter-pudding"
+    },
+    "/images/recipes/bread-butter-pudding-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 103982,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bread-butter-pudding"
+    },
+    "/images/recipes/bread-butter-pudding-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 40925,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bread-butter-pudding"
+    },
+    "/images/recipes/bread-butter-pudding-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51032,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bread-butter-pudding"
+    },
+    "/images/recipes/bread-butter-pudding-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 52300,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bread-butter-pudding"
+    },
+    "/images/og/bread-butter-pudding.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 55302,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bread-butter-pudding"
+    },
+    "/images/recipes/bread-sauce-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 70372,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bread-sauce"
+    },
+    "/images/recipes/bread-sauce-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 81532,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bread-sauce"
+    },
+    "/images/recipes/bread-sauce-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 47046,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bread-sauce"
+    },
+    "/images/recipes/bread-sauce-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 52678,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bread-sauce"
+    },
+    "/images/recipes/bread-sauce-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 42194,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bread-sauce"
+    },
+    "/images/og/bread-sauce.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 42908,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bread-sauce"
+    },
+    "/images/recipes/bubble-and-squeak-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 92474,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bubble-and-squeak"
+    },
+    "/images/recipes/bubble-and-squeak-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 114408,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bubble-and-squeak"
+    },
+    "/images/recipes/bubble-and-squeak-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 39064,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bubble-and-squeak"
+    },
+    "/images/recipes/bubble-and-squeak-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 52290,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bubble-and-squeak"
+    },
+    "/images/recipes/bubble-and-squeak-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 51512,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bubble-and-squeak"
+    },
+    "/images/og/bubble-and-squeak.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 48554,
+      "sourceUrl": "https://bangersandmash.uk/recipe/bubble-and-squeak"
+    },
+    "/images/recipes/cauliflower-cheese-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 70689,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cauliflower-cheese"
+    },
+    "/images/recipes/cauliflower-cheese-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 83484,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cauliflower-cheese"
+    },
+    "/images/recipes/cauliflower-cheese-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 54942,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cauliflower-cheese"
+    },
+    "/images/recipes/cauliflower-cheese-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 52490,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cauliflower-cheese"
+    },
+    "/images/recipes/cauliflower-cheese-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 48932,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cauliflower-cheese"
+    },
+    "/images/og/cauliflower-cheese.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 35856,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cauliflower-cheese"
+    },
+    "/images/recipes/cheese-onion-pie-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 75938,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cheese-onion-pie"
+    },
+    "/images/recipes/cheese-onion-pie-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 87860,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cheese-onion-pie"
+    },
+    "/images/recipes/cheese-onion-pie-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 55193,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cheese-onion-pie"
+    },
+    "/images/recipes/cheese-onion-pie-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51762,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cheese-onion-pie"
+    },
+    "/images/recipes/cheese-onion-pie-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 47104,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cheese-onion-pie"
+    },
+    "/images/og/cheese-onion-pie.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 43490,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cheese-onion-pie"
+    },
+    "/images/recipes/chelsea-buns-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 72629,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chelsea-buns"
+    },
+    "/images/recipes/chelsea-buns-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 85350,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chelsea-buns"
+    },
+    "/images/recipes/chelsea-buns-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 50929,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chelsea-buns"
+    },
+    "/images/recipes/chelsea-buns-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 47816,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chelsea-buns"
+    },
+    "/images/recipes/chelsea-buns-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 43990,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chelsea-buns"
+    },
+    "/images/og/chelsea-buns.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 40124,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chelsea-buns"
+    },
+    "/images/recipes/chicken-liver-pate-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 87957,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-liver-pate"
+    },
+    "/images/recipes/chicken-liver-pate-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 104368,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-liver-pate"
+    },
+    "/images/recipes/chicken-liver-pate-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 55071,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-liver-pate"
+    },
+    "/images/recipes/chicken-liver-pate-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 52636,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-liver-pate"
+    },
+    "/images/recipes/chicken-liver-pate-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 45446,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-liver-pate"
+    },
+    "/images/og/chicken-liver-pate.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 54634,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-liver-pate"
+    },
+    "/images/process/chicken-liver-pate-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 13655,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-liver-pate"
+    },
+    "/images/process/chicken-liver-pate-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16474,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-liver-pate"
+    },
+    "/images/process/chicken-liver-pate-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 14812,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-liver-pate"
+    },
+    "/images/process/chicken-liver-pate-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 18242,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-liver-pate"
+    },
+    "/images/process/chicken-liver-pate-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 19635,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-liver-pate"
+    },
+    "/images/process/chicken-liver-pate-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 22140,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-liver-pate"
+    },
+    "/images/recipes/chicken-mushroom-pie-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 83159,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-mushroom-pie"
+    },
+    "/images/recipes/chicken-mushroom-pie-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 95818,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-mushroom-pie"
+    },
+    "/images/recipes/chicken-mushroom-pie-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53946,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-mushroom-pie"
+    },
+    "/images/recipes/chicken-mushroom-pie-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 49854,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-mushroom-pie"
+    },
+    "/images/recipes/chicken-mushroom-pie-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 45602,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-mushroom-pie"
+    },
+    "/images/og/chicken-mushroom-pie.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 54696,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-mushroom-pie"
+    },
+    "/images/recipes/chicken-tikka-masala-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 105893,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-tikka-masala"
+    },
+    "/images/recipes/chicken-tikka-masala-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 102230,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-tikka-masala"
+    },
+    "/images/recipes/chicken-tikka-masala-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 45289,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-tikka-masala"
+    },
+    "/images/recipes/chicken-tikka-masala-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51532,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-tikka-masala"
+    },
+    "/images/recipes/chicken-tikka-masala-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 50392,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-tikka-masala"
+    },
+    "/images/og/chicken-tikka-masala.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 58554,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-tikka-masala"
+    },
+    "/images/process/chicken-tikka-masala-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 14329,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-tikka-masala"
+    },
+    "/images/process/chicken-tikka-masala-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17808,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-tikka-masala"
+    },
+    "/images/process/chicken-tikka-masala-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 18225,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-tikka-masala"
+    },
+    "/images/process/chicken-tikka-masala-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 23182,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-tikka-masala"
+    },
+    "/images/process/chicken-tikka-masala-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 26635,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-tikka-masala"
+    },
+    "/images/process/chicken-tikka-masala-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 31800,
+      "sourceUrl": "https://bangersandmash.uk/recipe/chicken-tikka-masala"
+    },
+    "/images/recipes/christmas-pudding-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 62507,
+      "sourceUrl": "https://bangersandmash.uk/recipe/christmas-pudding"
+    },
+    "/images/recipes/christmas-pudding-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 72168,
+      "sourceUrl": "https://bangersandmash.uk/recipe/christmas-pudding"
+    },
+    "/images/recipes/christmas-pudding-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 46386,
+      "sourceUrl": "https://bangersandmash.uk/recipe/christmas-pudding"
+    },
+    "/images/recipes/christmas-pudding-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 52240,
+      "sourceUrl": "https://bangersandmash.uk/recipe/christmas-pudding"
+    },
+    "/images/recipes/christmas-pudding-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 41628,
+      "sourceUrl": "https://bangersandmash.uk/recipe/christmas-pudding"
+    },
+    "/images/og/christmas-pudding.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 34078,
+      "sourceUrl": "https://bangersandmash.uk/recipe/christmas-pudding"
+    },
+    "/images/recipes/cornish-pasty-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 62710,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cornish-pasty"
+    },
+    "/images/recipes/cornish-pasty-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 73114,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cornish-pasty"
+    },
+    "/images/recipes/cornish-pasty-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 42974,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cornish-pasty"
+    },
+    "/images/recipes/cornish-pasty-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 48776,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cornish-pasty"
+    },
+    "/images/recipes/cornish-pasty-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 35750,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cornish-pasty"
+    },
+    "/images/og/cornish-pasty.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 33848,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cornish-pasty"
+    },
+    "/images/process/cornish-pasty-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 13611,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cornish-pasty"
+    },
+    "/images/process/cornish-pasty-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16644,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cornish-pasty"
+    },
+    "/images/process/cornish-pasty-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 15293,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cornish-pasty"
+    },
+    "/images/process/cornish-pasty-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 19544,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cornish-pasty"
+    },
+    "/images/process/cornish-pasty-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17349,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cornish-pasty"
+    },
+    "/images/process/cornish-pasty-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 21064,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cornish-pasty"
+    },
+    "/images/recipes/cottage-pie-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 82107,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cottage-pie"
+    },
+    "/images/recipes/cottage-pie-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 97894,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cottage-pie"
+    },
+    "/images/recipes/cottage-pie-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 38955,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cottage-pie"
+    },
+    "/images/recipes/cottage-pie-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 50684,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cottage-pie"
+    },
+    "/images/recipes/cottage-pie-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 53836,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cottage-pie"
+    },
+    "/images/og/cottage-pie.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 46422,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cottage-pie"
+    },
+    "/images/process/cottage-pie-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 13772,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cottage-pie"
+    },
+    "/images/process/cottage-pie-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16868,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cottage-pie"
+    },
+    "/images/process/cottage-pie-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17574,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cottage-pie"
+    },
+    "/images/process/cottage-pie-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 22162,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cottage-pie"
+    },
+    "/images/process/cottage-pie-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 24916,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cottage-pie"
+    },
+    "/images/process/cottage-pie-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 28634,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cottage-pie"
+    },
+    "/images/recipes/cream-mushroom-soup-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 64592,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cream-mushroom-soup"
+    },
+    "/images/recipes/cream-mushroom-soup-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 73830,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cream-mushroom-soup"
+    },
+    "/images/recipes/cream-mushroom-soup-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 44568,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cream-mushroom-soup"
+    },
+    "/images/recipes/cream-mushroom-soup-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 49578,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cream-mushroom-soup"
+    },
+    "/images/recipes/cream-mushroom-soup-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 38856,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cream-mushroom-soup"
+    },
+    "/images/og/cream-mushroom-soup.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 47700,
+      "sourceUrl": "https://bangersandmash.uk/recipe/cream-mushroom-soup"
+    },
+    "/images/recipes/crumpets-butter-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 99079,
+      "sourceUrl": "https://bangersandmash.uk/recipe/crumpets-butter"
+    },
+    "/images/recipes/crumpets-butter-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 112804,
+      "sourceUrl": "https://bangersandmash.uk/recipe/crumpets-butter"
+    },
+    "/images/recipes/crumpets-butter-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 40935,
+      "sourceUrl": "https://bangersandmash.uk/recipe/crumpets-butter"
+    },
+    "/images/recipes/crumpets-butter-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 49274,
+      "sourceUrl": "https://bangersandmash.uk/recipe/crumpets-butter"
+    },
+    "/images/recipes/crumpets-butter-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 53156,
+      "sourceUrl": "https://bangersandmash.uk/recipe/crumpets-butter"
+    },
+    "/images/og/crumpets-butter.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 59866,
+      "sourceUrl": "https://bangersandmash.uk/recipe/crumpets-butter"
+    },
+    "/images/recipes/dorset-apple-cake-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 94047,
+      "sourceUrl": "https://bangersandmash.uk/recipe/dorset-apple-cake"
+    },
+    "/images/recipes/dorset-apple-cake-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 116406,
+      "sourceUrl": "https://bangersandmash.uk/recipe/dorset-apple-cake"
+    },
+    "/images/recipes/dorset-apple-cake-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 40883,
+      "sourceUrl": "https://bangersandmash.uk/recipe/dorset-apple-cake"
+    },
+    "/images/recipes/dorset-apple-cake-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 49158,
+      "sourceUrl": "https://bangersandmash.uk/recipe/dorset-apple-cake"
+    },
+    "/images/recipes/dorset-apple-cake-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 48610,
+      "sourceUrl": "https://bangersandmash.uk/recipe/dorset-apple-cake"
+    },
+    "/images/og/dorset-apple-cake.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 55284,
+      "sourceUrl": "https://bangersandmash.uk/recipe/dorset-apple-cake"
+    },
+    "/images/recipes/dover-sole-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 85678,
+      "sourceUrl": "https://bangersandmash.uk/recipe/dover-sole"
+    },
+    "/images/recipes/dover-sole-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 102980,
+      "sourceUrl": "https://bangersandmash.uk/recipe/dover-sole"
+    },
+    "/images/recipes/dover-sole-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 41538,
+      "sourceUrl": "https://bangersandmash.uk/recipe/dover-sole"
+    },
+    "/images/recipes/dover-sole-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53802,
+      "sourceUrl": "https://bangersandmash.uk/recipe/dover-sole"
+    },
+    "/images/recipes/dover-sole-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 47530,
+      "sourceUrl": "https://bangersandmash.uk/recipe/dover-sole"
+    },
+    "/images/og/dover-sole.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 44208,
+      "sourceUrl": "https://bangersandmash.uk/recipe/dover-sole"
+    },
+    "/images/recipes/dressed-crab-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 75811,
+      "sourceUrl": "https://bangersandmash.uk/recipe/dressed-crab"
+    },
+    "/images/recipes/dressed-crab-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 91100,
+      "sourceUrl": "https://bangersandmash.uk/recipe/dressed-crab"
+    },
+    "/images/recipes/dressed-crab-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51716,
+      "sourceUrl": "https://bangersandmash.uk/recipe/dressed-crab"
+    },
+    "/images/recipes/dressed-crab-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 52006,
+      "sourceUrl": "https://bangersandmash.uk/recipe/dressed-crab"
+    },
+    "/images/recipes/dressed-crab-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 49852,
+      "sourceUrl": "https://bangersandmash.uk/recipe/dressed-crab"
+    },
+    "/images/og/dressed-crab.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 41354,
+      "sourceUrl": "https://bangersandmash.uk/recipe/dressed-crab"
+    },
+    "/images/recipes/eccles-cakes-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 98270,
+      "sourceUrl": "https://bangersandmash.uk/recipe/eccles-cakes"
+    },
+    "/images/recipes/eccles-cakes-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 100410,
+      "sourceUrl": "https://bangersandmash.uk/recipe/eccles-cakes"
+    },
+    "/images/recipes/eccles-cakes-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 41856,
+      "sourceUrl": "https://bangersandmash.uk/recipe/eccles-cakes"
+    },
+    "/images/recipes/eccles-cakes-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51690,
+      "sourceUrl": "https://bangersandmash.uk/recipe/eccles-cakes"
+    },
+    "/images/recipes/eccles-cakes-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 46234,
+      "sourceUrl": "https://bangersandmash.uk/recipe/eccles-cakes"
+    },
+    "/images/og/eccles-cakes.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 62052,
+      "sourceUrl": "https://bangersandmash.uk/recipe/eccles-cakes"
+    },
+    "/images/recipes/egg-custard-tart-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 98059,
+      "sourceUrl": "https://bangersandmash.uk/recipe/egg-custard-tart"
+    },
+    "/images/recipes/egg-custard-tart-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 114664,
+      "sourceUrl": "https://bangersandmash.uk/recipe/egg-custard-tart"
+    },
+    "/images/recipes/egg-custard-tart-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 40551,
+      "sourceUrl": "https://bangersandmash.uk/recipe/egg-custard-tart"
+    },
+    "/images/recipes/egg-custard-tart-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 54954,
+      "sourceUrl": "https://bangersandmash.uk/recipe/egg-custard-tart"
+    },
+    "/images/recipes/egg-custard-tart-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 47110,
+      "sourceUrl": "https://bangersandmash.uk/recipe/egg-custard-tart"
+    },
+    "/images/og/egg-custard-tart.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 50824,
+      "sourceUrl": "https://bangersandmash.uk/recipe/egg-custard-tart"
+    },
+    "/images/recipes/eton-mess-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 57505,
+      "sourceUrl": "https://bangersandmash.uk/recipe/eton-mess"
+    },
+    "/images/recipes/eton-mess-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 67018,
+      "sourceUrl": "https://bangersandmash.uk/recipe/eton-mess"
+    },
+    "/images/recipes/eton-mess-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 48064,
+      "sourceUrl": "https://bangersandmash.uk/recipe/eton-mess"
+    },
+    "/images/recipes/eton-mess-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 47834,
+      "sourceUrl": "https://bangersandmash.uk/recipe/eton-mess"
+    },
+    "/images/recipes/eton-mess-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 48404,
+      "sourceUrl": "https://bangersandmash.uk/recipe/eton-mess"
+    },
+    "/images/og/eton-mess.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 36842,
+      "sourceUrl": "https://bangersandmash.uk/recipe/eton-mess"
+    },
+    "/images/recipes/fish-and-chips-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 82824,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fish-and-chips"
+    },
+    "/images/recipes/fish-and-chips-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 96598,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fish-and-chips"
+    },
+    "/images/recipes/fish-and-chips-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 38696,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fish-and-chips"
+    },
+    "/images/recipes/fish-and-chips-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 50108,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fish-and-chips"
+    },
+    "/images/recipes/fish-and-chips-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 53042,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fish-and-chips"
+    },
+    "/images/og/fish-and-chips.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 39744,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fish-and-chips"
+    },
+    "/images/process/fish-and-chips-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 13343,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fish-and-chips"
+    },
+    "/images/process/fish-and-chips-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16164,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fish-and-chips"
+    },
+    "/images/process/fish-and-chips-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16778,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fish-and-chips"
+    },
+    "/images/process/fish-and-chips-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 20986,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fish-and-chips"
+    },
+    "/images/process/fish-and-chips-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 22485,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fish-and-chips"
+    },
+    "/images/process/fish-and-chips-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 26144,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fish-and-chips"
+    },
+    "/images/recipes/fish-pie-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 85272,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fish-pie"
+    },
+    "/images/recipes/fish-pie-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 92942,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fish-pie"
+    },
+    "/images/recipes/fish-pie-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53641,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fish-pie"
+    },
+    "/images/recipes/fish-pie-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 46564,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fish-pie"
+    },
+    "/images/recipes/fish-pie-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 45214,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fish-pie"
+    },
+    "/images/og/fish-pie.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 57920,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fish-pie"
+    },
+    "/images/recipes/fishcakes-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 88667,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fishcakes"
+    },
+    "/images/recipes/fishcakes-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 107404,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fishcakes"
+    },
+    "/images/recipes/fishcakes-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 40988,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fishcakes"
+    },
+    "/images/recipes/fishcakes-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53658,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fishcakes"
+    },
+    "/images/recipes/fishcakes-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 54466,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fishcakes"
+    },
+    "/images/og/fishcakes.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 47158,
+      "sourceUrl": "https://bangersandmash.uk/recipe/fishcakes"
+    },
+    "/images/recipes/full-english-breakfast-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 85030,
+      "sourceUrl": "https://bangersandmash.uk/recipe/full-english-breakfast"
+    },
+    "/images/recipes/full-english-breakfast-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 101660,
+      "sourceUrl": "https://bangersandmash.uk/recipe/full-english-breakfast"
+    },
+    "/images/recipes/full-english-breakfast-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 41028,
+      "sourceUrl": "https://bangersandmash.uk/recipe/full-english-breakfast"
+    },
+    "/images/recipes/full-english-breakfast-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53158,
+      "sourceUrl": "https://bangersandmash.uk/recipe/full-english-breakfast"
+    },
+    "/images/recipes/full-english-breakfast-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 54686,
+      "sourceUrl": "https://bangersandmash.uk/recipe/full-english-breakfast"
+    },
+    "/images/og/full-english-breakfast.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 40416,
+      "sourceUrl": "https://bangersandmash.uk/recipe/full-english-breakfast"
+    },
+    "/images/process/full-english-breakfast-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 14761,
+      "sourceUrl": "https://bangersandmash.uk/recipe/full-english-breakfast"
+    },
+    "/images/process/full-english-breakfast-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17934,
+      "sourceUrl": "https://bangersandmash.uk/recipe/full-english-breakfast"
+    },
+    "/images/process/full-english-breakfast-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17395,
+      "sourceUrl": "https://bangersandmash.uk/recipe/full-english-breakfast"
+    },
+    "/images/process/full-english-breakfast-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 21366,
+      "sourceUrl": "https://bangersandmash.uk/recipe/full-english-breakfast"
+    },
+    "/images/process/full-english-breakfast-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 22888,
+      "sourceUrl": "https://bangersandmash.uk/recipe/full-english-breakfast"
+    },
+    "/images/process/full-english-breakfast-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 26250,
+      "sourceUrl": "https://bangersandmash.uk/recipe/full-english-breakfast"
+    },
+    "/images/recipes/gammon-egg-chips-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 90418,
+      "sourceUrl": "https://bangersandmash.uk/recipe/gammon-egg-chips"
+    },
+    "/images/recipes/gammon-egg-chips-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 109790,
+      "sourceUrl": "https://bangersandmash.uk/recipe/gammon-egg-chips"
+    },
+    "/images/recipes/gammon-egg-chips-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 40430,
+      "sourceUrl": "https://bangersandmash.uk/recipe/gammon-egg-chips"
+    },
+    "/images/recipes/gammon-egg-chips-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 52542,
+      "sourceUrl": "https://bangersandmash.uk/recipe/gammon-egg-chips"
+    },
+    "/images/recipes/gammon-egg-chips-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 52476,
+      "sourceUrl": "https://bangersandmash.uk/recipe/gammon-egg-chips"
+    },
+    "/images/og/gammon-egg-chips.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 54826,
+      "sourceUrl": "https://bangersandmash.uk/recipe/gammon-egg-chips"
+    },
+    "/images/recipes/ham-egg-chips-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 90779,
+      "sourceUrl": "https://bangersandmash.uk/recipe/ham-egg-chips"
+    },
+    "/images/recipes/ham-egg-chips-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 105270,
+      "sourceUrl": "https://bangersandmash.uk/recipe/ham-egg-chips"
+    },
+    "/images/recipes/ham-egg-chips-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 41516,
+      "sourceUrl": "https://bangersandmash.uk/recipe/ham-egg-chips"
+    },
+    "/images/recipes/ham-egg-chips-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51270,
+      "sourceUrl": "https://bangersandmash.uk/recipe/ham-egg-chips"
+    },
+    "/images/recipes/ham-egg-chips-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 53434,
+      "sourceUrl": "https://bangersandmash.uk/recipe/ham-egg-chips"
+    },
+    "/images/og/ham-egg-chips.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 43368,
+      "sourceUrl": "https://bangersandmash.uk/recipe/ham-egg-chips"
+    },
+    "/images/recipes/honey-glazed-gammon-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 84997,
+      "sourceUrl": "https://bangersandmash.uk/recipe/honey-glazed-gammon"
+    },
+    "/images/recipes/honey-glazed-gammon-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 94342,
+      "sourceUrl": "https://bangersandmash.uk/recipe/honey-glazed-gammon"
+    },
+    "/images/recipes/honey-glazed-gammon-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 37294,
+      "sourceUrl": "https://bangersandmash.uk/recipe/honey-glazed-gammon"
+    },
+    "/images/recipes/honey-glazed-gammon-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 49266,
+      "sourceUrl": "https://bangersandmash.uk/recipe/honey-glazed-gammon"
+    },
+    "/images/recipes/honey-glazed-gammon-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 46074,
+      "sourceUrl": "https://bangersandmash.uk/recipe/honey-glazed-gammon"
+    },
+    "/images/og/honey-glazed-gammon.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 56996,
+      "sourceUrl": "https://bangersandmash.uk/recipe/honey-glazed-gammon"
+    },
+    "/images/recipes/honey-roast-roots-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 98175,
+      "sourceUrl": "https://bangersandmash.uk/recipe/honey-roast-roots"
+    },
+    "/images/recipes/honey-roast-roots-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 114172,
+      "sourceUrl": "https://bangersandmash.uk/recipe/honey-roast-roots"
+    },
+    "/images/recipes/honey-roast-roots-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 42422,
+      "sourceUrl": "https://bangersandmash.uk/recipe/honey-roast-roots"
+    },
+    "/images/recipes/honey-roast-roots-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53690,
+      "sourceUrl": "https://bangersandmash.uk/recipe/honey-roast-roots"
+    },
+    "/images/recipes/honey-roast-roots-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 46464,
+      "sourceUrl": "https://bangersandmash.uk/recipe/honey-roast-roots"
+    },
+    "/images/og/honey-roast-roots.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 68306,
+      "sourceUrl": "https://bangersandmash.uk/recipe/honey-roast-roots"
+    },
+    "/images/recipes/hunters-chicken-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 72824,
+      "sourceUrl": "https://bangersandmash.uk/recipe/hunters-chicken"
+    },
+    "/images/recipes/hunters-chicken-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 86984,
+      "sourceUrl": "https://bangersandmash.uk/recipe/hunters-chicken"
+    },
+    "/images/recipes/hunters-chicken-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 49528,
+      "sourceUrl": "https://bangersandmash.uk/recipe/hunters-chicken"
+    },
+    "/images/recipes/hunters-chicken-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 48092,
+      "sourceUrl": "https://bangersandmash.uk/recipe/hunters-chicken"
+    },
+    "/images/recipes/hunters-chicken-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 46646,
+      "sourceUrl": "https://bangersandmash.uk/recipe/hunters-chicken"
+    },
+    "/images/og/hunters-chicken.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 39206,
+      "sourceUrl": "https://bangersandmash.uk/recipe/hunters-chicken"
+    },
+    "/images/recipes/jam-roly-poly-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 88670,
+      "sourceUrl": "https://bangersandmash.uk/recipe/jam-roly-poly"
+    },
+    "/images/recipes/jam-roly-poly-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 107782,
+      "sourceUrl": "https://bangersandmash.uk/recipe/jam-roly-poly"
+    },
+    "/images/recipes/jam-roly-poly-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 55120,
+      "sourceUrl": "https://bangersandmash.uk/recipe/jam-roly-poly"
+    },
+    "/images/recipes/jam-roly-poly-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 55106,
+      "sourceUrl": "https://bangersandmash.uk/recipe/jam-roly-poly"
+    },
+    "/images/recipes/jam-roly-poly-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 50700,
+      "sourceUrl": "https://bangersandmash.uk/recipe/jam-roly-poly"
+    },
+    "/images/og/jam-roly-poly.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 49602,
+      "sourceUrl": "https://bangersandmash.uk/recipe/jam-roly-poly"
+    },
+    "/images/recipes/jellied-eels-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 71971,
+      "sourceUrl": "https://bangersandmash.uk/recipe/jellied-eels"
+    },
+    "/images/recipes/jellied-eels-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 86032,
+      "sourceUrl": "https://bangersandmash.uk/recipe/jellied-eels"
+    },
+    "/images/recipes/jellied-eels-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 48969,
+      "sourceUrl": "https://bangersandmash.uk/recipe/jellied-eels"
+    },
+    "/images/recipes/jellied-eels-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 46968,
+      "sourceUrl": "https://bangersandmash.uk/recipe/jellied-eels"
+    },
+    "/images/recipes/jellied-eels-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 44702,
+      "sourceUrl": "https://bangersandmash.uk/recipe/jellied-eels"
+    },
+    "/images/og/jellied-eels.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 38786,
+      "sourceUrl": "https://bangersandmash.uk/recipe/jellied-eels"
+    },
+    "/images/recipes/kedgeree-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 107488,
+      "sourceUrl": "https://bangersandmash.uk/recipe/kedgeree"
+    },
+    "/images/recipes/kedgeree-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 105604,
+      "sourceUrl": "https://bangersandmash.uk/recipe/kedgeree"
+    },
+    "/images/recipes/kedgeree-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 45408,
+      "sourceUrl": "https://bangersandmash.uk/recipe/kedgeree"
+    },
+    "/images/recipes/kedgeree-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53512,
+      "sourceUrl": "https://bangersandmash.uk/recipe/kedgeree"
+    },
+    "/images/recipes/kedgeree-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 49784,
+      "sourceUrl": "https://bangersandmash.uk/recipe/kedgeree"
+    },
+    "/images/og/kedgeree.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 62580,
+      "sourceUrl": "https://bangersandmash.uk/recipe/kedgeree"
+    },
+    "/images/recipes/kippers-butter-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 91072,
+      "sourceUrl": "https://bangersandmash.uk/recipe/kippers-butter"
+    },
+    "/images/recipes/kippers-butter-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 115428,
+      "sourceUrl": "https://bangersandmash.uk/recipe/kippers-butter"
+    },
+    "/images/recipes/kippers-butter-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 44234,
+      "sourceUrl": "https://bangersandmash.uk/recipe/kippers-butter"
+    },
+    "/images/recipes/kippers-butter-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 72344,
+      "sourceUrl": "https://bangersandmash.uk/recipe/kippers-butter"
+    },
+    "/images/recipes/kippers-butter-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 61950,
+      "sourceUrl": "https://bangersandmash.uk/recipe/kippers-butter"
+    },
+    "/images/og/kippers-butter.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 66024,
+      "sourceUrl": "https://bangersandmash.uk/recipe/kippers-butter"
+    },
+    "/images/recipes/lancashire-hotpot-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 91069,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lancashire-hotpot"
+    },
+    "/images/recipes/lancashire-hotpot-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 104408,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lancashire-hotpot"
+    },
+    "/images/recipes/lancashire-hotpot-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 55045,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lancashire-hotpot"
+    },
+    "/images/recipes/lancashire-hotpot-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 50904,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lancashire-hotpot"
+    },
+    "/images/recipes/lancashire-hotpot-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 47818,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lancashire-hotpot"
+    },
+    "/images/og/lancashire-hotpot.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 57478,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lancashire-hotpot"
+    },
+    "/images/process/lancashire-hotpot-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 13644,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lancashire-hotpot"
+    },
+    "/images/process/lancashire-hotpot-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16434,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lancashire-hotpot"
+    },
+    "/images/process/lancashire-hotpot-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16509,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lancashire-hotpot"
+    },
+    "/images/process/lancashire-hotpot-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 20562,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lancashire-hotpot"
+    },
+    "/images/process/lancashire-hotpot-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 22645,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lancashire-hotpot"
+    },
+    "/images/process/lancashire-hotpot-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 25272,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lancashire-hotpot"
+    },
+    "/images/recipes/lardy-cake-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 102809,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lardy-cake"
+    },
+    "/images/recipes/lardy-cake-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 100762,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lardy-cake"
+    },
+    "/images/recipes/lardy-cake-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 43579,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lardy-cake"
+    },
+    "/images/recipes/lardy-cake-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 50714,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lardy-cake"
+    },
+    "/images/recipes/lardy-cake-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 49606,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lardy-cake"
+    },
+    "/images/og/lardy-cake.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 76230,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lardy-cake"
+    },
+    "/images/recipes/leek-potato-soup-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 54049,
+      "sourceUrl": "https://bangersandmash.uk/recipe/leek-potato-soup"
+    },
+    "/images/recipes/leek-potato-soup-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 64306,
+      "sourceUrl": "https://bangersandmash.uk/recipe/leek-potato-soup"
+    },
+    "/images/recipes/leek-potato-soup-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 38641,
+      "sourceUrl": "https://bangersandmash.uk/recipe/leek-potato-soup"
+    },
+    "/images/recipes/leek-potato-soup-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 42908,
+      "sourceUrl": "https://bangersandmash.uk/recipe/leek-potato-soup"
+    },
+    "/images/recipes/leek-potato-soup-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 28946,
+      "sourceUrl": "https://bangersandmash.uk/recipe/leek-potato-soup"
+    },
+    "/images/og/leek-potato-soup.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 36852,
+      "sourceUrl": "https://bangersandmash.uk/recipe/leek-potato-soup"
+    },
+    "/images/recipes/lemon-drizzle-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 93447,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lemon-drizzle"
+    },
+    "/images/recipes/lemon-drizzle-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 110678,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lemon-drizzle"
+    },
+    "/images/recipes/lemon-drizzle-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 45192,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lemon-drizzle"
+    },
+    "/images/recipes/lemon-drizzle-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53026,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lemon-drizzle"
+    },
+    "/images/recipes/lemon-drizzle-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 51088,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lemon-drizzle"
+    },
+    "/images/og/lemon-drizzle.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 51870,
+      "sourceUrl": "https://bangersandmash.uk/recipe/lemon-drizzle"
+    },
+    "/images/recipes/liver-onions-bacon-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 93830,
+      "sourceUrl": "https://bangersandmash.uk/recipe/liver-onions-bacon"
+    },
+    "/images/recipes/liver-onions-bacon-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 110876,
+      "sourceUrl": "https://bangersandmash.uk/recipe/liver-onions-bacon"
+    },
+    "/images/recipes/liver-onions-bacon-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 41996,
+      "sourceUrl": "https://bangersandmash.uk/recipe/liver-onions-bacon"
+    },
+    "/images/recipes/liver-onions-bacon-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53098,
+      "sourceUrl": "https://bangersandmash.uk/recipe/liver-onions-bacon"
+    },
+    "/images/recipes/liver-onions-bacon-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 54476,
+      "sourceUrl": "https://bangersandmash.uk/recipe/liver-onions-bacon"
+    },
+    "/images/og/liver-onions-bacon.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 49264,
+      "sourceUrl": "https://bangersandmash.uk/recipe/liver-onions-bacon"
+    },
+    "/images/process/liver-onions-bacon-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 14104,
+      "sourceUrl": "https://bangersandmash.uk/recipe/liver-onions-bacon"
+    },
+    "/images/process/liver-onions-bacon-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17528,
+      "sourceUrl": "https://bangersandmash.uk/recipe/liver-onions-bacon"
+    },
+    "/images/process/liver-onions-bacon-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17303,
+      "sourceUrl": "https://bangersandmash.uk/recipe/liver-onions-bacon"
+    },
+    "/images/process/liver-onions-bacon-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 21554,
+      "sourceUrl": "https://bangersandmash.uk/recipe/liver-onions-bacon"
+    },
+    "/images/process/liver-onions-bacon-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 23944,
+      "sourceUrl": "https://bangersandmash.uk/recipe/liver-onions-bacon"
+    },
+    "/images/process/liver-onions-bacon-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 27020,
+      "sourceUrl": "https://bangersandmash.uk/recipe/liver-onions-bacon"
+    },
+    "/images/recipes/mackerel-horseradish-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 91504,
+      "sourceUrl": "https://bangersandmash.uk/recipe/mackerel-horseradish"
+    },
+    "/images/recipes/mackerel-horseradish-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 114060,
+      "sourceUrl": "https://bangersandmash.uk/recipe/mackerel-horseradish"
+    },
+    "/images/recipes/mackerel-horseradish-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 40888,
+      "sourceUrl": "https://bangersandmash.uk/recipe/mackerel-horseradish"
+    },
+    "/images/recipes/mackerel-horseradish-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 50024,
+      "sourceUrl": "https://bangersandmash.uk/recipe/mackerel-horseradish"
+    },
+    "/images/recipes/mackerel-horseradish-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 52932,
+      "sourceUrl": "https://bangersandmash.uk/recipe/mackerel-horseradish"
+    },
+    "/images/og/mackerel-horseradish.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 56102,
+      "sourceUrl": "https://bangersandmash.uk/recipe/mackerel-horseradish"
+    },
+    "/images/recipes/manchester-tart-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 67750,
+      "sourceUrl": "https://bangersandmash.uk/recipe/manchester-tart"
+    },
+    "/images/recipes/manchester-tart-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 77608,
+      "sourceUrl": "https://bangersandmash.uk/recipe/manchester-tart"
+    },
+    "/images/recipes/manchester-tart-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 47459,
+      "sourceUrl": "https://bangersandmash.uk/recipe/manchester-tart"
+    },
+    "/images/recipes/manchester-tart-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53440,
+      "sourceUrl": "https://bangersandmash.uk/recipe/manchester-tart"
+    },
+    "/images/recipes/manchester-tart-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 41858,
+      "sourceUrl": "https://bangersandmash.uk/recipe/manchester-tart"
+    },
+    "/images/og/manchester-tart.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 41382,
+      "sourceUrl": "https://bangersandmash.uk/recipe/manchester-tart"
+    },
+    "/images/recipes/mulligatawny-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 95026,
+      "sourceUrl": "https://bangersandmash.uk/recipe/mulligatawny"
+    },
+    "/images/recipes/mulligatawny-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 113044,
+      "sourceUrl": "https://bangersandmash.uk/recipe/mulligatawny"
+    },
+    "/images/recipes/mulligatawny-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 39667,
+      "sourceUrl": "https://bangersandmash.uk/recipe/mulligatawny"
+    },
+    "/images/recipes/mulligatawny-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 50970,
+      "sourceUrl": "https://bangersandmash.uk/recipe/mulligatawny"
+    },
+    "/images/recipes/mulligatawny-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 53686,
+      "sourceUrl": "https://bangersandmash.uk/recipe/mulligatawny"
+    },
+    "/images/og/mulligatawny.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 54976,
+      "sourceUrl": "https://bangersandmash.uk/recipe/mulligatawny"
+    },
+    "/images/recipes/mushy-peas-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 68107,
+      "sourceUrl": "https://bangersandmash.uk/recipe/mushy-peas"
+    },
+    "/images/recipes/mushy-peas-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 76726,
+      "sourceUrl": "https://bangersandmash.uk/recipe/mushy-peas"
+    },
+    "/images/recipes/mushy-peas-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 44998,
+      "sourceUrl": "https://bangersandmash.uk/recipe/mushy-peas"
+    },
+    "/images/recipes/mushy-peas-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 47040,
+      "sourceUrl": "https://bangersandmash.uk/recipe/mushy-peas"
+    },
+    "/images/recipes/mushy-peas-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 39758,
+      "sourceUrl": "https://bangersandmash.uk/recipe/mushy-peas"
+    },
+    "/images/og/mushy-peas.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 44254,
+      "sourceUrl": "https://bangersandmash.uk/recipe/mushy-peas"
+    },
+    "/images/recipes/onion-gravy-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 71213,
+      "sourceUrl": "https://bangersandmash.uk/recipe/onion-gravy"
+    },
+    "/images/recipes/onion-gravy-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 81390,
+      "sourceUrl": "https://bangersandmash.uk/recipe/onion-gravy"
+    },
+    "/images/recipes/onion-gravy-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 48661,
+      "sourceUrl": "https://bangersandmash.uk/recipe/onion-gravy"
+    },
+    "/images/recipes/onion-gravy-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53380,
+      "sourceUrl": "https://bangersandmash.uk/recipe/onion-gravy"
+    },
+    "/images/recipes/onion-gravy-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 41422,
+      "sourceUrl": "https://bangersandmash.uk/recipe/onion-gravy"
+    },
+    "/images/og/onion-gravy.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 51770,
+      "sourceUrl": "https://bangersandmash.uk/recipe/onion-gravy"
+    },
+    "/images/process/onion-gravy-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 13982,
+      "sourceUrl": "https://bangersandmash.uk/recipe/onion-gravy"
+    },
+    "/images/process/onion-gravy-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17254,
+      "sourceUrl": "https://bangersandmash.uk/recipe/onion-gravy"
+    },
+    "/images/process/onion-gravy-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16171,
+      "sourceUrl": "https://bangersandmash.uk/recipe/onion-gravy"
+    },
+    "/images/process/onion-gravy-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 20548,
+      "sourceUrl": "https://bangersandmash.uk/recipe/onion-gravy"
+    },
+    "/images/process/onion-gravy-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 20787,
+      "sourceUrl": "https://bangersandmash.uk/recipe/onion-gravy"
+    },
+    "/images/process/onion-gravy-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 23410,
+      "sourceUrl": "https://bangersandmash.uk/recipe/onion-gravy"
+    },
+    "/images/recipes/oxtail-soup-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 96433,
+      "sourceUrl": "https://bangersandmash.uk/recipe/oxtail-soup"
+    },
+    "/images/recipes/oxtail-soup-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 115596,
+      "sourceUrl": "https://bangersandmash.uk/recipe/oxtail-soup"
+    },
+    "/images/recipes/oxtail-soup-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 44062,
+      "sourceUrl": "https://bangersandmash.uk/recipe/oxtail-soup"
+    },
+    "/images/recipes/oxtail-soup-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 50912,
+      "sourceUrl": "https://bangersandmash.uk/recipe/oxtail-soup"
+    },
+    "/images/recipes/oxtail-soup-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 50568,
+      "sourceUrl": "https://bangersandmash.uk/recipe/oxtail-soup"
+    },
+    "/images/og/oxtail-soup.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 76010,
+      "sourceUrl": "https://bangersandmash.uk/recipe/oxtail-soup"
+    },
+    "/images/recipes/oysters-shallot-vinegar-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 101700,
+      "sourceUrl": "https://bangersandmash.uk/recipe/oysters-shallot-vinegar"
+    },
+    "/images/recipes/oysters-shallot-vinegar-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 101182,
+      "sourceUrl": "https://bangersandmash.uk/recipe/oysters-shallot-vinegar"
+    },
+    "/images/recipes/oysters-shallot-vinegar-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 40606,
+      "sourceUrl": "https://bangersandmash.uk/recipe/oysters-shallot-vinegar"
+    },
+    "/images/recipes/oysters-shallot-vinegar-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53330,
+      "sourceUrl": "https://bangersandmash.uk/recipe/oysters-shallot-vinegar"
+    },
+    "/images/recipes/oysters-shallot-vinegar-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 49906,
+      "sourceUrl": "https://bangersandmash.uk/recipe/oysters-shallot-vinegar"
+    },
+    "/images/og/oysters-shallot-vinegar.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 76120,
+      "sourceUrl": "https://bangersandmash.uk/recipe/oysters-shallot-vinegar"
+    },
+    "/images/recipes/pea-ham-soup-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 84244,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pea-ham-soup"
+    },
+    "/images/recipes/pea-ham-soup-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 96150,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pea-ham-soup"
+    },
+    "/images/recipes/pea-ham-soup-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51487,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pea-ham-soup"
+    },
+    "/images/recipes/pea-ham-soup-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 47524,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pea-ham-soup"
+    },
+    "/images/recipes/pea-ham-soup-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 42006,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pea-ham-soup"
+    },
+    "/images/og/pea-ham-soup.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 55266,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pea-ham-soup"
+    },
+    "/images/recipes/piccalilli-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 66431,
+      "sourceUrl": "https://bangersandmash.uk/recipe/piccalilli"
+    },
+    "/images/recipes/piccalilli-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 78536,
+      "sourceUrl": "https://bangersandmash.uk/recipe/piccalilli"
+    },
+    "/images/recipes/piccalilli-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 54007,
+      "sourceUrl": "https://bangersandmash.uk/recipe/piccalilli"
+    },
+    "/images/recipes/piccalilli-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51426,
+      "sourceUrl": "https://bangersandmash.uk/recipe/piccalilli"
+    },
+    "/images/recipes/piccalilli-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 49058,
+      "sourceUrl": "https://bangersandmash.uk/recipe/piccalilli"
+    },
+    "/images/og/piccalilli.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 36544,
+      "sourceUrl": "https://bangersandmash.uk/recipe/piccalilli"
+    },
+    "/images/recipes/pie-and-mash-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 89213,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pie-and-mash"
+    },
+    "/images/recipes/pie-and-mash-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 105942,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pie-and-mash"
+    },
+    "/images/recipes/pie-and-mash-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 40934,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pie-and-mash"
+    },
+    "/images/recipes/pie-and-mash-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51836,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pie-and-mash"
+    },
+    "/images/recipes/pie-and-mash-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 52942,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pie-and-mash"
+    },
+    "/images/og/pie-and-mash.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 52184,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pie-and-mash"
+    },
+    "/images/process/pie-and-mash-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 13629,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pie-and-mash"
+    },
+    "/images/process/pie-and-mash-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16574,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pie-and-mash"
+    },
+    "/images/process/pie-and-mash-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17440,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pie-and-mash"
+    },
+    "/images/process/pie-and-mash-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 21648,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pie-and-mash"
+    },
+    "/images/process/pie-and-mash-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 25559,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pie-and-mash"
+    },
+    "/images/process/pie-and-mash-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 29454,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pie-and-mash"
+    },
+    "/images/recipes/ploughmans-lunch-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 90737,
+      "sourceUrl": "https://bangersandmash.uk/recipe/ploughmans-lunch"
+    },
+    "/images/recipes/ploughmans-lunch-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 110840,
+      "sourceUrl": "https://bangersandmash.uk/recipe/ploughmans-lunch"
+    },
+    "/images/recipes/ploughmans-lunch-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 40180,
+      "sourceUrl": "https://bangersandmash.uk/recipe/ploughmans-lunch"
+    },
+    "/images/recipes/ploughmans-lunch-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 52120,
+      "sourceUrl": "https://bangersandmash.uk/recipe/ploughmans-lunch"
+    },
+    "/images/recipes/ploughmans-lunch-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 52852,
+      "sourceUrl": "https://bangersandmash.uk/recipe/ploughmans-lunch"
+    },
+    "/images/og/ploughmans-lunch.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 58898,
+      "sourceUrl": "https://bangersandmash.uk/recipe/ploughmans-lunch"
+    },
+    "/images/recipes/pork-pie-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 83916,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pork-pie"
+    },
+    "/images/recipes/pork-pie-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 96536,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pork-pie"
+    },
+    "/images/recipes/pork-pie-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 54117,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pork-pie"
+    },
+    "/images/recipes/pork-pie-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 49426,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pork-pie"
+    },
+    "/images/recipes/pork-pie-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 45594,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pork-pie"
+    },
+    "/images/og/pork-pie.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 60990,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pork-pie"
+    },
+    "/images/process/pork-pie-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 13467,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pork-pie"
+    },
+    "/images/process/pork-pie-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16470,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pork-pie"
+    },
+    "/images/process/pork-pie-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17417,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pork-pie"
+    },
+    "/images/process/pork-pie-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 21402,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pork-pie"
+    },
+    "/images/process/pork-pie-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 22649,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pork-pie"
+    },
+    "/images/process/pork-pie-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 24906,
+      "sourceUrl": "https://bangersandmash.uk/recipe/pork-pie"
+    },
+    "/images/recipes/porridge-honey-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 85011,
+      "sourceUrl": "https://bangersandmash.uk/recipe/porridge-honey"
+    },
+    "/images/recipes/porridge-honey-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 102380,
+      "sourceUrl": "https://bangersandmash.uk/recipe/porridge-honey"
+    },
+    "/images/recipes/porridge-honey-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 37557,
+      "sourceUrl": "https://bangersandmash.uk/recipe/porridge-honey"
+    },
+    "/images/recipes/porridge-honey-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 54240,
+      "sourceUrl": "https://bangersandmash.uk/recipe/porridge-honey"
+    },
+    "/images/recipes/porridge-honey-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 52234,
+      "sourceUrl": "https://bangersandmash.uk/recipe/porridge-honey"
+    },
+    "/images/og/porridge-honey.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 59062,
+      "sourceUrl": "https://bangersandmash.uk/recipe/porridge-honey"
+    },
+    "/images/recipes/potted-shrimps-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 75993,
+      "sourceUrl": "https://bangersandmash.uk/recipe/potted-shrimps"
+    },
+    "/images/recipes/potted-shrimps-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 89308,
+      "sourceUrl": "https://bangersandmash.uk/recipe/potted-shrimps"
+    },
+    "/images/recipes/potted-shrimps-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 37289,
+      "sourceUrl": "https://bangersandmash.uk/recipe/potted-shrimps"
+    },
+    "/images/recipes/potted-shrimps-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53408,
+      "sourceUrl": "https://bangersandmash.uk/recipe/potted-shrimps"
+    },
+    "/images/recipes/potted-shrimps-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 50254,
+      "sourceUrl": "https://bangersandmash.uk/recipe/potted-shrimps"
+    },
+    "/images/og/potted-shrimps.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 39376,
+      "sourceUrl": "https://bangersandmash.uk/recipe/potted-shrimps"
+    },
+    "/images/recipes/prawn-cocktail-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 63540,
+      "sourceUrl": "https://bangersandmash.uk/recipe/prawn-cocktail"
+    },
+    "/images/recipes/prawn-cocktail-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 71676,
+      "sourceUrl": "https://bangersandmash.uk/recipe/prawn-cocktail"
+    },
+    "/images/recipes/prawn-cocktail-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53178,
+      "sourceUrl": "https://bangersandmash.uk/recipe/prawn-cocktail"
+    },
+    "/images/recipes/prawn-cocktail-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51018,
+      "sourceUrl": "https://bangersandmash.uk/recipe/prawn-cocktail"
+    },
+    "/images/recipes/prawn-cocktail-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 52448,
+      "sourceUrl": "https://bangersandmash.uk/recipe/prawn-cocktail"
+    },
+    "/images/og/prawn-cocktail.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 43410,
+      "sourceUrl": "https://bangersandmash.uk/recipe/prawn-cocktail"
+    },
+    "/images/recipes/rice-pudding-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 70876,
+      "sourceUrl": "https://bangersandmash.uk/recipe/rice-pudding"
+    },
+    "/images/recipes/rice-pudding-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 77826,
+      "sourceUrl": "https://bangersandmash.uk/recipe/rice-pudding"
+    },
+    "/images/recipes/rice-pudding-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 46110,
+      "sourceUrl": "https://bangersandmash.uk/recipe/rice-pudding"
+    },
+    "/images/recipes/rice-pudding-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 48282,
+      "sourceUrl": "https://bangersandmash.uk/recipe/rice-pudding"
+    },
+    "/images/recipes/rice-pudding-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 36270,
+      "sourceUrl": "https://bangersandmash.uk/recipe/rice-pudding"
+    },
+    "/images/og/rice-pudding.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 56914,
+      "sourceUrl": "https://bangersandmash.uk/recipe/rice-pudding"
+    },
+    "/images/recipes/roast-beef-yorkshire-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 88154,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-beef-yorkshire"
+    },
+    "/images/recipes/roast-beef-yorkshire-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 108126,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-beef-yorkshire"
+    },
+    "/images/recipes/roast-beef-yorkshire-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 39848,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-beef-yorkshire"
+    },
+    "/images/recipes/roast-beef-yorkshire-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 52486,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-beef-yorkshire"
+    },
+    "/images/recipes/roast-beef-yorkshire-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 53138,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-beef-yorkshire"
+    },
+    "/images/og/roast-beef-yorkshire.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 66084,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-beef-yorkshire"
+    },
+    "/images/process/roast-beef-yorkshire-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 14044,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-beef-yorkshire"
+    },
+    "/images/process/roast-beef-yorkshire-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17344,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-beef-yorkshire"
+    },
+    "/images/process/roast-beef-yorkshire-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17882,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-beef-yorkshire"
+    },
+    "/images/process/roast-beef-yorkshire-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 21808,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-beef-yorkshire"
+    },
+    "/images/process/roast-beef-yorkshire-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 25023,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-beef-yorkshire"
+    },
+    "/images/process/roast-beef-yorkshire-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 29112,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-beef-yorkshire"
+    },
+    "/images/recipes/roast-chicken-bread-sauce-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 87876,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-chicken-bread-sauce"
+    },
+    "/images/recipes/roast-chicken-bread-sauce-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 103378,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-chicken-bread-sauce"
+    },
+    "/images/recipes/roast-chicken-bread-sauce-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 40851,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-chicken-bread-sauce"
+    },
+    "/images/recipes/roast-chicken-bread-sauce-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51910,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-chicken-bread-sauce"
+    },
+    "/images/recipes/roast-chicken-bread-sauce-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 48630,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-chicken-bread-sauce"
+    },
+    "/images/og/roast-chicken-bread-sauce.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 54638,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-chicken-bread-sauce"
+    },
+    "/images/recipes/roast-goose-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 72280,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-goose"
+    },
+    "/images/recipes/roast-goose-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 80844,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-goose"
+    },
+    "/images/recipes/roast-goose-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53805,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-goose"
+    },
+    "/images/recipes/roast-goose-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 48524,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-goose"
+    },
+    "/images/recipes/roast-goose-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 47642,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-goose"
+    },
+    "/images/og/roast-goose.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 45338,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-goose"
+    },
+    "/images/process/roast-goose-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 13661,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-goose"
+    },
+    "/images/process/roast-goose-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16600,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-goose"
+    },
+    "/images/process/roast-goose-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16806,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-goose"
+    },
+    "/images/process/roast-goose-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 20222,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-goose"
+    },
+    "/images/process/roast-goose-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 21207,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-goose"
+    },
+    "/images/process/roast-goose-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 24528,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-goose"
+    },
+    "/images/recipes/roast-lamb-mint-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 82428,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-lamb-mint"
+    },
+    "/images/recipes/roast-lamb-mint-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 95306,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-lamb-mint"
+    },
+    "/images/recipes/roast-lamb-mint-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 50321,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-lamb-mint"
+    },
+    "/images/recipes/roast-lamb-mint-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 46278,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-lamb-mint"
+    },
+    "/images/recipes/roast-lamb-mint-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 42746,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-lamb-mint"
+    },
+    "/images/og/roast-lamb-mint.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 57670,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-lamb-mint"
+    },
+    "/images/process/roast-lamb-mint-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 14272,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-lamb-mint"
+    },
+    "/images/process/roast-lamb-mint-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17302,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-lamb-mint"
+    },
+    "/images/process/roast-lamb-mint-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16583,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-lamb-mint"
+    },
+    "/images/process/roast-lamb-mint-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 20486,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-lamb-mint"
+    },
+    "/images/process/roast-lamb-mint-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 21139,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-lamb-mint"
+    },
+    "/images/process/roast-lamb-mint-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 23524,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-lamb-mint"
+    },
+    "/images/recipes/roast-pork-crackling-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 91792,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-pork-crackling"
+    },
+    "/images/recipes/roast-pork-crackling-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 107630,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-pork-crackling"
+    },
+    "/images/recipes/roast-pork-crackling-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 40717,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-pork-crackling"
+    },
+    "/images/recipes/roast-pork-crackling-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51458,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-pork-crackling"
+    },
+    "/images/recipes/roast-pork-crackling-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 52344,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-pork-crackling"
+    },
+    "/images/og/roast-pork-crackling.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 70918,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-pork-crackling"
+    },
+    "/images/process/roast-pork-crackling-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 14202,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-pork-crackling"
+    },
+    "/images/process/roast-pork-crackling-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17324,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-pork-crackling"
+    },
+    "/images/process/roast-pork-crackling-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 19200,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-pork-crackling"
+    },
+    "/images/process/roast-pork-crackling-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 23810,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-pork-crackling"
+    },
+    "/images/process/roast-pork-crackling-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 26121,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-pork-crackling"
+    },
+    "/images/process/roast-pork-crackling-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 29942,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-pork-crackling"
+    },
+    "/images/recipes/roast-potatoes-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 86289,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-potatoes"
+    },
+    "/images/recipes/roast-potatoes-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 96958,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-potatoes"
+    },
+    "/images/recipes/roast-potatoes-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 37938,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-potatoes"
+    },
+    "/images/recipes/roast-potatoes-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51060,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-potatoes"
+    },
+    "/images/recipes/roast-potatoes-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 48534,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-potatoes"
+    },
+    "/images/og/roast-potatoes.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 51534,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-potatoes"
+    },
+    "/images/process/roast-potatoes-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 13413,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-potatoes"
+    },
+    "/images/process/roast-potatoes-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16290,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-potatoes"
+    },
+    "/images/process/roast-potatoes-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17303,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-potatoes"
+    },
+    "/images/process/roast-potatoes-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 21410,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-potatoes"
+    },
+    "/images/process/roast-potatoes-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 21971,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-potatoes"
+    },
+    "/images/process/roast-potatoes-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 24958,
+      "sourceUrl": "https://bangersandmash.uk/recipe/roast-potatoes"
+    },
+    "/images/recipes/sausage-casserole-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 87571,
+      "sourceUrl": "https://bangersandmash.uk/recipe/sausage-casserole"
+    },
+    "/images/recipes/sausage-casserole-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 109352,
+      "sourceUrl": "https://bangersandmash.uk/recipe/sausage-casserole"
+    },
+    "/images/recipes/sausage-casserole-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 37830,
+      "sourceUrl": "https://bangersandmash.uk/recipe/sausage-casserole"
+    },
+    "/images/recipes/sausage-casserole-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51356,
+      "sourceUrl": "https://bangersandmash.uk/recipe/sausage-casserole"
+    },
+    "/images/recipes/sausage-casserole-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 52408,
+      "sourceUrl": "https://bangersandmash.uk/recipe/sausage-casserole"
+    },
+    "/images/og/sausage-casserole.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 69932,
+      "sourceUrl": "https://bangersandmash.uk/recipe/sausage-casserole"
+    },
+    "/images/recipes/scampi-chips-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 80791,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scampi-chips"
+    },
+    "/images/recipes/scampi-chips-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 95060,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scampi-chips"
+    },
+    "/images/recipes/scampi-chips-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 52222,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scampi-chips"
+    },
+    "/images/recipes/scampi-chips-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 50074,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scampi-chips"
+    },
+    "/images/recipes/scampi-chips-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 48740,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scampi-chips"
+    },
+    "/images/og/scampi-chips.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 52576,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scampi-chips"
+    },
+    "/images/recipes/scones-clotted-cream-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 87163,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scones-clotted-cream"
+    },
+    "/images/recipes/scones-clotted-cream-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 106092,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scones-clotted-cream"
+    },
+    "/images/recipes/scones-clotted-cream-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 38780,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scones-clotted-cream"
+    },
+    "/images/recipes/scones-clotted-cream-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51104,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scones-clotted-cream"
+    },
+    "/images/recipes/scones-clotted-cream-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 52374,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scones-clotted-cream"
+    },
+    "/images/og/scones-clotted-cream.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 55480,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scones-clotted-cream"
+    },
+    "/images/process/scones-clotted-cream-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 14040,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scones-clotted-cream"
+    },
+    "/images/process/scones-clotted-cream-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17184,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scones-clotted-cream"
+    },
+    "/images/process/scones-clotted-cream-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 15764,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scones-clotted-cream"
+    },
+    "/images/process/scones-clotted-cream-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 19770,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scones-clotted-cream"
+    },
+    "/images/process/scones-clotted-cream-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 21808,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scones-clotted-cream"
+    },
+    "/images/process/scones-clotted-cream-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 24910,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scones-clotted-cream"
+    },
+    "/images/recipes/scotch-egg-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 75281,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scotch-egg"
+    },
+    "/images/recipes/scotch-egg-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 88198,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scotch-egg"
+    },
+    "/images/recipes/scotch-egg-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 50769,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scotch-egg"
+    },
+    "/images/recipes/scotch-egg-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 48030,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scotch-egg"
+    },
+    "/images/recipes/scotch-egg-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 48532,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scotch-egg"
+    },
+    "/images/og/scotch-egg.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 39918,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scotch-egg"
+    },
+    "/images/process/scotch-egg-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 14228,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scotch-egg"
+    },
+    "/images/process/scotch-egg-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17300,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scotch-egg"
+    },
+    "/images/process/scotch-egg-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16957,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scotch-egg"
+    },
+    "/images/process/scotch-egg-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 21382,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scotch-egg"
+    },
+    "/images/process/scotch-egg-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 22303,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scotch-egg"
+    },
+    "/images/process/scotch-egg-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 25578,
+      "sourceUrl": "https://bangersandmash.uk/recipe/scotch-egg"
+    },
+    "/images/recipes/shepherds-pie-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 77776,
+      "sourceUrl": "https://bangersandmash.uk/recipe/shepherds-pie"
+    },
+    "/images/recipes/shepherds-pie-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 93674,
+      "sourceUrl": "https://bangersandmash.uk/recipe/shepherds-pie"
+    },
+    "/images/recipes/shepherds-pie-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 41393,
+      "sourceUrl": "https://bangersandmash.uk/recipe/shepherds-pie"
+    },
+    "/images/recipes/shepherds-pie-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 49942,
+      "sourceUrl": "https://bangersandmash.uk/recipe/shepherds-pie"
+    },
+    "/images/recipes/shepherds-pie-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 48352,
+      "sourceUrl": "https://bangersandmash.uk/recipe/shepherds-pie"
+    },
+    "/images/og/shepherds-pie.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 42708,
+      "sourceUrl": "https://bangersandmash.uk/recipe/shepherds-pie"
+    },
+    "/images/process/shepherds-pie-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 13827,
+      "sourceUrl": "https://bangersandmash.uk/recipe/shepherds-pie"
+    },
+    "/images/process/shepherds-pie-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17076,
+      "sourceUrl": "https://bangersandmash.uk/recipe/shepherds-pie"
+    },
+    "/images/process/shepherds-pie-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16780,
+      "sourceUrl": "https://bangersandmash.uk/recipe/shepherds-pie"
+    },
+    "/images/process/shepherds-pie-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 20874,
+      "sourceUrl": "https://bangersandmash.uk/recipe/shepherds-pie"
+    },
+    "/images/process/shepherds-pie-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 22088,
+      "sourceUrl": "https://bangersandmash.uk/recipe/shepherds-pie"
+    },
+    "/images/process/shepherds-pie-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 25940,
+      "sourceUrl": "https://bangersandmash.uk/recipe/shepherds-pie"
+    },
+    "/images/recipes/simnel-cake-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 90043,
+      "sourceUrl": "https://bangersandmash.uk/recipe/simnel-cake"
+    },
+    "/images/recipes/simnel-cake-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 105850,
+      "sourceUrl": "https://bangersandmash.uk/recipe/simnel-cake"
+    },
+    "/images/recipes/simnel-cake-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 41454,
+      "sourceUrl": "https://bangersandmash.uk/recipe/simnel-cake"
+    },
+    "/images/recipes/simnel-cake-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53174,
+      "sourceUrl": "https://bangersandmash.uk/recipe/simnel-cake"
+    },
+    "/images/recipes/simnel-cake-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 48290,
+      "sourceUrl": "https://bangersandmash.uk/recipe/simnel-cake"
+    },
+    "/images/og/simnel-cake.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 48568,
+      "sourceUrl": "https://bangersandmash.uk/recipe/simnel-cake"
+    },
+    "/images/recipes/smoked-haddock-poached-egg-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 81060,
+      "sourceUrl": "https://bangersandmash.uk/recipe/smoked-haddock-poached-egg"
+    },
+    "/images/recipes/smoked-haddock-poached-egg-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 99536,
+      "sourceUrl": "https://bangersandmash.uk/recipe/smoked-haddock-poached-egg"
+    },
+    "/images/recipes/smoked-haddock-poached-egg-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 54083,
+      "sourceUrl": "https://bangersandmash.uk/recipe/smoked-haddock-poached-egg"
+    },
+    "/images/recipes/smoked-haddock-poached-egg-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53608,
+      "sourceUrl": "https://bangersandmash.uk/recipe/smoked-haddock-poached-egg"
+    },
+    "/images/recipes/smoked-haddock-poached-egg-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 49560,
+      "sourceUrl": "https://bangersandmash.uk/recipe/smoked-haddock-poached-egg"
+    },
+    "/images/og/smoked-haddock-poached-egg.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 50688,
+      "sourceUrl": "https://bangersandmash.uk/recipe/smoked-haddock-poached-egg"
+    },
+    "/images/recipes/spotted-dick-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 79603,
+      "sourceUrl": "https://bangersandmash.uk/recipe/spotted-dick"
+    },
+    "/images/recipes/spotted-dick-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 93942,
+      "sourceUrl": "https://bangersandmash.uk/recipe/spotted-dick"
+    },
+    "/images/recipes/spotted-dick-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 52267,
+      "sourceUrl": "https://bangersandmash.uk/recipe/spotted-dick"
+    },
+    "/images/recipes/spotted-dick-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 49774,
+      "sourceUrl": "https://bangersandmash.uk/recipe/spotted-dick"
+    },
+    "/images/recipes/spotted-dick-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 44718,
+      "sourceUrl": "https://bangersandmash.uk/recipe/spotted-dick"
+    },
+    "/images/og/spotted-dick.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 49636,
+      "sourceUrl": "https://bangersandmash.uk/recipe/spotted-dick"
+    },
+    "/images/recipes/staffordshire-oatcakes-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 85705,
+      "sourceUrl": "https://bangersandmash.uk/recipe/staffordshire-oatcakes"
+    },
+    "/images/recipes/staffordshire-oatcakes-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 107564,
+      "sourceUrl": "https://bangersandmash.uk/recipe/staffordshire-oatcakes"
+    },
+    "/images/recipes/staffordshire-oatcakes-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 39261,
+      "sourceUrl": "https://bangersandmash.uk/recipe/staffordshire-oatcakes"
+    },
+    "/images/recipes/staffordshire-oatcakes-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53404,
+      "sourceUrl": "https://bangersandmash.uk/recipe/staffordshire-oatcakes"
+    },
+    "/images/recipes/staffordshire-oatcakes-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 54650,
+      "sourceUrl": "https://bangersandmash.uk/recipe/staffordshire-oatcakes"
+    },
+    "/images/og/staffordshire-oatcakes.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 68136,
+      "sourceUrl": "https://bangersandmash.uk/recipe/staffordshire-oatcakes"
+    },
+    "/images/recipes/steak-ale-pie-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 80661,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-ale-pie"
+    },
+    "/images/recipes/steak-ale-pie-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 95758,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-ale-pie"
+    },
+    "/images/recipes/steak-ale-pie-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 38566,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-ale-pie"
+    },
+    "/images/recipes/steak-ale-pie-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 50174,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-ale-pie"
+    },
+    "/images/recipes/steak-ale-pie-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 52950,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-ale-pie"
+    },
+    "/images/og/steak-ale-pie.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 43772,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-ale-pie"
+    },
+    "/images/process/steak-ale-pie-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 13591,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-ale-pie"
+    },
+    "/images/process/steak-ale-pie-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16782,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-ale-pie"
+    },
+    "/images/process/steak-ale-pie-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16710,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-ale-pie"
+    },
+    "/images/process/steak-ale-pie-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 20372,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-ale-pie"
+    },
+    "/images/process/steak-ale-pie-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 22715,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-ale-pie"
+    },
+    "/images/process/steak-ale-pie-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 25662,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-ale-pie"
+    },
+    "/images/recipes/steak-kidney-pie-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 80363,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-kidney-pie"
+    },
+    "/images/recipes/steak-kidney-pie-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 93932,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-kidney-pie"
+    },
+    "/images/recipes/steak-kidney-pie-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53353,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-kidney-pie"
+    },
+    "/images/recipes/steak-kidney-pie-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51476,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-kidney-pie"
+    },
+    "/images/recipes/steak-kidney-pie-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 48664,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-kidney-pie"
+    },
+    "/images/og/steak-kidney-pie.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 55384,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-kidney-pie"
+    },
+    "/images/recipes/steak-kidney-pudding-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 67448,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-kidney-pudding"
+    },
+    "/images/recipes/steak-kidney-pudding-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 75226,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-kidney-pudding"
+    },
+    "/images/recipes/steak-kidney-pudding-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 47026,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-kidney-pudding"
+    },
+    "/images/recipes/steak-kidney-pudding-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51016,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-kidney-pudding"
+    },
+    "/images/recipes/steak-kidney-pudding-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 40266,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-kidney-pudding"
+    },
+    "/images/og/steak-kidney-pudding.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 41938,
+      "sourceUrl": "https://bangersandmash.uk/recipe/steak-kidney-pudding"
+    },
+    "/images/recipes/sticky-toffee-pudding-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 79553,
+      "sourceUrl": "https://bangersandmash.uk/recipe/sticky-toffee-pudding"
+    },
+    "/images/recipes/sticky-toffee-pudding-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 96294,
+      "sourceUrl": "https://bangersandmash.uk/recipe/sticky-toffee-pudding"
+    },
+    "/images/recipes/sticky-toffee-pudding-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 50474,
+      "sourceUrl": "https://bangersandmash.uk/recipe/sticky-toffee-pudding"
+    },
+    "/images/recipes/sticky-toffee-pudding-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 48504,
+      "sourceUrl": "https://bangersandmash.uk/recipe/sticky-toffee-pudding"
+    },
+    "/images/recipes/sticky-toffee-pudding-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 43348,
+      "sourceUrl": "https://bangersandmash.uk/recipe/sticky-toffee-pudding"
+    },
+    "/images/og/sticky-toffee-pudding.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 64336,
+      "sourceUrl": "https://bangersandmash.uk/recipe/sticky-toffee-pudding"
+    },
+    "/images/process/sticky-toffee-pudding-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 13552,
+      "sourceUrl": "https://bangersandmash.uk/recipe/sticky-toffee-pudding"
+    },
+    "/images/process/sticky-toffee-pudding-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16468,
+      "sourceUrl": "https://bangersandmash.uk/recipe/sticky-toffee-pudding"
+    },
+    "/images/process/sticky-toffee-pudding-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17086,
+      "sourceUrl": "https://bangersandmash.uk/recipe/sticky-toffee-pudding"
+    },
+    "/images/process/sticky-toffee-pudding-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 21288,
+      "sourceUrl": "https://bangersandmash.uk/recipe/sticky-toffee-pudding"
+    },
+    "/images/process/sticky-toffee-pudding-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 23270,
+      "sourceUrl": "https://bangersandmash.uk/recipe/sticky-toffee-pudding"
+    },
+    "/images/process/sticky-toffee-pudding-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 26926,
+      "sourceUrl": "https://bangersandmash.uk/recipe/sticky-toffee-pudding"
+    },
+    "/images/recipes/summer-pudding-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 98980,
+      "sourceUrl": "https://bangersandmash.uk/recipe/summer-pudding"
+    },
+    "/images/recipes/summer-pudding-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 114766,
+      "sourceUrl": "https://bangersandmash.uk/recipe/summer-pudding"
+    },
+    "/images/recipes/summer-pudding-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 40895,
+      "sourceUrl": "https://bangersandmash.uk/recipe/summer-pudding"
+    },
+    "/images/recipes/summer-pudding-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 49378,
+      "sourceUrl": "https://bangersandmash.uk/recipe/summer-pudding"
+    },
+    "/images/recipes/summer-pudding-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 46416,
+      "sourceUrl": "https://bangersandmash.uk/recipe/summer-pudding"
+    },
+    "/images/og/summer-pudding.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 63776,
+      "sourceUrl": "https://bangersandmash.uk/recipe/summer-pudding"
+    },
+    "/images/recipes/toad-in-the-hole-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 86916,
+      "sourceUrl": "https://bangersandmash.uk/recipe/toad-in-the-hole"
+    },
+    "/images/recipes/toad-in-the-hole-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 101502,
+      "sourceUrl": "https://bangersandmash.uk/recipe/toad-in-the-hole"
+    },
+    "/images/recipes/toad-in-the-hole-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 41221,
+      "sourceUrl": "https://bangersandmash.uk/recipe/toad-in-the-hole"
+    },
+    "/images/recipes/toad-in-the-hole-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51536,
+      "sourceUrl": "https://bangersandmash.uk/recipe/toad-in-the-hole"
+    },
+    "/images/recipes/toad-in-the-hole-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 53732,
+      "sourceUrl": "https://bangersandmash.uk/recipe/toad-in-the-hole"
+    },
+    "/images/og/toad-in-the-hole.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 45958,
+      "sourceUrl": "https://bangersandmash.uk/recipe/toad-in-the-hole"
+    },
+    "/images/process/toad-in-the-hole-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 13649,
+      "sourceUrl": "https://bangersandmash.uk/recipe/toad-in-the-hole"
+    },
+    "/images/process/toad-in-the-hole-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16762,
+      "sourceUrl": "https://bangersandmash.uk/recipe/toad-in-the-hole"
+    },
+    "/images/process/toad-in-the-hole-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 18277,
+      "sourceUrl": "https://bangersandmash.uk/recipe/toad-in-the-hole"
+    },
+    "/images/process/toad-in-the-hole-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 22968,
+      "sourceUrl": "https://bangersandmash.uk/recipe/toad-in-the-hole"
+    },
+    "/images/process/toad-in-the-hole-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 26742,
+      "sourceUrl": "https://bangersandmash.uk/recipe/toad-in-the-hole"
+    },
+    "/images/process/toad-in-the-hole-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 29892,
+      "sourceUrl": "https://bangersandmash.uk/recipe/toad-in-the-hole"
+    },
+    "/images/recipes/treacle-tart-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 69837,
+      "sourceUrl": "https://bangersandmash.uk/recipe/treacle-tart"
+    },
+    "/images/recipes/treacle-tart-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 84036,
+      "sourceUrl": "https://bangersandmash.uk/recipe/treacle-tart"
+    },
+    "/images/recipes/treacle-tart-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 51667,
+      "sourceUrl": "https://bangersandmash.uk/recipe/treacle-tart"
+    },
+    "/images/recipes/treacle-tart-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 50622,
+      "sourceUrl": "https://bangersandmash.uk/recipe/treacle-tart"
+    },
+    "/images/recipes/treacle-tart-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 46788,
+      "sourceUrl": "https://bangersandmash.uk/recipe/treacle-tart"
+    },
+    "/images/og/treacle-tart.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 39346,
+      "sourceUrl": "https://bangersandmash.uk/recipe/treacle-tart"
+    },
+    "/images/recipes/trifle-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 63025,
+      "sourceUrl": "https://bangersandmash.uk/recipe/trifle"
+    },
+    "/images/recipes/trifle-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 71790,
+      "sourceUrl": "https://bangersandmash.uk/recipe/trifle"
+    },
+    "/images/recipes/trifle-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 47682,
+      "sourceUrl": "https://bangersandmash.uk/recipe/trifle"
+    },
+    "/images/recipes/trifle-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53550,
+      "sourceUrl": "https://bangersandmash.uk/recipe/trifle"
+    },
+    "/images/recipes/trifle-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 44002,
+      "sourceUrl": "https://bangersandmash.uk/recipe/trifle"
+    },
+    "/images/og/trifle.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 46672,
+      "sourceUrl": "https://bangersandmash.uk/recipe/trifle"
+    },
+    "/images/recipes/victoria-sponge-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 98181,
+      "sourceUrl": "https://bangersandmash.uk/recipe/victoria-sponge"
+    },
+    "/images/recipes/victoria-sponge-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 112250,
+      "sourceUrl": "https://bangersandmash.uk/recipe/victoria-sponge"
+    },
+    "/images/recipes/victoria-sponge-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 42181,
+      "sourceUrl": "https://bangersandmash.uk/recipe/victoria-sponge"
+    },
+    "/images/recipes/victoria-sponge-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 52040,
+      "sourceUrl": "https://bangersandmash.uk/recipe/victoria-sponge"
+    },
+    "/images/recipes/victoria-sponge-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 53594,
+      "sourceUrl": "https://bangersandmash.uk/recipe/victoria-sponge"
+    },
+    "/images/og/victoria-sponge.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 65056,
+      "sourceUrl": "https://bangersandmash.uk/recipe/victoria-sponge"
+    },
+    "/images/process/victoria-sponge-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 13387,
+      "sourceUrl": "https://bangersandmash.uk/recipe/victoria-sponge"
+    },
+    "/images/process/victoria-sponge-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 16172,
+      "sourceUrl": "https://bangersandmash.uk/recipe/victoria-sponge"
+    },
+    "/images/process/victoria-sponge-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 17522,
+      "sourceUrl": "https://bangersandmash.uk/recipe/victoria-sponge"
+    },
+    "/images/process/victoria-sponge-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 21596,
+      "sourceUrl": "https://bangersandmash.uk/recipe/victoria-sponge"
+    },
+    "/images/process/victoria-sponge-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 23749,
+      "sourceUrl": "https://bangersandmash.uk/recipe/victoria-sponge"
+    },
+    "/images/process/victoria-sponge-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 26172,
+      "sourceUrl": "https://bangersandmash.uk/recipe/victoria-sponge"
+    },
+    "/images/recipes/watercress-soup-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 69166,
+      "sourceUrl": "https://bangersandmash.uk/recipe/watercress-soup"
+    },
+    "/images/recipes/watercress-soup-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 77062,
+      "sourceUrl": "https://bangersandmash.uk/recipe/watercress-soup"
+    },
+    "/images/recipes/watercress-soup-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 39959,
+      "sourceUrl": "https://bangersandmash.uk/recipe/watercress-soup"
+    },
+    "/images/recipes/watercress-soup-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 43228,
+      "sourceUrl": "https://bangersandmash.uk/recipe/watercress-soup"
+    },
+    "/images/recipes/watercress-soup-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 29486,
+      "sourceUrl": "https://bangersandmash.uk/recipe/watercress-soup"
+    },
+    "/images/og/watercress-soup.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 42820,
+      "sourceUrl": "https://bangersandmash.uk/recipe/watercress-soup"
+    },
+    "/images/recipes/welsh-rarebit-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 62526,
+      "sourceUrl": "https://bangersandmash.uk/recipe/welsh-rarebit"
+    },
+    "/images/recipes/welsh-rarebit-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 79330,
+      "sourceUrl": "https://bangersandmash.uk/recipe/welsh-rarebit"
+    },
+    "/images/recipes/welsh-rarebit-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 43820,
+      "sourceUrl": "https://bangersandmash.uk/recipe/welsh-rarebit"
+    },
+    "/images/recipes/welsh-rarebit-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 53274,
+      "sourceUrl": "https://bangersandmash.uk/recipe/welsh-rarebit"
+    },
+    "/images/recipes/welsh-rarebit-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 43826,
+      "sourceUrl": "https://bangersandmash.uk/recipe/welsh-rarebit"
+    },
+    "/images/og/welsh-rarebit.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 35392,
+      "sourceUrl": "https://bangersandmash.uk/recipe/welsh-rarebit"
+    },
+    "/images/recipes/yorkshire-parkin-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 87289,
+      "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-parkin"
+    },
+    "/images/recipes/yorkshire-parkin-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 108860,
+      "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-parkin"
+    },
+    "/images/recipes/yorkshire-parkin-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 41767,
+      "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-parkin"
+    },
+    "/images/recipes/yorkshire-parkin-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 52312,
+      "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-parkin"
+    },
+    "/images/recipes/yorkshire-parkin-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 48964,
+      "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-parkin"
+    },
+    "/images/og/yorkshire-parkin.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 48436,
+      "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-parkin"
+    },
+    "/images/recipes/yorkshire-pudding-16x9.avif": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 55970,
+      "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-pudding"
+    },
+    "/images/recipes/yorkshire-pudding-16x9.webp": {
+      "width": 1200,
+      "height": 675,
+      "bytes": 59760,
+      "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-pudding"
+    },
+    "/images/recipes/yorkshire-pudding-4x3.avif": {
+      "width": 800,
+      "height": 600,
+      "bytes": 43504,
+      "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-pudding"
+    },
+    "/images/recipes/yorkshire-pudding-4x3.webp": {
+      "width": 800,
+      "height": 600,
+      "bytes": 45166,
+      "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-pudding"
+    },
+    "/images/recipes/yorkshire-pudding-1x1.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 34924,
+      "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-pudding"
+    },
+    "/images/og/yorkshire-pudding.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 33852,
+      "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-pudding"
+    },
+    "/images/process/yorkshire-pudding-s1.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 12938,
+      "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-pudding"
+    },
+    "/images/process/yorkshire-pudding-s1.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 15694,
+      "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-pudding"
+    },
+    "/images/process/yorkshire-pudding-s2.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 15610,
+      "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-pudding"
+    },
+    "/images/process/yorkshire-pudding-s2.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 19418,
+      "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-pudding"
+    },
+    "/images/process/yorkshire-pudding-s3.avif": {
+      "width": 480,
+      "height": 360,
+      "bytes": 18411,
+      "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-pudding"
+    },
+    "/images/process/yorkshire-pudding-s3.webp": {
+      "width": 480,
+      "height": 360,
+      "bytes": 19772,
+      "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-pudding"
+    },
+    "/images/og/home.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 56766,
+      "sourceUrl": "https://bangersandmash.uk/"
+    },
+    "/images/og/recipes.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 43992,
+      "sourceUrl": "https://bangersandmash.uk/"
+    },
+    "/images/og/heritage.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 68334,
+      "sourceUrl": "https://bangersandmash.uk/"
+    },
+    "/images/og/pantry.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 60910,
+      "sourceUrl": "https://bangersandmash.uk/"
+    },
+    "/images/og/guides.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 44708,
+      "sourceUrl": "https://bangersandmash.uk/"
+    },
+    "/images/og/glossary.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 37142,
+      "sourceUrl": "https://bangersandmash.uk/"
+    },
+    "/images/og/regions.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 39746,
+      "sourceUrl": "https://bangersandmash.uk/"
+    },
+    "/images/og/course-bangers.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 58388,
+      "sourceUrl": "https://bangersandmash.uk/"
+    },
+    "/images/og/course-mash.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 50434,
+      "sourceUrl": "https://bangersandmash.uk/"
+    },
+    "/images/og/course-gravy.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 52876,
+      "sourceUrl": "https://bangersandmash.uk/"
+    },
+    "/images/og/course-pies.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 47232,
+      "sourceUrl": "https://bangersandmash.uk/"
+    },
+    "/images/og/course-sides.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 42620,
+      "sourceUrl": "https://bangersandmash.uk/"
+    },
+    "/images/og/course-puddings.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 65478,
+      "sourceUrl": "https://bangersandmash.uk/"
+    }
+  }
+}

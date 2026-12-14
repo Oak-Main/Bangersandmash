@@ -1,0 +1,325 @@
+{
+  "id": "020",
+  "slug": "shepherds-pie",
+  "status": "published",
+  "titleEn": "Shepherd’s Pie",
+  "titleRegional": "Northern England Upland Sheep Pastures · Victorian",
+  "pronunciationEn": "[SHEP-uhdz py]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Emerged in the 1850s across northern upland pastures where thrifty cooks topped leftover braised mutton or minced lamb with creamy mashed potato.",
+  "spoSummary": "Authentic Shepherd’s Pie browns 15%-fat minced lamb crisp, simmers Worcestershire-rosemary lamb stock ragout until thick and rests it 10 minutes to skim-set, then pipes dry-steamed Maris Piper egg-yolk mash in crisp ridges roasted 30 minutes at 200 °C.",
+  "headnote": "Differing strictly from beef Cottage Pie across British pub kitchens since the 1850s, genuine Shepherd’s Pie anchors on rich minced lamb cooked deep mahogany over two crucial moisture controls. First, brown raw lamb thoroughly in small batches so meat juices fry crisp rather than steaming pale grey, simmering slowly with rosemary, thyme, tomato purée, and lamb stock before chilling 10 minutes so the ragout forms a subtle surface film supporting warm piped mash cleanly without sinking. Second, dry-steam drained Maris Piper or King Edward potatoes in the hot empty saucepan for 4 full minutes before ricing them straight onto cold salted butter and two rich egg yolks—yielding glossy sculpted peaks that roast blistered bronze in 30 minutes at 200 °C (400 °F). Rest 5 minutes before serving alongside braised red cabbage or garden peas.",
+  "course": "potato-mash-architectures",
+  "legacyCollection": "pies",
+  "region": "cumbria-and-northern-fells",
+  "countyOrigin": "Northern England Upland Sheep Pastures",
+  "era": "Victorian",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Make-Ahead",
+    "Freeze-Friendly"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Fish"
+  ],
+  "timings": {
+    "prepMinutes": 25,
+    "cookMinutes": 60,
+    "passiveMinutes": 15,
+    "restSummary": "10-minute chilled-ragout surface cooling plus 4-minute potato steam-dry window and post-bake settle so mash stays ridged.",
+    "totalMinutes": 100
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "gasMark": "Gas 6",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 700,
+          "metricUnit": "g",
+          "usQty": 1.5,
+          "usUnit": "lb",
+          "item": "Minced lamb",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Onions",
+          "prepNote": "finely chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Carrots",
+          "prepNote": "diced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Tomato purée",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 400,
+          "metricUnit": "ml",
+          "usQty": 1.75,
+          "usUnit": "cups",
+          "item": "Lamb stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Worcestershire sauce",
+          "prepNote": "",
+          "pantryKey": "worcestershire-mushroom",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "sprig",
+          "usQty": 1,
+          "usUnit": "sprig",
+          "item": "Rosemary and thyme",
+          "prepNote": "Fresh sprig",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "Frozen peas",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Topping",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "kg",
+          "usQty": 2.25,
+          "usUnit": "lb",
+          "item": "Floury potatoes",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 60,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "oz",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 60,
+          "metricUnit": "ml",
+          "usQty": 4,
+          "usUnit": "tbsp",
+          "item": "Warm milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Egg yolks",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Deep Lamb Sear & Rosemary Stock Simmer",
+      "instruction": "Brown coarse lamb mince in batches over hot pan dripping until deeply coloured; pour off excess fat. Soften finely diced onions and carrots 10 min, cook tomato purée and flour 2 min, then return meat with lamb stock, Worcestershire sauce, rosemary, and thyme; simmer 25 min thick, fold peas, and rest 10 minutes.",
+      "timerMinutes": 45,
+      "sensoryCue": "Dark glossy lamb ragout settles slightly tacky with herbs fragrant and minimal loose liquid."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "4-Min Dry-Steamed Yolk Mash",
+      "instruction": "Boil peeled floury potatoes from cold 1.2% salted water 17 min knife-tender; drain cleanly and leave steaming bone-dry inside hot pan for 4 full minutes. Pass through ricer onto butter, warm milk, and egg yolks.",
+      "timerMinutes": 22,
+      "sensoryCue": "Velvety rich golden-yellow mash holds crisp architectural waves off a spoon."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Fork-Furrowed Topping & 200°C Crisp",
+      "instruction": "Spread resting ragout level inside baking dish, spoon warm mash around edges inward to seal, rough peaks sharply with fork tines, and bake at 200 °C / 400 °F (fan 180 °C, gas 6) for 25–30 minutes until crust turns golden and gravy bubbles up seams; rest 5 min.",
+      "timerMinutes": 35,
+      "sensoryCue": "Crisp bronzed fork ridges frame sizzling lamb stock edges."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Dark lamb gravy erupts through middle bursting mash lid",
+      "rootCause": "Piped heavy hot mash straight over runny boiling mince without 10-minute ragout rest.",
+      "immediateFix": "Chill or rest thick meat base 10+ min first and pipe mash from dish perimeter inward sealing edges."
+    },
+    {
+      "symptom": "Crust stays smooth pale paste instead of crispy peaks",
+      "rootCause": "Food-processed elastic gluey potato purée lacked crisp fork scoring and butter dot finish.",
+      "immediateFix": "Always rice dry-steamed potatoes, add two egg yolks, and drag sharp fork ridges lightly brushed with melted butter."
+    },
+    {
+      "symptom": "Greasy orange fat lake floats atop carrots",
+      "rootCause": "Skipped draining excess melted mutton fat after initial mince browning.",
+      "immediateFix": "Tilt pan firmly draining excess rendered oil before vegetables sweat."
+    }
+  ],
+  "chefTips": [
+    "A tiny grating of aged cheddar right across the furrow ridges adds delightful smoky crust without overwhelming lamb.",
+    "Reheating next day restores astonishing depth—warm gently at 180 °C covered first then blast uncovered 10 min."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "plateSystem": {
+    "anchorRole": "Worcestershire-rosemary lamb mince & carrot ragout baked beneath furrowed yolk mash.",
+    "mashSlug": "roast-potatoes",
+    "mashNote": "Egg-yolk enriched Maris Piper mash scored into crisp peaks over the simmered lamb.",
+    "gravySlug": "onion-gravy",
+    "gravyNote": "Reduced lamb-stock base binds tightly inside meat; serve extra hot gravy jug if preferred.",
+    "sideCutSlug": "braised-red-cabbage",
+    "sideCutNote": "Sweet-sour braised red cabbage and steamed Savoy greens cut rich mutton fat.",
+    "combinedPrepOrder": [
+      "Brown lamb thoroughly, build tomato-Worcestershire ragout, and cool 10 minutes.",
+      "Boil Maris Pipers from cold salted water, steam dry 4 minutes, rice with butter and egg yolks.",
+      "Fork mash into neat craggy ridges across meat and bake 25–30 minutes at 200°C.",
+      "Rest 5 minutes before scooping cleanly beside Savoy cabbage or pickled red cabbage."
+    ]
+  },
+  "butcherSpecKey": "maris-piper-king-edward",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Coarse Lamb Sear & 4-Min Mash Steam-Dry",
+      "tempC": 100,
+      "tempF": 212,
+      "textureCue": "Lamb mince browned deep chestnut without crowding; drained Maris Pipers steam dry 4 min before ricing.",
+      "imageAvif": "/images/process/shepherds-pie-s1.avif",
+      "imageWebp": "/images/process/shepherds-pie-s1.webp",
+      "alt": "Shepherd’s Pie Stage 1 (Coarse Lamb Sear & 4-Min Mash Steam-Dry): Lamb mince browned deep chestnut without crowding; drained Maris Pipers steam dry 4 min before ricing."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Reduced Ragout Skin Set Before Piping",
+      "tempC": 45,
+      "tempF": 113,
+      "textureCue": "Simmered Worcestershire lamb filling cools 10 min so warm piped yolk-enriched mash never sinks.",
+      "imageAvif": "/images/process/shepherds-pie-s2.avif",
+      "imageWebp": "/images/process/shepherds-pie-s2.webp",
+      "alt": "Shepherd’s Pie Stage 2 (Reduced Ragout Skin Set Before Piping): Simmered Worcestershire lamb filling cools 10 min so warm piped yolk-enriched mash never sinks."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Fork-Furrowed Crust & Edge Gravy Bubble",
+      "tempC": 200,
+      "tempF": 400,
+      "textureCue": "Butter-brushed fork tines toast crisp gold while lamb gravy simmers thickly up tray corners.",
+      "imageAvif": "/images/process/shepherds-pie-s3.avif",
+      "imageWebp": "/images/process/shepherds-pie-s3.webp",
+      "alt": "Shepherd’s Pie Stage 3 (Fork-Furrowed Crust & Edge Gravy Bubble): Butter-brushed fork tines toast crisp gold while lamb gravy simmers thickly up tray corners."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "cottage-pie",
+    "braised-red-cabbage",
+    "mushy-peas"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use coarse-ground American or New Zealand lamb shoulder mince (15–20% fat) with Russet-Yukon floury potatoes.",
+    "structuralBreakers": "Using beef mince makes Cottage Pie, not Shepherd’s Pie; lean 5% ground lamb turns sawdust chewy."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/shepherds-pie-16x9.avif",
+    "hero16x9Webp": "/images/recipes/shepherds-pie-16x9.webp",
+    "card4x3": "/images/recipes/shepherds-pie-4x3.avif",
+    "card4x3Webp": "/images/recipes/shepherds-pie-4x3.webp",
+    "square1x1": "/images/recipes/shepherds-pie-1x1.webp",
+    "ogCard": "/images/og/shepherds-pie.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Shepherd’s Pie plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/shepherds-pie",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

@@ -1,0 +1,261 @@
+{
+  "id": "011",
+  "slug": "roast-chicken-bread-sauce",
+  "status": "published",
+  "titleEn": "Roast Chicken with Bread Sauce",
+  "titleRegional": "Medieval Manor Roasts & West Country Orchards · Medieval sauce, eternal bird",
+  "pronunciationEn": "[rohst CHIK-in with bred SAWSS]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Pairs England’s surviving medieval clove-and-onion bread sauce (\"sops in milke\") with a slow herb-butter roasted free-range bird.",
+  "spoSummary": "Herb-butter roasted free-range chicken probes 75 °C (167 °F) at the innermost thigh before a 15-minute rest, paired inseparably with medieval English bread sauce steeped 20 minutes off-heat with clove-studded onion, bay leaf, white pepper, and fresh crustless breadcrumbs.",
+  "headnote": "Paired with England’s surviving medieval white sauce (\"sops in milke\"), Sunday roast chicken reaches quiet elegance through dairy spice infusion and disciplined resting. Studding one peeled brown onion with six whole cloves and steeping it slowly with bay leaves inside simmering whole milk extracts warm eugenol and aromatic sweetness before stale white breadcrumbs thicken the mixture into comforting porridge without heavy egg yolks. Smearing room-temperature salted butter over dry-patted skin and stuffing lemon, thyme, and halved garlic deep into the cavity guarantees bronzed crackling skin across breast and drumstick while internal thigh core verifies UK FSA safe 75 °C (167 °F). A mandatory 15-minute warm foil rest locks crisp skin moisture cleanly so pan juices turn glossy alongside steamed greens and crisp dripping roasties.",
+  "course": "toad-in-the-hole-bakes-and-pies",
+  "legacyCollection": "roasts",
+  "region": "west-country-and-gloucester",
+  "countyOrigin": "Medieval Manor Roasts & West Country Orchards",
+  "era": "Medieval sauce, eternal bird",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Sunday-Roast",
+    "UK FSA Verified"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy"
+  ],
+  "timings": {
+    "prepMinutes": 20,
+    "cookMinutes": 85,
+    "passiveMinutes": 35,
+    "restSummary": "20-minute clove-onion milk infusion plus mandatory 15-minute post-roast bird rest after confirming 75°C (167°F) thigh core.",
+    "totalMinutes": 140
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 190,
+      "fanCelsius": 170,
+      "fahrenheit": 375,
+      "gasMark": "Gas 5",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    },
+    {
+      "label": "UK FSA Pork Sausage & Pudding Core Target",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Confirm centre core reaches 75 °C (167 °F) for 30s (or 70 °C held 2 min); start bangers slow at 155 °C (310 °F) unpricked."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "300 ml generous ladle",
+    "portionSizeUs": "1 1/4 cups ladle",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 1.8,
+          "metricUnit": "kg",
+          "usQty": 4,
+          "usUnit": "lb",
+          "item": "Free-range chicken",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Softened butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Lemon",
+          "prepNote": "halved",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "sprigs",
+          "usQty": 3,
+          "usUnit": "sprigs",
+          "item": "Sprigs thyme",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "bulb",
+          "usQty": 1,
+          "usUnit": "bulb",
+          "item": "Garlic",
+          "prepNote": "halved",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Fresh white breadcrumbs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Butter and 2 tbsp cream",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 160,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Roast potatoes and game chips",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "Bread sauce",
+      "items": [
+        {
+          "metricQty": 500,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "cups",
+          "item": "Milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Onion studded with 6 cloves",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Bay leaves",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Cavity Aromatics & Butter Massage",
+      "instruction": "Preheat oven to 190 °C / 375 °F (fan 170 °C, gas 5). Stuff halved lemon, garlic, and thyme sprigs neatly inside the bird, dry skin crisp with kitchen paper, rub all over with soft salted butter, and season boldly.",
+      "timerMinutes": 10,
+      "sensoryCue": "Skin sits pale and taut under uniform butter coat."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "80-Min Roast & Clove-Onion Milk Steep",
+      "instruction": "Roast chicken 75–85 minutes basting twice with pan butter until leg juices run crystal clear and meat probe reads 75 °C (167 °F) in thickest thigh away from bone. Meanwhile infuse milk, clove-studded onion, and bay at a bare simmer 10 min, then remove off heat 20 minutes covered.",
+      "timerMinutes": 80,
+      "sensoryCue": "Bird skin turns burnished copper gold; steeped milk smells deeply warmly perfumed of sweet clove."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Rest Chicken 15 Min & Bread Sauce Thickening",
+      "instruction": "Lift chicken onto warm carving board tented loosely for 15 full minutes. Strain out onion and bay from warm milk, whisk in fresh white crumbs slowly 3–4 minutes until velvety spoon-thick, and beat in cold butter, double cream, salt, and white pepper.",
+      "timerMinutes": 15,
+      "sensoryCue": "Bread sauce swells soft pillowy without graininess while chicken juices relax into carving groove."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Bread sauce turns stiff pasty glue like porridge wall-fill",
+      "rootCause": "Dried packet crumbs or stale dusty crusts used instead of fresh white crumbs, or boiled fiercely too long.",
+      "immediateFix": "Whisk 3 tbsp hot milk gently through sauce off heat with extra knob of salted butter."
+    },
+    {
+      "symptom": "Breast muscle dries stringy before thighs hit 75 °C",
+      "rootCause": "Cold fridge chicken loaded straight into fierce oven without tempering or foil shield.",
+      "immediateFix": "Tuck foil tent lightly over crown for final 20 minutes while dark thigh legs finish cleanly to 75 °C."
+    },
+    {
+      "symptom": "Cloves vanish lost inside white sauce",
+      "rootCause": "Pressed loosely without piercing onion layers.",
+      "immediateFix": "Push cloves firmly sharp stem-first right through outer onion rings so straining catches every spice cleanly."
+    }
+  ],
+  "chefTips": [
+    "Make bread sauce fresh from day-old firm white farmhouse loaf milled with crusts removed—golden crusts muddy white sheen.",
+    "Stir roasted pan dripping lemon-thyme juices gently off fat surface over carved white meat right at table."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": true,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "UK FSA & food-safety standard: probe thickest poultry muscle away from bone to >= 74 °C (165 °F) / 75 °C prior to resting and serving.",
+    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "bread-sauce",
+    "roast-potatoes",
+    "honey-roast-roots"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Purchase pasture-raised air-chilled free-range whole chicken (approx 1.8 kg / 4 lb) and day-old Italian or crustless white Pullman loaf.",
+    "structuralBreakers": "Never build medieval bread sauce with seasoned orange panko crumbs or black pepper—dark specks spoil silky ivory hue."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/roast-chicken-bread-sauce-16x9.avif",
+    "hero16x9Webp": "/images/recipes/roast-chicken-bread-sauce-16x9.webp",
+    "card4x3": "/images/recipes/roast-chicken-bread-sauce-4x3.avif",
+    "card4x3Webp": "/images/recipes/roast-chicken-bread-sauce-4x3.webp",
+    "square1x1": "/images/recipes/roast-chicken-bread-sauce-1x1.webp",
+    "ogCard": "/images/og/roast-chicken-bread-sauce.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Roast Chicken with Bread Sauce plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/roast-chicken-bread-sauce",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

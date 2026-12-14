@@ -1,0 +1,309 @@
+{
+  "id": "081",
+  "slug": "sticky-toffee-pudding",
+  "status": "published",
+  "titleEn": "Sticky Toffee Pudding",
+  "titleRegional": "Ullswater & Cartmel, Cumbria · 1970s (Lake District)",
+  "pronunciationEn": "[STIK-ee TOF-ee PUD-ing]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Perfected at Cumbria’s Sharrow Bay Hotel by Francis Coulson in the 1970s using bicarbonate-softened Medjool/stoned dates flooded with salted cream toffee.",
+  "spoSummary": "Cartmel Sticky Toffee Pudding steeps chopped stoned dates 15 minutes inside boiling bicarbonate water until pulpy soft before folding smoothly into airy dark brown sponge baked 35 minutes at 180 °C, piercing piping hot sponge and flooding gently inside bubbling salted cream toffee resting 5 minutes warm beside rich vanilla custard.",
+  "headnote": "Developed quietly at Ullswater’s Sharrow Bay Country House Hotel by Francis Coulson during the 1970s before Cartmel Village Shop carried Cumbria’s fame globally, real Sticky Toffee Pudding contains NO dates visible in finished forkfuls—pure bicarbonate chemistry dissolves fruit skin fibers invisible inside velvet sponge. Pouring fast kettle boiling water directly over chopped dried Medjool or Deglet dates alongside one teaspoon sodium bicarbonate across a calm 15-minute soak turns tough leathery skins into creamy dark caramel mash lifting light sponge batter dramatically once folded smooth. Baking strictly until springy at 180 °C (350 °F), immediately stabbing steaming cake tops all across, drowning inside half your simmered dark muscovado double-cream butter toffee and waiting 5 brief soaking minutes creates melt-in-mouth nirvana.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "desserts",
+  "region": "cumbria-and-northern-fells",
+  "countyOrigin": "Ullswater & Cartmel, Cumbria (Francis Coulson, 1970s)",
+  "era": "1970s (Lake District)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Flagship",
+    "Lake-District"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 20,
+    "cookMinutes": 35,
+    "passiveMinutes": 20,
+    "restSummary": "15-minute boiling bicarbonate date soak + 5-minute warm toffee absorption after skewering sponge.",
+    "totalMinutes": 75
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 180,
+      "fanCelsius": 160,
+      "fahrenheit": 350,
+      "gasMark": "Gas 4",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 8,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7,
+          "usUnit": "oz",
+          "item": "Stoned dates",
+          "prepNote": "chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "ml",
+          "usQty": 1.25,
+          "usUnit": "cups",
+          "item": "Boiling water",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Bicarbonate of soda",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 85,
+          "metricUnit": "g",
+          "usQty": 3,
+          "usUnit": "oz",
+          "item": "Soft butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 175,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Soft dark sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Eggs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 175,
+          "metricUnit": "g",
+          "usQty": 1.5,
+          "usUnit": "cups",
+          "item": "Self-raising flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Vanilla",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Custard",
+          "prepNote": "cream or vanilla ice cream, to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "Sauce",
+      "items": [
+        {
+          "metricQty": 175,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Soft dark sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Double cream",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "tsp",
+          "item": "Salt",
+          "prepNote": "Pinch",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "15-Min Boiling Bicarbonate Date Soak",
+      "instruction": "Preheat oven to 180 °C / 350 °F (fan 160 °C, gas 4); grease and parchment-line deep 20 cm square baking tin. Drop finely chopped stoned dates into heatproof bowl, cover with fresh kettle boiling water and sprinkle bicarbonate of soda cleanly straight in (it foams up gently!), resting 15 minutes soaking soft pulpy before mashing gently with back of fork.",
+      "timerMinutes": 15,
+      "sensoryCue": "Dark mahogany soaked mush turns sticky silky pudding scenting warmly."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Airy Brown Sponge & 35-Min Bake",
+      "instruction": "Cream soft butter and dark muscovado sugar pale velvety, beat eggs and pure vanilla extract cleanly one by one, fold sifted self-raising flour gently, then swirl soaked soft date pulp and every drop brown liquid neatly through creating loose runny batter. Pour cleanly inside lined tin baking 30–35 minutes until dark golden crown springs gently clean off skewer.",
+      "timerMinutes": 35,
+      "sensoryCue": "Risen pillowy deep chestnut sponge smells rich toffee-caramel."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Hot Skewer Soak, Toffee Flood & 5-Min Rest",
+      "instruction": "Meanwhile melt dark brown sugar, salted butter, double cream, and flaky salt pinch smoothly 5 minutes bubbling rich toffee. Immediately lift hot sponge gently out onto trivet, jab thirty clean skewer holes straight across crown, flood half glossy hot toffee right over top soaking warm 5 full minutes before carving warm squares poured thickly with extra hot sauce and pouring custard.",
+      "timerMinutes": 10,
+      "sensoryCue": "Glossy salty caramel cream soaks deeply creating fudgy melting sponge under thick cream pour."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Dry chalky gingerless dark muffin sitting separate atop runny puddle sauce",
+      "rootCause": "Omitted piercing piping hot sponge cleanly or waited till stone cold to pour hot cream toffee.",
+      "immediateFix": "Stab hot cake all over straight out oven pouring half bubbling sauce immediately while pores sit open wide."
+    },
+    {
+      "symptom": "Grainy crystalline sugary toffee sauce splitting grease",
+      "rootCause": "Boiled sugar cream frantically dry on scorching flame instead of calm 5-min dissolve.",
+      "immediateFix": "Whisk gently over moderate heat till soft dark sugar crystals dissolve silky cleanly into boiling cream, lifting off heat quickly."
+    },
+    {
+      "symptom": "Chewy hard fibrous chunks sinking heavy down cake bottom",
+      "rootCause": "Picked rock-hard dried baking dates un-soaked or forgot alkaline bicarb softening step.",
+      "immediateFix": "Choose soft plump dates soaked strictly 15 min with boiling water + tsp baking soda mashed thoroughly."
+    }
+  ],
+  "chefTips": [
+    "Always slice generous crisp pinch flaky Maldon sea salt into hot simmering toffee sauce balancing dark muscovado depth wonderfully.",
+    "Reheat pre-baked squares cleanly 15 minutes at 160 °C brushed generously under extra toffee before serving crowds effortlessly."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Boiling Water & Bicarbonate Date Soften",
+      "tempC": 98,
+      "tempF": 208,
+      "textureCue": "15-minute alkaline soak breaks date skins soft so chopped fruit melts completely into light brown sponge.",
+      "imageAvif": "/images/process/sticky-toffee-pudding-s1.avif",
+      "imageWebp": "/images/process/sticky-toffee-pudding-s1.webp",
+      "alt": "Sticky Toffee Pudding Stage 1 (Boiling Water & Bicarbonate Date Soften): 15-minute alkaline soak breaks date skins soft so chopped fruit melts completely into light brown sponge."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Springy 180°C Date Sponge Bake",
+      "tempC": 180,
+      "tempF": 350,
+      "textureCue": "33-min bake yields moist feather-light sponge pulling slightly from tray edges with zero dry crust.",
+      "imageAvif": "/images/process/sticky-toffee-pudding-s2.avif",
+      "imageWebp": "/images/process/sticky-toffee-pudding-s2.webp",
+      "alt": "Sticky Toffee Pudding Stage 2 (Springy 180°C Date Sponge Bake): 33-min bake yields moist feather-light sponge pulling slightly from tray edges with zero dry crust."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Stabbed Warm Soak & Simmered Cream Toffee",
+      "tempC": 103,
+      "tempF": 217,
+      "textureCue": "Skewer-prick hot sponge and flood half the buttery dark-sugar cream sauce straight in to lock moisture.",
+      "imageAvif": "/images/process/sticky-toffee-pudding-s3.avif",
+      "imageWebp": "/images/process/sticky-toffee-pudding-s3.webp",
+      "alt": "Sticky Toffee Pudding Stage 3 (Stabbed Warm Soak & Simmered Cream Toffee): Skewer-prick hot sponge and flood half the buttery dark-sugar cream sauce straight in to lock moisture."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "spotted-dick",
+    "apple-crumble",
+    "treacle-tart"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Select soft fresh Medjool dates (stoned), dark muscovado brown sugar, real British/US double/heavy whipping cream, and pure salted butter.",
+    "structuralBreakers": "Never serve cold or build sauce using fake high-fructose corn pancake syrups."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/sticky-toffee-pudding-16x9.avif",
+    "hero16x9Webp": "/images/recipes/sticky-toffee-pudding-16x9.webp",
+    "card4x3": "/images/recipes/sticky-toffee-pudding-4x3.avif",
+    "card4x3Webp": "/images/recipes/sticky-toffee-pudding-4x3.webp",
+    "square1x1": "/images/recipes/sticky-toffee-pudding-1x1.webp",
+    "ogCard": "/images/og/sticky-toffee-pudding.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Sticky Toffee Pudding plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/sticky-toffee-pudding",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

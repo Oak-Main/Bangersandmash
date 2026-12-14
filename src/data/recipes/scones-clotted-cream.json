@@ -1,0 +1,253 @@
+{
+  "id": "069",
+  "slug": "scones-clotted-cream",
+  "status": "published",
+  "titleEn": "Scones with Clotted Cream & Jam",
+  "titleRegional": "Devon & Cornwall Cream-Tea Coast · Victorian tea ritual",
+  "pronunciationEn": "[skon / skohn with KLOT-id kreem]",
+  "speechLang": "en-GB",
+  "etymologyNote": "16th-century Scottish-West Country baking powder/buttermilk quick bread central to Devon (cream first) vs. Cornwall (jam first) tea rivalry.",
+  "spoSummary": "West Country Scones rub cold butter lightly into self-raising flour before cutting warm lemon-acidulated milk smoothly into soft un-kneaded dough patted 4 cm thick, stamped cleanly without twisting, brushed top-only with milk, baked soaring 11 minutes at 220 °C, and rested 5 minutes warm prior to clotted cream and strawberry jam.",
+  "headnote": "Centring Britain’s friendliest culinary disagreement between Devon (cream-first spread) and Cornwall (strawberry jam first), sky-tall airy Cream Tea scones rely completely on minimal dough friction and un-twisted vertical cutter physics. Overworking scone dough tough creates heavy crusty soda-bread rolls rather than feather-light tearable layers; warming whole milk briefly with bright teaspoon lemon juice creates soft faux-buttermilk acidity activating raising agents cleanly once cut briskly with a knife rather than mashed between warm palms. Rolling or patting thick cleanly to bold 4 cm height and punching sharp 6 cm metal cutters straight down WITHOUT twisting keeps layered perimeter walls uncompressed so blazing 220 °C heat lifts them straight up symmetrically, glazing strictly tops before resting 5 brief minutes warm.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "baking",
+  "region": "west-country-and-gloucester",
+  "countyOrigin": "Devon & Cornwall Cream-Tea Coast",
+  "era": "Victorian tea ritual",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Cream-Tea",
+    "Flagship"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 12,
+    "passiveMinutes": 5,
+    "restSummary": "5-minute cool settle out of blazing 220°C oven before splitting warm by hand for jam and clotted cream.",
+    "totalMinutes": 32
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 220,
+      "fanCelsius": 200,
+      "fahrenheit": 425,
+      "gasMark": "Gas 7",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 8,
+    "unitLabel": "pieces",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 350,
+          "metricUnit": "g",
+          "usQty": 2.75,
+          "usUnit": "cups",
+          "item": "Self-raising flour",
+          "prepNote": "plus extra for dusting",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Baking powder",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 85,
+          "metricUnit": "g",
+          "usQty": 3,
+          "usUnit": "oz",
+          "item": "Cold butter",
+          "prepNote": "cubed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 36,
+          "metricUnit": "g",
+          "usQty": 3,
+          "usUnit": "tbsp",
+          "item": "Caster sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 175,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Milk",
+          "prepNote": "plus 1 tbsp to glaze",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Lemon juice",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Vanilla (optional)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Clotted cream and strawberry jam",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Cold Butter Rub & Acidulated Milk Bind",
+      "instruction": "Preheat oven roaring hot at 220 °C / 425 °F (fan 200 °C, gas 7) warming flat heavy baking sheet inside. Sift self-raising flour, baking powder, and salt cleanly, rub cold cubed butter briskly with fingertips into fine sand, stir fine caster sugar. Warm milk gently just tepid alongside lemon juice and vanilla, cutting briskly through flour with flat table knife into soft sticky clumps.",
+      "timerMinutes": 8,
+      "sensoryCue": "Rough soft barely sticky shaggy mass clings together cleanly without kneading gluten."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "4 cm Tall Pat & Strict Zero-Twist Cut",
+      "instruction": "Turn softly onto flour-dusted worktop, fold loosely once or twice smoothly gentle, pat cleanly with flat palm into generous 4 cm thickness (never squash thin!). Stamp sharp 6 cm plain-or-fluted metal cutter straight down firmly lifting clean up—NEVER twist cutter round!",
+      "timerMinutes": 4,
+      "sensoryCue": "Thick smooth straight sides stand clean upright freeing flaky crumb pathways."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Top-Only Milk Glaze, 220°C Blast & 5-Min Rest",
+      "instruction": "Arrange neatly close on hot baking sheet, lightly brush strictly top flat faces with milk avoiding sticky edge drips, bake 10–12 minutes until doubled crisp golden tops stand proudly tilted slightly with soft central split lines. Rest 5 min on rack before splitting warm by hand with jam and thick Cornish clotted cream.",
+      "timerMinutes": 17,
+      "sensoryCue": "Tall pale-golden crackle crowns tear effortlessly cleanly down middle."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Flat squat dense hockey pucks sitting tilted sideways",
+      "rootCause": "Patted dough timidly under 2 cm thin, twisted cutter gluing edge walls shut, or spilled egg/milk glaze dripping down sides.",
+      "immediateFix": "Pat courageously full 4 cm deep, press clean straight vertical punch only, and strictly paint tops dry."
+    },
+    {
+      "symptom": "Dry crumbly mealy biscuit choking tea throat",
+      "rootCause": "Baked gently slow at 170 °C over 22 min drying delicate flour completely out.",
+      "immediateFix": "Blast roaring hot 220 °C heat strictly for quick 10–12 minutes lifting rapid steam high."
+    },
+    {
+      "symptom": "Chewy tough bready texture instead of short tender flake",
+      "rootCause": "Over-kneaded dough aggressively like pizza bread developing dense elastic gluten.",
+      "immediateFix": "Stop pressing dough straight away once dry crumbs barely join together smoothly."
+    }
+  ],
+  "chefTips": [
+    "Warming flat bare baking tray inside preheated 220 °C oven fires bottom heat straight up dough accelerating explosive rise.",
+    "Reheat next-morning leftover scones crisp 4 minutes in 180 °C oven wrapped lightly in damp tea towel."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "4 cm Slab Pat & Untwisted Straight Cut",
+      "tempC": 18,
+      "tempF": 64,
+      "textureCue": "Warm acidulated milk folded soft; pat dough a thick 4 cm slab and stamp clean straight down without twisting.",
+      "imageAvif": "/images/process/scones-clotted-cream-s1.avif",
+      "imageWebp": "/images/process/scones-clotted-cream-s1.webp",
+      "alt": "Scones with Clotted Cream & Jam Stage 1 (4 cm Slab Pat & Untwisted Straight Cut): Warm acidulated milk folded soft; pat dough a thick 4 cm slab and stamp clean straight down without twisting."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Milk Top-Only Glaze & 220°C Lift",
+      "tempC": 220,
+      "tempF": 425,
+      "textureCue": "Brush milk strictly across tops—drips down sides glue lamination shut during fast 11-min oven lift.",
+      "imageAvif": "/images/process/scones-clotted-cream-s2.avif",
+      "imageWebp": "/images/process/scones-clotted-cream-s2.webp",
+      "alt": "Scones with Clotted Cream & Jam Stage 2 (Milk Top-Only Glaze & 220°C Lift): Brush milk strictly across tops—drips down sides glue lamination shut during fast 11-min oven lift."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "5-Min Warm Split & Clotted Cream Load",
+      "tempC": 60,
+      "tempF": 140,
+      "textureCue": "Tall pillow-soft fault lines crack horizontally cleanly by hand for thick strawberry jam and Cornish clotted cream.",
+      "imageAvif": "/images/process/scones-clotted-cream-s3.avif",
+      "imageWebp": "/images/process/scones-clotted-cream-s3.webp",
+      "alt": "Scones with Clotted Cream & Jam Stage 3 (5-Min Warm Split & Clotted Cream Load): Tall pillow-soft fault lines crack horizontally cleanly by hand for thick strawberry jam and Cornish clotted cream."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "victoria-sponge",
+    "cornish-pasty",
+    "dorset-apple-cake"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use soft unbleached pastry/all-purpose flour boosted cleanly with aluminum-free baking powder + high-butterfat creamery butter + genuine imported Rodda’s clotted cream or home low-slow oven-clotted heavy cream.",
+    "structuralBreakers": "Never substitute airy whipped aerosol cream or salty hard American biscuit lard."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/scones-clotted-cream-16x9.avif",
+    "hero16x9Webp": "/images/recipes/scones-clotted-cream-16x9.webp",
+    "card4x3": "/images/recipes/scones-clotted-cream-4x3.avif",
+    "card4x3Webp": "/images/recipes/scones-clotted-cream-4x3.webp",
+    "square1x1": "/images/recipes/scones-clotted-cream-1x1.webp",
+    "ogCard": "/images/og/scones-clotted-cream.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Scones with Clotted Cream & Jam plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/scones-clotted-cream",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

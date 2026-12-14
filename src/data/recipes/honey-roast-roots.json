@@ -1,0 +1,210 @@
+{
+  "id": "066",
+  "slug": "honey-roast-roots",
+  "status": "published",
+  "titleEn": "Honey-Roast Parsnips & Roots",
+  "titleRegional": "English Winter Roast Sideboards · Winter tradition",
+  "pronunciationEn": "[HUN-ee rohst roots]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Sweet frost-bitten parsnips and halved carrots caramelised fast in goose fat or rapeseed before wholegrain mustard-honey glazing.",
+  "spoSummary": "Honey-Roast Parsnips & Carrots parboil quartered roots briefly 4 minutes and steam-dry cleanly 3 minutes before sliding into blazing 200 °C hot oil for 30 crisp initial minutes and roasting 12 final caramelised minutes glossed inside honey and wholegrain mustard with fresh thyme.",
+  "headnote": "Bringing sweet earthy contrast directly onto festive Christmas and winter Sunday plates across England, roasted roots fail cleanly whenever raw sweet honey hits trays prematurely—scorch-charring into bitter black carbon long before thick parsnip cores soften inside. Applying a disciplined dual-step thermal guard prevents burning seamlessly: first parboil evenly quartered crisp sweet parsnips and halved carrots for barely 4 minutes before letting colander steam evaporate 3 minutes utterly dry so outer edges blister crisp inside hot rapeseed or goose fat at 200 °C (400 °F) over 30 undisturbed initial minutes. Only once edges already blush golden tender do you toss warm fragrant wholegrain mustard and runny flower honey briskly through, finishing 12 sparkling caramelized minutes tossed with fresh garden thyme.",
+  "course": "pub-sides-peas-and-pickles",
+  "legacyCollection": "sides",
+  "region": "west-country-and-gloucester",
+  "countyOrigin": "English Winter Roast Sideboards",
+  "era": "Winter tradition",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian Option",
+    "Gluten-Free",
+    "Sunday-Roast"
+  ],
+  "allergens": [
+    "Mustard"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 45,
+    "passiveMinutes": 3,
+    "restSummary": "3-minute colander steam-dry window after parboiling so honey-mustard glaze adheres sharply without steaming.",
+    "totalMinutes": 63
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "gasMark": "Gas 6",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 700,
+          "metricUnit": "g",
+          "usQty": 1.5,
+          "usUnit": "lb",
+          "item": "Parsnips",
+          "prepNote": "quartered lengthways",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14,
+          "usUnit": "oz",
+          "item": "Carrots",
+          "prepNote": "halved lengthways",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 45,
+          "metricUnit": "ml",
+          "usQty": 3,
+          "usUnit": "tbsp",
+          "item": "Sunflower oil or goose fat",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Honey",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Wholegrain mustard",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "sprigs",
+          "usQty": 3,
+          "usUnit": "sprigs",
+          "item": "Thyme sprigs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Sea salt",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "4-Min Root Parboil & 3-Min Steam Dry",
+      "instruction": "Preheat oven to 200 °C / 400 °F (fan 180 °C, gas 6) with empty wide metal roasting tray holding goose fat or crisp oil. Trim woody centres if huge from quartered parsnips alongside halved carrots, boil briskly 4 minutes cleanly in salted water, drain thoroughly and rest steaming crisp dry 3 minutes.",
+      "timerMinutes": 8,
+      "sensoryCue": "Outer root skins soften subtly pale matte dry without buckling soft mush."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "30-Min Blistering Bare Initial Roast",
+      "instruction": "Pull blazing tray gently out, tip parboiled dry roots cleanly into shimmering hot fat turning evenly coated with coarse sea salt, and roast 30 minutes turning gently once halfway until edges bronze crisp golden.",
+      "timerMinutes": 30,
+      "sensoryCue": "Parsnip tips curl lightly bronzed amber tender when pierced with knife."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Honey-Mustard Glaze Bake & Fresh Thyme",
+      "instruction": "Whisk runny English floral honey smoothly together with textured grainy mustard; drizzle cleanly across hot tray roots tossing coat quickly, roast 10–15 further minutes until sticky bubbling glaze blisters bright amber, then toss fresh thyme leaves cleanly right to serve.",
+      "timerMinutes": 15,
+      "sensoryCue": "Glossy crisp amber-spotted candy edges contrast against sweet earthy melting cores."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Black bitter charcoal burnt syrup stuck solid onto tray",
+      "rootCause": "Glazed sugary honey straight onto cold raw parsnips entering hot 200 °C oven from minute zero.",
+      "immediateFix": "Strictly bake bare roots first 30 min cleanly—only coat honey-mustard mixture across final 12–15 baking min."
+    },
+    {
+      "symptom": "Limp pale wet grey steamed stalks",
+      "rootCause": "Piled triple-stacked roots across narrow roasting tin trapping damp parboil steam.",
+      "immediateFix": "Always allow 3 full drain-steam minutes and spread single spaced layer cleanly over huge tray."
+    },
+    {
+      "symptom": "Hard woody fibrous stringy parsnip middle",
+      "rootCause": "Old late-winter oversized jumbo parsnips sliced whole un-cored.",
+      "immediateFix": "Quarter hefty thick upper parsnip crowns lengthwise and trim tough central wooden spine out carefully."
+    }
+  ],
+  "chefTips": [
+    "Line roasting tray cleanly with crisp baking parchment right before glazing if serving crowd without scrubbing burnt honey tin later.",
+    "Subtle orange zest grated lightly across cooked thyme garnish sparkles delightfully on Christmas spreads."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "roast-beef-yorkshire",
+    "roast-pork-crackling",
+    "roast-goose"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose crisp sweet frost-dug medium parsnips, heirloom sweet carrots, pure rapeseed/duck fat, raw golden honey, and grainy whole-seed mustard.",
+    "structuralBreakers": "Never cook honey glaze from minute zero under blazing grill elements."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/honey-roast-roots-16x9.avif",
+    "hero16x9Webp": "/images/recipes/honey-roast-roots-16x9.webp",
+    "card4x3": "/images/recipes/honey-roast-roots-4x3.avif",
+    "card4x3Webp": "/images/recipes/honey-roast-roots-4x3.webp",
+    "square1x1": "/images/recipes/honey-roast-roots-1x1.webp",
+    "ogCard": "/images/og/honey-roast-roots.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Honey-Roast Parsnips & Roots plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/honey-roast-roots",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

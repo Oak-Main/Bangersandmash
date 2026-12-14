@@ -1,0 +1,33 @@
+{
+  "domain": "bangersandmash.uk",
+  "domainId": "dom_bangersandmash",
+  "actionQueueId": 30,
+  "repo": "Oak-Main/Bangersandmash",
+  "defaultBranch": "claude/frontend-site-audit-g8zkms",
+  "featureBranch": "wave3-b1/bangersandmash-v2-2-golden-master",
+  "wave": "Wave 3 Batch 1",
+  "sprint": "v2.2.0-gm",
+  "ownerApproval": "GRANTED_KEVYN_JOHNSON_OAK_AND_MAIN_DEVELOPERS_LLC",
+  "d1DatabaseId": "08051b3e-2423-4900-813b-774f368ec210",
+  "kvNamespaceId": "acdfe3e449874e9482758b647bac0559",
+  "currentPhase": "GATE_5_PR_AND_CI",
+  "recipeBatches": {
+    "batch_1_001_031": "COMPLETED",
+    "batch_2_032_062": "COMPLETED",
+    "batch_3_063_092": "COMPLETED"
+  },
+  "gatesPassed": [
+    "GATE_1_SCHEMA_FSA_PASSIVE_REST_MEDIA",
+    "GATE_2_LEGAL_ZERO_TELEMETRY_PRIVACY",
+    "GATE_3_BUILD_AEO_MIRRORS_WEBMCP",
+    "GATE_4A_BROWSER_CLS_ZERO_UX",
+    "GATE_4B_MONETIZATION_DRYRUN_CLS_ZERO"
+  ],
+  "publishedRecipeCount": 92,
+  "quarantinedStubCount": 0,
+  "glossaryTermCount": 54,
+  "ogSocialCardCount": 105,
+  "processPlateCount": 75,
+  "axMirrorPairCount": 134,
+  "status": "LOCAL_GATES_1_4_VERIFIED"
+}

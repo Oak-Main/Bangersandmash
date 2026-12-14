@@ -1,0 +1,221 @@
+{
+  "id": "062",
+  "slug": "braised-red-cabbage",
+  "status": "published",
+  "titleEn": "Braised Red Cabbage with Apple",
+  "titleRegional": "Georgian Game & Winter Roasting Kitchens · Georgian",
+  "pronunciationEn": "[brayzd red KAB-ij]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Acid-preserving sweet-and-sour winter side balancing shredded purple cabbage with Bramley apples, red wine vinegar, cloves, and nutmeg.",
+  "spoSummary": "Georgian Spiced Braised Red Cabbage layers finely shredded purple cabbage, tart diced Bramley cooking apples, onions, brown sugar, red wine vinegar, cloves, cinnamon, and nutmeg cleanly inside heavy lidded casserole dotted with salted butter for 90 slow minutes at 150 °C, resting 10 minutes as sweet-sour ruby syrup glazes crisp-silky.",
+  "headnote": "Born across Georgian game larders preserving tough winter field brassicas cleanly through tart cider vinegar acidity, spiced Braised Red Cabbage shines brilliantly alongside rich goose, pork crackling, and Lancashire hotpot. Red cabbage anthocyanins react vividly with alkaline tap water turning ugly slate-blue—pouring bright red wine vinegar straight alongside tart sour Bramley apples preserves jewel-bright crimson purple while cutting heavy Sunday fat naturally. Layering paper-thin shredded cabbage directly with warming whole cinnamon, cloves, freshly grated nutmeg, soft brown sugar, and salted butter inside tight lidded Dutch oven heat at a gentle 150 °C (300 °F) braises everything smoothly in fruit juice without turning mushy grey soup, resting 10 minutes off heat (and tasting infinitely deeper reheated next day).",
+  "course": "pub-sides-peas-and-pickles",
+  "legacyCollection": "sides",
+  "region": "lincolnshire-and-midlands",
+  "countyOrigin": "Georgian Game & Winter Roasting Kitchens",
+  "era": "Georgian",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Make-Ahead",
+    "Gluten-Free"
+  ],
+  "allergens": [
+    "Dairy",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 90,
+    "passiveMinutes": 10,
+    "restSummary": "10-minute off-heat cooling in lidded casserole as spiced vinegar glaze deepens jewel-purple.",
+    "totalMinutes": 115
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 150,
+      "fanCelsius": 130,
+      "fahrenheit": 300,
+      "gasMark": "Gas 2",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 6,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Red cabbage (about 1kg)",
+          "prepNote": "finely sliced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Bramley apples",
+          "prepNote": "chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Onion",
+          "prepNote": "sliced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 25,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "tbsp",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 45,
+          "metricUnit": "ml",
+          "usQty": 3,
+          "usUnit": "tbsp",
+          "item": "Red wine vinegar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Soft brown sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "tsp",
+          "item": "Each ground cinnamon",
+          "prepNote": "cloves and nutmeg",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Salt",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Core Quarter Shred & Layered Spice Assembly",
+      "instruction": "Preheat oven to 150 °C / 300 °F (fan 130 °C, gas 2). Halve and quarter crisp solid red cabbage slicing out hard triangular white core; shred leaves fine neatly. Peeled cored Bramley apples cut into sharp 1 cm dice alongside thinly sliced onion.",
+      "timerMinutes": 12,
+      "sensoryCue": "Deep dark plum purple confetti sits vibrantly mixed against crisp pale cream apple dice."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "90-Min Slow Covered Orchard Braise",
+      "instruction": "Tumble cabbage, apples, onions, soft brown sugar, red wine vinegar, cinnamon, ground cloves, grated nutmeg, and generous sea salt inside heavy flameproof casserole; dot chilled salted butter across crown. Seal airtight lid tightly and bake slowly 1 hour 30 minutes (up to 2 hrs), stirring gently once cleanly halfway.",
+      "timerMinutes": 90,
+      "sensoryCue": "Rich spiced sweet-vinegar steam releases fruit pectin gloss glazing softened ribbons translucent."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "10-Min Lid Rest & Shiny Syrup Check",
+      "instruction": "Pull pot neatly onto wire trivet resting closed 10 minutes (if liquid looks generous after opening lid, boil rapidly open on hob 3 minutes glossy). Serve steaming hot alongside roast pork, duck, goose, or rich hotpot.",
+      "timerMinutes": 10,
+      "sensoryCue": "Jewel ruby-plum spiced cabbage cuts velvety tender yet retains light delicate crunch."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Dull greyish dark purple-blue unappetising stew",
+      "rootCause": "Omitted crisp acidic red wine vinegar or Bramley cooking apple.",
+      "immediateFix": "Stir 2 extra tbsp crisp red wine vinegar or bright cider vinegar briskly through hot pan—magenta crimson brightens instantly."
+    },
+    {
+      "symptom": "Watery flat puddle sloshing around plate edge",
+      "rootCause": "High water moisture in wet cabbage boiled lidded without final sheen check.",
+      "immediateFix": "Lift lid carefully off final 10 min on stovetop boiling wet juice into glossy spicy dark syrup."
+    },
+    {
+      "symptom": "Mushy pale brown overcooked cabbage soup",
+      "rootCause": "Cooked at scorching 200 °C or braided continuously 4 hours.",
+      "immediateFix": "Hold strictly slow 150 °C (300 °F) oven preserving crisp structure nicely across 90 minutes."
+    }
+  ],
+  "chefTips": [
+    "Double batch without hesitation—reheated quietly inside covered casserole 2 or 3 days later tastes astonishingly lush.",
+    "Substituting redcurrant jelly or splash port inside vinegar boosts richness brilliantly alongside winter venison and goose."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "lancashire-hotpot",
+    "roast-pork-crackling",
+    "roast-goose"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Pair tight heavy purple red cabbage with tart Granny Smith baking apples (adding tsp lemon) and aged red wine or cider vinegar.",
+    "structuralBreakers": "Never substitute soft mild green Savoy cabbage or watery distilled clear white vinegar."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/braised-red-cabbage-16x9.avif",
+    "hero16x9Webp": "/images/recipes/braised-red-cabbage-16x9.webp",
+    "card4x3": "/images/recipes/braised-red-cabbage-4x3.avif",
+    "card4x3Webp": "/images/recipes/braised-red-cabbage-4x3.webp",
+    "square1x1": "/images/recipes/braised-red-cabbage-1x1.webp",
+    "ogCard": "/images/og/braised-red-cabbage.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Braised Red Cabbage with Apple plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/braised-red-cabbage",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

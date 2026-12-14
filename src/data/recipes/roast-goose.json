@@ -1,0 +1,296 @@
+{
+  "id": "015",
+  "slug": "roast-goose",
+  "status": "published",
+  "titleEn": "Roast Goose with Sage & Onion Stuffing",
+  "titleRegional": "Michaelmas & Dickensian Festive London · Michaelmas / Dickensian",
+  "pronunciationEn": "[rohst gooss with sayj STUF-ing]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Traditional Michaelmas and Victorian Christmas centrepiece before turkey arrived, celebrated for rendering jars of golden goose fat.",
+  "spoSummary": "Pricked whole goose roasts at 220 °C then drops to 180 °C over a roasting rack draining jars of golden goose fat, continuing until all four calibrated thermometer points (breast, deep thigh, innermost wing, and sage-onion stuffing centre) confirm 74 °C (165 °F) prior to a mandatory 30-minute foil rest.",
+  "headnote": "Before American turkey swept late-Victorian festive menus, roast Michaelmas and Christmas goose reigned across Dickensian dining tables—prized as much for dark duck-like richness as the shimmering lake of clear golden goose fat drained throughout winter. Because dense waterfowl carries a deep layer of insulating subcutaneous fat, shallow skewer pricks through skin alone (never piercing meat muscle) allow hot oven fat to escape freely onto crisp Sunday roasties beneath a rack while keeping breast dark and juicy. Under strict food-safety hygiene, stuffing fills only the neck cavity and resting begins strictly after digital thermometer checks prove breast, deep thigh, wing joint away from bone, and stuffing core ALL reach at least 74 °C (165 °F). A quiet 30-minute tented rest ensures glossy slices beside port-deglazed tin gravy.",
+  "course": "toad-in-the-hole-bakes-and-pies",
+  "legacyCollection": "roasts",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "Michaelmas & Dickensian Festive London",
+  "era": "Michaelmas / Dickensian",
+  "difficulty": "Involved",
+  "dietaryTags": [
+    "Festive",
+    "Four-Point Probe",
+    "UK FSA Verified"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 30,
+    "cookMinutes": 160,
+    "passiveMinutes": 30,
+    "restSummary": "Mandatory 30-minute loose-foil resting period ONLY AFTER all four core probe checks (breast, innermost thigh, wing, and stuffing centre) hit 74°C (165°F).",
+    "totalMinutes": 220
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 220,
+      "fanCelsius": 200,
+      "fahrenheit": 425,
+      "gasMark": "Gas 7",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    },
+    {
+      "label": "UK FSA Four-Point Poultry & Stuffing Target",
+      "celsius": 74,
+      "fahrenheit": 165,
+      "note": "Verify thickest breast, innermost thigh, wing away from bone, and stuffing centre all hit 74 °C (165 °F) BEFORE 30-min rest."
+    }
+  ],
+  "yield": {
+    "baseServings": 6,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 4.5,
+          "metricUnit": "kg",
+          "usQty": 10,
+          "usUnit": "lb",
+          "item": "Oven-ready goose",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Orange",
+          "prepNote": "halved",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "pieces",
+          "usQty": 3,
+          "usUnit": "pieces",
+          "item": "Bay leaves",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "ml",
+          "usQty": 1.25,
+          "usUnit": "cups",
+          "item": "Chicken stock and a splash of port for the gravy",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Plain flour for the gravy",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Tbsp",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Stuffing",
+      "items": [
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Onions sweated in butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 1.5,
+          "usUnit": "cups",
+          "item": "Breadcrumbs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Chopped sage",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Egg",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "Sausagemeat",
+          "prepNote": "",
+          "pantryKey": "cumberland-pgi-coil",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Shallow Skin Prick & Neck Stuffing",
+      "instruction": "Preheat oven to 220 °C / 425 °F (fan 200 °C, gas 7). Prick goose skin diagonally across breast and legs without piercing muscle, season boldly, pack sage-onion-rusk stuffing inside neck cavity only, and place halved orange and bay inside body.",
+      "timerMinutes": 15,
+      "sensoryCue": "Hundreds of neat skin pin-holes expose fat layer cleanly without drawing dark meat juices."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Two-Clock Rack Render & Fat Basting",
+      "instruction": "Set goose breast-up on heavy trivet rack inside deep roasting tin; blast 30 minutes at 220 °C, drop to 180 °C / 350 °F (fan 160 °C, gas 4) and roast ~130 min more, ladling off liquid golden fat every 40 min into glass jars.",
+      "timerMinutes": 160,
+      "sensoryCue": "Skin crisps mahogany glass as clear golden roasting fat flows freely."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Four-Point 74°C Probe & 30-Min Rest",
+      "instruction": "Before resting, verify with a clean food thermometer that thickest breast, innermost thigh, wing joint away from bone, and centre of stuffing ALL reach at least 74 °C (165 °F). Once confirmed, rest goose loosely under foil 30 full minutes while whisking flour, stock, and port into pan gravy.",
+      "timerMinutes": 30,
+      "sensoryCue": "All four thermometer probes clear >=74 °C; juicy dark carving juices relax smoothly."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Goose fills kitchen with smoking oven oil fumes",
+      "rootCause": "Dumped rendered fat accumulated unchecked across flat sheet pan instead of rack.",
+      "immediateFix": "Always elevate bird cleanly atop heavy trivet rack and carefully siphon golden fat every 40 min."
+    },
+    {
+      "symptom": "Stuffing centre drags safely below 74 °C after breast peaks",
+      "rootCause": "Stuffing crammed tightly inside closed main body cavity.",
+      "immediateFix": "Pack neck crop loosely only, or bake leftover sausage-sage stuffing cleanly solo inside side buttered dish."
+    },
+    {
+      "symptom": "Skin feels rubbery soft on underside legs",
+      "rootCause": "Set straight inside pooled liquid fat rather than raised wire grill rack.",
+      "immediateFix": "Prop bird safely on crossed root veg or metal rack so dry circulating air browns full perimeter."
+    }
+  ],
+  "chefTips": [
+    "Chilled strained goose fat seals cleanly for months—nothing rivals it for roaring crispy Christmas roasties.",
+    "Sharp Bramley apple sauce or spiced braised red cabbage offsets rich waterfowl flavour better than mild cranberry."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": true,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Before beginning the mandatory 30-minute foil rest, check four separate points with a clean food thermometer: thickest breast, innermost thigh, innermost wing away from bone, and stuffing centre—each must hit >= 74 °C (165 °F).",
+    "storageAndReheatRule": "Strip carved leftover meat cleanly within 90 minutes, refrigerate <= 4 °C up to 3 days, and reheat piping >= 75 °C."
+  },
+  "butcherSpecKey": "lincolnshire-sage-bangers",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Skin Pricking (Never Meat) & Stuffing",
+      "tempC": 220,
+      "tempF": 425,
+      "textureCue": "Shallow skewer pricks release subcutaneous fat through rack slots without bleeding breast muscle.",
+      "imageAvif": "/images/process/roast-goose-s1.avif",
+      "imageWebp": "/images/process/roast-goose-s1.webp",
+      "alt": "Roast Goose with Sage & Onion Stuffing Stage 1 (Skin Pricking (Never Meat) & Stuffing): Shallow skewer pricks release subcutaneous fat through rack slots without bleeding breast muscle."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Four-Point 74°C Core Probe Verification",
+      "tempC": 74,
+      "tempF": 165,
+      "textureCue": "Breast, deep thigh, wing joint away from bone, and sage-onion stuffing centre must ALL probe at least 74°C.",
+      "imageAvif": "/images/process/roast-goose-s2.avif",
+      "imageWebp": "/images/process/roast-goose-s2.webp",
+      "alt": "Roast Goose with Sage & Onion Stuffing Stage 2 (Four-Point 74°C Core Probe Verification): Breast, deep thigh, wing joint away from bone, and sage-onion stuffing centre must ALL probe at least 74°C."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "30-Min Foil Rest & Port-Tin Reduction",
+      "tempC": 68,
+      "tempF": 154,
+      "textureCue": "Rest bird 30 full minutes while strained golden goose fat coats Sunday roasties and port gravy reduces.",
+      "imageAvif": "/images/process/roast-goose-s3.avif",
+      "imageWebp": "/images/process/roast-goose-s3.webp",
+      "alt": "Roast Goose with Sage & Onion Stuffing Stage 3 (30-Min Foil Rest & Port-Tin Reduction): Rest bird 30 full minutes while strained golden goose fat coats Sunday roasties and port gravy reduces."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "roast-potatoes",
+    "braised-red-cabbage",
+    "honey-roast-roots"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Order whole pasture-raised frozen/fresh heritage Embden goose or substitute two free-range whole Peking ducks scaled accordingly.",
+    "structuralBreakers": "Never stuff main interior cavity tightly with wet sausage stuffing—core lags dangerously behind outer breast temp."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/roast-goose-16x9.avif",
+    "hero16x9Webp": "/images/recipes/roast-goose-16x9.webp",
+    "card4x3": "/images/recipes/roast-goose-4x3.avif",
+    "card4x3Webp": "/images/recipes/roast-goose-4x3.webp",
+    "square1x1": "/images/recipes/roast-goose-1x1.webp",
+    "ogCard": "/images/og/roast-goose.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Roast Goose with Sage & Onion Stuffing plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/roast-goose",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

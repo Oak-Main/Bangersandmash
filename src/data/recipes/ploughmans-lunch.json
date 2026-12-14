@@ -1,0 +1,243 @@
+{
+  "id": "032",
+  "slug": "ploughmans-lunch",
+  "status": "published",
+  "titleEn": "The Ploughman’s Lunch",
+  "titleRegional": "British Beer Gardens & Cheese Boards · Mid-century pub board",
+  "pronunciationEn": "[PLOW-muhnz lunch]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Popularised by post-war Milk Marketing Boards reviving traditional English farm-hand rations of crusty loaf, farmhouse cheese, and pickled onions.",
+  "spoSummary": "A genuine British Ploughman’s Lunch tempers clothbound farmhouse Cheddar or Stilton out of the fridge for 45 minutes so complex milk fats bloom fragrant before wedging beside crusty granary bread, salted butter, pickled onions, sweet-tangy chutney, crisp apple, and peppery watercress.",
+  "headnote": "Revived across mid-century English country beer gardens by the Milk Marketing Board to showcase Britain’s extraordinary clothbound cheesemakers, the Ploughman’s Lunch demands zero cooking and absolute ingredient discipline. Serving farmhouse cheddar cold straight out of a 4 °C refrigerator locks sweet fruity lactones inside hard brittle fat crystals, rendering aged dairy muted and chalky; pulling the wedge out for a mandatory 45-minute ambient rest transforms mouthfeel into nutty crystalline cream. Pair thick carved slab wedges (never neat little cocktail cubes) alongside dense crusty white or malted granary bread, rich pasture-salted butter, sharp crunchy malt-pickled onions, fruity Branston-style vegetable pickle, crisp English eating apple quarters, and a tangle of chalk-stream watercress. Abroad, seek Somerset Keen’s/Montgomery cheddar or Vermont clothbound.",
+  "course": "pub-sides-peas-and-pickles",
+  "legacyCollection": "pub",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "British Beer Gardens & Cheese Boards",
+  "era": "Mid-century pub board",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "No-Cook",
+    "Vegetarian",
+    "Pub-Classic"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Celery",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 0,
+    "passiveMinutes": 45,
+    "restSummary": "45-minute ambient tempering so clothbound mature Cheddar releases waxy nutty fats rather than chilling dull.",
+    "totalMinutes": 55
+  },
+  "temperatures": [
+    {
+      "label": "Chilled Prep & Serving Temperature",
+      "celsius": 4,
+      "fahrenheit": 39,
+      "note": "Hold raw shellfish/dairy cold at <= 4 °C until service; temper aged cheeses to 18 °C (65 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.5,
+          "usUnit": "oz",
+          "item": "Mature farmhouse cheddar (or half cheddar",
+          "prepNote": "half Stilton)",
+          "pantryKey": "glamorgan-caerphilly-expat",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "slices",
+          "usQty": 2,
+          "usUnit": "slices",
+          "item": "Crusty white or granary bread",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Salted butter",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Pickled onions",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 48,
+          "metricUnit": "g",
+          "usQty": 4,
+          "usUnit": "tbsp",
+          "item": "Branston-style chutney",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Crisp apple",
+          "prepNote": "quartered",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 25,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "oz",
+          "item": "Watercress",
+          "prepNote": "Generous handful",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Celery sticks",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Boiled eggs (optional)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Ale or cider",
+          "prepNote": "mandatory",
+          "pantryKey": "malty-english-ale",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "45-Min Cheese Ambient Temper",
+      "instruction": "Unwrap mature clothbound cheddar (or half-aged cheddar, half Blue Stilton) cleanly from wax paper 45 minutes before serving so core fat warms slowly to 18 °C (65 °F).",
+      "timerMinutes": 45,
+      "sensoryCue": "Cheese exterior turns subtly supple with glossy crystalline tyrosine speckles visible."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Thick Wedge & Crusty Bread Trim",
+      "instruction": "Slice hearty rustic wedges off the block (never tiny uniform cubes) alongside thick rustic slices of malted granary or white bloomer spread evenly with softened salted butter.",
+      "timerMinutes": 5,
+      "sensoryCue": "Thick-hewn farmhouse slices hold butter layers visibly."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Pickle, Chutney & Apple Board Assembly",
+      "instruction": "Set drained malt-pickled onions, spoonfuls of dark spiced vegetable chutney, crisp quartered orchard apple, celery rib, soft-boiled egg if desired, and rinsed peppery watercress onto oak boards; pair with cellar-cool bitter ale or scrumpy cider.",
+      "timerMinutes": 5,
+      "sensoryCue": "Sharp vinegar pickles cut rich creamy dairy across varied crunchy textures."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Aged cheddar cracks crumbly and tastes muted dry",
+      "rootCause": "Served fridge-cold straight out of vegetable drawer at 4 °C.",
+      "immediateFix": "Leave board loosely covered in warm pantry 30 minutes until dairy fats turn aromatic pliable."
+    },
+    {
+      "symptom": "Vinegar onion juice bleeds soggy across bread heels",
+      "rootCause": "Heaped un-drained pickled onions straight onto buttered slice.",
+      "immediateFix": "Drain crisp onions over strainer or place in small porcelain dipping pot beside chutney."
+    },
+    {
+      "symptom": "Salty cheese overwhelms mild bread and pale lettuce",
+      "rootCause": "Paired extra-salty block cheddar with bland watery iceberg instead of bitter watercress.",
+      "immediateFix": "Add sharp fresh apple wedges and crisp peppery chalk-stream watercress cleanly per plate."
+    }
+  ],
+  "chefTips": [
+    "Traditional English pub etiquette slices bite-size cheddar straight onto buttered bread topped with chutney per mouthful.",
+    "Add a dollop of crunchy homemade yellow piccalilli alongside coarse pork pie for a fuller Ploughman’s grazing board."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "glamorgan-caerphilly-expat",
+  "pairedRecipeSlugs": [
+    "piccalilli",
+    "pork-pie",
+    "welsh-rarebit"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose 12-to-18 month clothbound English, Irish, or Vermont aged white cheddar paired with Stilton and sharp Branston-style chutney.",
+    "structuralBreakers": "Never assemble with vacuum-sealed rubbery yellow sandwich blocks or limp soft supermarket hamburger buns."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/ploughmans-lunch-16x9.avif",
+    "hero16x9Webp": "/images/recipes/ploughmans-lunch-16x9.webp",
+    "card4x3": "/images/recipes/ploughmans-lunch-4x3.avif",
+    "card4x3Webp": "/images/recipes/ploughmans-lunch-4x3.webp",
+    "square1x1": "/images/recipes/ploughmans-lunch-1x1.webp",
+    "ogCard": "/images/og/ploughmans-lunch.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "The Ploughman’s Lunch plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/ploughmans-lunch",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

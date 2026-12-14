@@ -1,0 +1,251 @@
+{
+  "id": "086",
+  "slug": "treacle-tart",
+  "status": "published",
+  "titleEn": "Treacle Tart",
+  "titleRegional": "Victorian Sugar-Refinery Tea Table · Victorian",
+  "pronunciationEn": "[TREE-kuhl taht]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Born alongside Abram Lyle’s 1883 canned Golden Syrup refinery in East London—fresh white breadcrumbs soaking sticky amber cane syrup and zested lemon.",
+  "spoSummary": "Victorian Treacle Tart chills sweet egg-yolk shortcrust pastry 30 minutes inside a 23 cm fluted tin, blind-bakes crisp at 190 °C before lowering oven to 180 °C, folds warm runny Lyle’s Golden Syrup briskly into fine fresh white breadcrumbs, lemon zest, fresh lemon juice, and beaten egg baked 30 minutes set golden beside a 10-minute warm settle.",
+  "headnote": "Born cleanly beside Abram Lyle’s 1883 East London sugar refinery pouring amber liquid cane syrup off refinery tins, classic English Treacle Tart captures golden crunch-and-chew magic purely through fresh breadcrumb hydration and sharp bright citrus acidity—despite its Victorian name calling it \"treacle\". Thick black bitter molasses treacle turns fiercely harsh acrid inside baked pie shells; ONLY pure floral amber Golden Syrup gently warmed loose enough to stir smoothly through fresh soft crustless white crumbs, bright grated zest, generous fresh lemon juice, and one binding egg delivers sparkling tart sweetness contrasting rich buttery blind-baked shortcrust pastry chilled full 30 minutes cleanly. Baking steadily 25–30 minutes at 180 °C and cooling patiently 10 brief minutes prevents boiling cane sugar burns while pairing wonderfully beneath cold thick pouring cream.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "desserts",
+  "region": "west-country-and-gloucester",
+  "countyOrigin": "Victorian Sugar-Refinery Tea Table (Lyle’s Golden Syrup)",
+  "era": "Victorian",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Vegetarian",
+    "Victorian-Icon"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 25,
+    "cookMinutes": 40,
+    "passiveMinutes": 40,
+    "restSummary": "30-minute pastry chill before blind baking + 10-minute warm settle so filling cuts firm beside cold double cream.",
+    "totalMinutes": 105
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 190,
+      "fanCelsius": 170,
+      "fahrenheit": 375,
+      "gasMark": "Gas 5",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 8,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Shortcrust",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 1.5,
+          "usUnit": "cups",
+          "item": "Plain flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "Cold butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Icing sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Egg yolk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Cold water",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Filling",
+      "items": [
+        {
+          "metricQty": 450,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "lb",
+          "item": "Golden syrup",
+          "prepNote": "",
+          "pantryKey": "golden-syrup-treacle",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Fresh white breadcrumbs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Lemon",
+          "prepNote": "Finely grated zest and fresh juice",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Egg",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Double cream or custard",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "30-Min Tart Shell Chill & Blind-Bake",
+      "instruction": "Rub cold butter crisp cleanly into plain flour and fine icing sugar, bind smoothly with egg yolk and cold water drop, press gently up fluted 23 cm tart tin walls cleanly and chill firm 30 minutes. Preheat oven 190 °C / 375 °F (fan 170 °C, gas 5), blind-bake weighted cleanly 12 min, remove parchment baking beans and crispen 5 min bare pale. Lower oven gently to 180 °C / 350 °F (fan 160 °C, gas 4).",
+      "timerMinutes": 50,
+      "sensoryCue": "Crisp evenly golden biscuit shell seals completely dry without shrunk sides."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Warm Golden Syrup, Fresh Crumbs & Lemon Balance",
+      "instruction": "Warm thick amber Lyle’s Golden Syrup gently inside clean pan barely fluid runny (never boiling scorching!); remove cleanly off heat folding fresh soft crustless white loaf crumbs evenly alongside bright grated lemon zest, generous lemon juice squeeze, and beaten whole egg.",
+      "timerMinutes": 8,
+      "sensoryCue": "Warm glowing amber lemon-perfumed crumb paste holds soft velvety flow."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "28-Min Lattice Bake & 10-Min Cool Set",
+      "instruction": "Pour bright citrus crumb syrup cleanly inside warm blind-baked pastry case (criss-crossing spare thin rolled pastry trim lattice over crown if desired!). Bake steady 25–30 minutes until deeply golden bubbling gently softly set across centre. Rest calmly 10 minutes on cooling wire cutting tidy warm slices next to icy cold double cream or thick clotted cream.",
+      "timerMinutes": 40,
+      "sensoryCue": "Glistening glassy lemon-amber caramel slice slices firm softly inside shattering biscuit pastry."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Rock-solid glassy jawbreaker brick impossible to saw cleanly",
+      "rootCause": "Baked violently long 50 minutes boiling sugar into hard toffee candy or used dry dusty breadcrumbs.",
+      "immediateFix": "Always bind strictly fresh soft crustless white bread crumbs pulling softly out at 25–30 min while faint middle shimmer stays tender."
+    },
+    {
+      "symptom": "Sickly cloying plain tooth-aching sweetness lacking brightness",
+      "rootCause": "Skimped tart lemon juice squeeze + grated lemon peel.",
+      "immediateFix": "Always squeeze whole bright acidic lemon juice alongside zest straight into golden syrup cutting sugar sharply clean."
+    },
+    {
+      "symptom": "Gooey syrup leaks bubbling underneath bottom shortcrust crust",
+      "rootCause": "Cut pastry case slightly punctured or skipped blind-bake seal entirely.",
+      "immediateFix": "Always blind-bake weighted neatly and patch any crack quickly with tiny beaten egg white glaze."
+    }
+  ],
+  "chefTips": [
+    "Warming cold metal spoon lightly in boiling kettle water makes scooping thick golden syrup cleanly out of iconic green-and-gold tins effortless.",
+    "Adding 15 g crushed fresh root ginger or oat-crumb swap subtly twists Victorian tart crisp."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "sticky-toffee-pudding",
+    "bakewell-tart",
+    "egg-custard-tart"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Order genuine green-tin UK Lyle’s Golden Syrup (inverted pure cane refiner’s syrup), fresh crustless soft Pullman white loaf crumbs, unwaxed fresh lemons, and 82% European butter pastry.",
+    "structuralBreakers": "Never attempt British Treacle Tart using American corn-syrup dark Karo or black bitter baking molasses/treacle."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/treacle-tart-16x9.avif",
+    "hero16x9Webp": "/images/recipes/treacle-tart-16x9.webp",
+    "card4x3": "/images/recipes/treacle-tart-4x3.avif",
+    "card4x3Webp": "/images/recipes/treacle-tart-4x3.webp",
+    "square1x1": "/images/recipes/treacle-tart-1x1.webp",
+    "ogCard": "/images/og/treacle-tart.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Treacle Tart plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/treacle-tart",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

@@ -1,0 +1,189 @@
+{
+  "id": "091",
+  "slug": "summer-pudding",
+  "status": "published",
+  "titleEn": "Summer Pudding",
+  "titleRegional": "19th-Century Victorian \"Hydropathic Pudding\" · Victorian spa pudding",
+  "pronunciationEn": "[SUM-uh PUD-ing]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Originally conceived for Victorian spa guests avoiding heavy suet pastry—day-old white bread compressed overnight in warm redcurrant-raspberry juice.",
+  "spoSummary": "No-Bake English Summer Pudding simmers crisp mixed raspberries, redcurrants, blackcurrants, and blackberries gently 5 minutes with caster sugar until tart ruby juices flood free, tightly lines a 1-litre pudding basin with trimmed day-old white bread overlapping gaps seamlessly, fills berries leaving reserved red sauce aside, weights down evenly under a plate across a mandatory 8-hour overnight chill.",
+  "headnote": "Invented inside nineteenth-century Victorian spa towns as a refreshing lighter \"hydropathic pudding\" avoiding rich hot suet pastries completely, jewel-like Summer Pudding elevates crisp English hedgerow berries into dramatic sliceable architecture purely through osmosis and cold weight compression. Combining tart sharply acidic blackcurrants and redcurrants directly against delicate fragrant summer raspberries yields brilliant crimson pectin juice across barely 5 brief minutes of gentle sugar simmering—never mash delicate berries into cloudy baby jam. Cutting day-old firm white bread cleanly crust-free allows snug patchwork tiling across a cling-lined 1-litre pudding basin leaving ZERO bare openings so strained garnet fruit juices soak evenly clear through every pale wall across an unbroken 8-hour weighted overnight chill prior to turning out beside heavy clotted cream.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "desserts",
+  "region": "west-country-and-gloucester",
+  "countyOrigin": "19th-Century Victorian \"Hydropathic Pudding\"",
+  "era": "Victorian spa pudding",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Vegan Option",
+    "Make-Ahead"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy"
+  ],
+  "timings": {
+    "prepMinutes": 25,
+    "cookMinutes": 10,
+    "passiveMinutes": 480,
+    "restSummary": "Overnight 8-hour weighted refrigerator pressing fusing berry-soaked white bread into a ruby dome.",
+    "totalMinutes": 515
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 6,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 800,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "lb",
+          "item": "Mixed summer berries (raspberries",
+          "prepNote": "redcurrants, blackcurrants, blackberries)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Caster sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Water",
+          "prepNote": "Splash",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 9,
+          "metricUnit": "slices",
+          "usQty": 9,
+          "usUnit": "slices",
+          "item": "Day-old white bread",
+          "prepNote": "crusts removed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Clotted cream",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "5-Min Tart Berry Burst & Cool Set",
+      "instruction": "Pick clean mixed summer berries into heavy wide saucepan alongside caster sugar and tiny splash water. Warm gently stirring softly just 4–5 minutes until berry skins split cleanly releasing bright translucent garnet crimson juice while keeping fruit shapes delightfully plump whole; pull off heat cooling 10 minutes retaining cupful cold juice separately.",
+      "timerMinutes": 15,
+      "sensoryCue": "Jewel ruby syrup pools abundantly round plump half-whole blackberries and redcurrants."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Gapless Day-Old Bread Basin Patchwork",
+      "instruction": "Line clean 1-litre deep round pudding basin smoothly inside overlapping clingfilm extending wide over rim. Slice crusts cleanly off firm day-old white Pullman bread; punch round bottom circle sealing basin floor neatly, then tightly shingle upright tapered wall staves overlapping snugly leaving ZERO stray holes anywhere before tipping slightly warm fruits and two-thirds ruby syrup evenly within.",
+      "timerMinutes": 15,
+      "sensoryCue": "Snug un-broken white bread armour catches ruby moisture evenly everywhere without bleeding weak."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Top Bread Seal, Heavy Tin Weight & 8-Hr Overnight Chill",
+      "instruction": "Seal flat trimmed bread discs snugly over fruit surface closing parcel neatly inside overhanging clingfilm wraps; set clean saucer fitting strictly WITHIN top basin rim topped firmly under heavy 1 kg kitchen food tin pressing evenly across 8-hour overnight cold chill. Invert cleanly onto rimmed platter brushing pale untouched pockets crimson with reserved ruby sauce alongside cold clotted cream.",
+      "timerMinutes": 485,
+      "sensoryCue": "Glossy garnet dome stands tall architectural slicing sharp crimson ruby wedges seamlessly."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Unsightly bare chalky pale white dry streaks blotching turned-out dome",
+      "rootCause": "Didn’t save cupful spare ruby berry syrup to touch up dry seam patches upon inverting.",
+      "immediateFix": "Always hold 150 ml clean crimson juice aside in chill pitcher carefully brushing bare spots bright scarlet cleanly at plating."
+    },
+    {
+      "symptom": "Collapsed flat sloppy watery crimson puddle falling cleanly apart",
+      "rootCause": "Picked soft fluffy fresh-baked ultra-spongy bread or skipped weighty plate compression over full overnight chill.",
+      "immediateFix": "Pick sturdy slightly stale day-old medium white sliced bread cleanly weighted straight down 8 full hours."
+    },
+    {
+      "symptom": "Sickly flat sweet strawberry paste lacking vibrant acidity",
+      "rootCause": "Built solely round mild soft garden strawberries forgetting sharp currant bite.",
+      "immediateFix": "Include sharp tart currants, blackberries, raspberries, or sharp squeeze red lemon juice tightening flavour crisp."
+    }
+  ],
+  "chefTips": [
+    "Always line the pudding basin thinly inside overlapping clingfilm strips—inverting delicate soaked domes cleanly next morning becomes completely foolproof.",
+    "Sharp blackcurrants contribute unmistakable rich jammy purple intensity if fortunate enough to spot fresh summer punnets."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "eton-mess",
+    "trifle",
+    "victoria-sponge"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Combine fresh raspberries, blackberries, blueberries, and sharp tart redcurrants/cranberries alongside firm sliced Pullman white bread (stale 24h) and rich cream.",
+    "structuralBreakers": "Never attempt constructing structural dome with soft sugary brioche, gluten-free crumbly toast, or watery ultra-sweet syrup strawberries alone."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/summer-pudding-16x9.avif",
+    "hero16x9Webp": "/images/recipes/summer-pudding-16x9.webp",
+    "card4x3": "/images/recipes/summer-pudding-4x3.avif",
+    "card4x3Webp": "/images/recipes/summer-pudding-4x3.webp",
+    "square1x1": "/images/recipes/summer-pudding-1x1.webp",
+    "ogCard": "/images/og/summer-pudding.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Summer Pudding plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/summer-pudding",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

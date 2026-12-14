@@ -1,0 +1,218 @@
+{
+  "id": "056",
+  "slug": "prawn-cocktail",
+  "status": "published",
+  "titleEn": "The Prawn Cocktail",
+  "titleRegional": "1960s British Steakhouse & Berni Inn Era · 1960s–80s icon",
+  "pronunciationEn": "[prawn KOK-tayl]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Popularised across 1960s British pubs and Berni Inns, pairing crisp shredded iceberg and cold north Atlantic prawns under brandy-spiked Marie Rose.",
+  "spoSummary": "Retro British Prawn Cocktail drains cooked peeled cold-water North Atlantic prawns thoroughly atop paper for 5 minutes so icy water never dilutes creamy brandy-laced Marie Rose sauce poured neatly over crisp finely shredded iceberg lettuce inside chilled coupes dusted lightly with cayenne.",
+  "headnote": "Dominating 1960s–80s Berni Inn steakhouses and nostalgic Christmas Eve sideboards across Britain, classic Prawn Cocktail tastes clean and crisp ONLY when watery frozen prawn drainage fails to ruin delicate pink Marie Rose emulsion. Thawed cold-water North Atlantic prawns drip clear brackish ice moisture silently unless patted gently dry across crisp triple kitchen paper and rested 5 calm minutes before touching thick glossy mayonnaise-ketchup cream. Whisking subtle splashes of aged Worcestershire sauce, bright fresh lemon juice, and optionally a whisper of smooth Cognac/brandy sharply cuts rich mayo without turning sickly sugary red, while feather-shredding cold crisp iceberg lettuce fills chilled glass coupes with loud juicy crunch topped off cleanly under hanging pink whole rim prawns and buttered brown granary triangles.",
+  "course": "pub-sides-peas-and-pickles",
+  "legacyCollection": "soups",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "1960s British Steakhouse & Berni Inn Era",
+  "era": "1960s–80s icon",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "No-Cook",
+    "20-Minute",
+    "Pescatarian"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Fish",
+    "Crustaceans",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 0,
+    "passiveMinutes": 5,
+    "restSummary": "5-minute chilled paper-towel prawn drain so watery ice melt never dilutes Marie Rose sauce.",
+    "totalMinutes": 20
+  },
+  "temperatures": [
+    {
+      "label": "Chilled Prep & Serving Temperature",
+      "celsius": 4,
+      "fahrenheit": 39,
+      "note": "Hold raw shellfish/dairy cold at <= 4 °C until service; temper aged cheeses to 18 °C (65 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.5,
+          "usUnit": "oz",
+          "item": "Cooked peeled prawns",
+          "prepNote": "well drained",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 0.5,
+          "metricUnit": "whole",
+          "usQty": 0.5,
+          "usUnit": "whole",
+          "item": "Crisp lettuce",
+          "prepNote": "finely shredded",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "tsp",
+          "item": "Cayenne",
+          "prepNote": "Pinch",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "slices",
+          "usQty": 2,
+          "usUnit": "slices",
+          "item": "Buttered brown bread triangles",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "Marie Rose",
+      "items": [
+        {
+          "metricQty": 75,
+          "metricUnit": "ml",
+          "usQty": 5,
+          "usUnit": "tbsp",
+          "item": "Mayonnaise",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Ketchup",
+          "prepNote": "dash of Worcestershire sauce, squeeze of lemon",
+          "pantryKey": "worcestershire-mushroom",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Brandy (optional)",
+          "prepNote": "Splash",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "5-Min Thorough Prawn Drain & Paper Dry",
+      "instruction": "Thaw cooked cold-water North Atlantic prawns cleanly overnight if frozen, drain firmly over sieve, spread cleanly over dry paper towels and rest 5 full minutes patting gently dry until zero wet pools shine.",
+      "timerMinutes": 5,
+      "sensoryCue": "Plump sweet rosy-coral tiny prawns feel cool matte dry rather than slick."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Brandy Marie Rose & Iceberg Shred",
+      "instruction": "Whisk firm quality mayonnaise cleanly with tomato ketchup, distinct Worcestershire shakes, fresh crisp lemon juice, and optional splash brandy until dusky peach-coral; fold dried prawns gently through sauce conserving 4 whole head-on prawns for coupe rims. Shred crisp inner iceberg lettuce fine cleanly.",
+      "timerMinutes": 6,
+      "sensoryCue": "Velvety rosy-blush cream clings thickly around every curved prawn curl without running wet."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Coupe Layer, Cayenne Dust & Bread Triangles",
+      "instruction": "Mound icy crunchy shredded lettuce lightly inside four chilled stemmed cocktail glasses, spoon sauced prawns neatly atop, dust pinpoint crimson cayenne cleanly, hook whole rim prawns gracefully on edge, and rush straight to table beside crustless buttered brown bread triangles.",
+      "timerMinutes": 4,
+      "sensoryCue": "Crisp pale green crunch balances smooth chilly spiced shellfish contrast cleanly."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Watery pinkish liquid puddles murky in bottom of glass",
+      "rootCause": "Dumped wet thawed supermarket bag prawns directly into mayonnaise skipping 5-min dry pat.",
+      "immediateFix": "Always squeeze or gently blot cold-water prawns crisp dry through triple towel layers before folding sauce."
+    },
+    {
+      "symptom": "Cloying heavy sweet Thousand Island fast-food flavour",
+      "rootCause": "Heavy commercial bottled ketchup overwhelmed sharp lemon juice and tangy Worcestershire.",
+      "immediateFix": "Keep mayo 2.5 : ketchup 1 ratio lifting briskly with sharp Worcestershire + bright lemon zest/juice."
+    },
+    {
+      "symptom": "Limp soft dark salad base",
+      "rootCause": "Shredded floppy butterhead or dressed iceberg early warming under kitchen lamps.",
+      "immediateFix": "Use ice-cold dense crunchy iceberg heart sliced cleanly mere moments pre-service."
+    }
+  ],
+  "chefTips": [
+    "Small sweet cold-water Greenland/North Atlantic shell prawns yield exponentially richer sweetness than huge chunky bland warm-water king prawns.",
+    "Cut ultra-thin crustless triangles of brown granary Hovis bread spread generously with cold salted butter."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Keep fresh fish/shellfish chilled <= 4 °C prior to cooking or shucking; serve dressed shellfish immediately over ice and verify cooked reheated fish reaches >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "dressed-crab",
+    "potted-shrimps",
+    "scampi-chips"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose sweet wild cold-water pink salad shrimp (Oregon coast or Maine/Greenland cold-water peeled) paired cleanly with full-fat egg yolk mayo.",
+    "structuralBreakers": "Never mix artificial sweet bottled seafood cocktail ketchup sauce alone without smooth egg mayonnaise."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/prawn-cocktail-16x9.avif",
+    "hero16x9Webp": "/images/recipes/prawn-cocktail-16x9.webp",
+    "card4x3": "/images/recipes/prawn-cocktail-4x3.avif",
+    "card4x3Webp": "/images/recipes/prawn-cocktail-4x3.webp",
+    "square1x1": "/images/recipes/prawn-cocktail-1x1.webp",
+    "ogCard": "/images/og/prawn-cocktail.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "The Prawn Cocktail plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/prawn-cocktail",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

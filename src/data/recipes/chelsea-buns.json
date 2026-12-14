@@ -1,0 +1,271 @@
+{
+  "id": "072",
+  "slug": "chelsea-buns",
+  "status": "published",
+  "titleEn": "Chelsea Buns",
+  "titleRegional": "Old Chelsea Bun House, Pimlico · Georgian",
+  "pronunciationEn": "[CHEL-see bunz]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Made famous by the Hand family’s Pimlico Bun House on Good Friday, drawing crowds including George III for spiced currant spirals.",
+  "spoSummary": "London Chelsea Buns knead rich milk-egg strong flour dough smooth for 8 minutes, ferment warmly across a full 60-minute first rise before rolling thinly beneath butter, soft brown sugar, mixed dried fruit, and warm mixed spice, slicing 9 spirals packed tightly for a 30-minute second rise, baking golden at 190 °C, and brushing warm sugar-milk glaze.",
+  "headnote": "Sold famously at the Old Chelsea Bun House along Pimlico Road to queues including King George III every Good Friday morning, historic spiced Chelsea Buns combine rich brioche-like yeast crumb with intensely gooey brown-sugar fruit swirls. Unlike dry iced cinnamon swirls, authentic English Chelsea Buns rely strictly on two structured yeast rises—a full 60-minute bulk warm rise building lacy tender gluten structure, followed cleanly by packing tight spiral slices snugly inside a lined square baking tin for a crucial 30-minute second rise so buns grow tall kissing-shoulder sides preserving pillowy soft edges all around. Baking 20 minutes at 190 °C (375 °F) before painting steaming sugar-milk glaze straight onto hot top crusts builds iconic sticky shiny fingertips meant for tearing warm.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "baking",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "Old Chelsea Bun House, Pimlico (18th Century)",
+  "era": "Georgian",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Vegetarian",
+    "Yeasted-Bake"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 30,
+    "cookMinutes": 20,
+    "passiveMinutes": 90,
+    "restSummary": "60-minute first yeast dough rise + 30-minute swirled-bun tin prove prior to baking and brushing hot sugar glaze.",
+    "totalMinutes": 140
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 190,
+      "fanCelsius": 170,
+      "fahrenheit": 375,
+      "gasMark": "Gas 5",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 9,
+    "unitLabel": "pieces",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Dough",
+      "items": [
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 2.5,
+          "usUnit": "cups",
+          "item": "Strong bread flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 7,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "oz",
+          "item": "Yeast",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Warm milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Egg",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 40,
+          "metricUnit": "g",
+          "usQty": 2.75,
+          "usUnit": "tbsp",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "oz",
+          "item": "Sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Filling",
+      "items": [
+        {
+          "metricQty": 75,
+          "metricUnit": "g",
+          "usQty": 2.75,
+          "usUnit": "oz",
+          "item": "Soft butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 75,
+          "metricUnit": "g",
+          "usQty": 0.5,
+          "usUnit": "cup",
+          "item": "Soft brown sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.25,
+          "usUnit": "oz",
+          "item": "Mixed dried fruit",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 8,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Mixed spice",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Glaze",
+      "items": [
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Milk and 2 tbsp caster sugar",
+          "prepNote": "warmed together",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "8-Min Knead & 60-Min First Yeast Rise",
+      "instruction": "Knead strong bread flour, fine salt, instant yeast, warmed whole milk, beaten egg, softened butter, and caster sugar thoroughly 8 minutes until elastic glass-smooth dough pulls cleanly off bowl walls; cover tightly and prove in warm spot 60 full minutes until doubled bouncy.",
+      "timerMinutes": 68,
+      "sensoryCue": "Supple silky yeast dough swells puffy soft holding gentle fingertip indent slowly."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Spice-Fruit Spiral & 30-Min Second Prove",
+      "instruction": "Knock air gently out, roll softly onto lightly floured worktop into neat 30×23 cm rectangle. Spread soft salted butter cleanly edge-to-edge scattering muscovado sugar, plump dried currants/sultanas, and mixed spice evenly across. Roll cleanly tight from long edge sealing damp edge neat, cut sharply into 9 tall even cylinders, pack spaced inside 23 cm lined square tin, cover loosely and prove 30 minutes puffy shoulder-touching.",
+      "timerMinutes": 35,
+      "sensoryCue": "Chubby swirled spiral coils puff warmly closing gaps completely inside square tin."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "190°C Golden Bake & Sticky Milk Glaze",
+      "instruction": "Bake cleanly at 190 °C / 375 °F (fan 170 °C, gas 5) for 18–20 minutes deeply mahogany golden. Meanwhile boil milk and caster sugar gently 2 min syrupy; brush steaming sugar glaze generously across scorching top buns immediately out of oven cooling 5 minutes before tearing warm.",
+      "timerMinutes": 25,
+      "sensoryCue": "Lacquered shiny glossy amber spirals release spicy dried fruit aroma cleanly."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Buns bake solid rock hard tough bready pucks",
+      "rootCause": "Omitted milk-butter enrichment or rushed first and second proves inside chilly winter kitchen.",
+      "immediateFix": "Wait faithfully until doubled after 60 min and puffed tightly side-to-side after 30 min tin prove."
+    },
+    {
+      "symptom": "Raw doughy gooey grey spiralled centre beneath burned crusts",
+      "rootCause": "Baked fiercely past 210 °C charring dark sugar crust early.",
+      "immediateFix": "Drop oven cleanly to 190 °C (fan 170 °C) tenting lightly with loose foil sheet at 14-min mark if top darkens quick."
+    },
+    {
+      "symptom": "Bottom caramel turns pitch black burnt brick inside tin",
+      "rootCause": "Tight bare baking tray lacked baking parchment bottom cushion.",
+      "immediateFix": "Always fully line base and sides of square baking tin with clean siliconised baking paper."
+    }
+  ],
+  "chefTips": [
+    "A grating of fresh sweet orange zest alongside dried currants and candied peel honours original Georgian Chelsea spice profiles.",
+    "Reheat next-morning buns briskly 20 seconds or lightly warm foil-wrapped in toaster oven rescuing soft sponge effortlessly."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "lardy-cake",
+    "crumpets-butter",
+    "scones-clotted-cream"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use high-protein bread flour, whole cultured butter, English mixed spice (or cinnamon + allspice + nutmeg + ginger), and currant-sultana fruit mix.",
+    "structuralBreakers": "Never cover warm English Chelsea buns under thick opaque American white cream-cheese icing glaze."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/chelsea-buns-16x9.avif",
+    "hero16x9Webp": "/images/recipes/chelsea-buns-16x9.webp",
+    "card4x3": "/images/recipes/chelsea-buns-4x3.avif",
+    "card4x3Webp": "/images/recipes/chelsea-buns-4x3.webp",
+    "square1x1": "/images/recipes/chelsea-buns-1x1.webp",
+    "ogCard": "/images/og/chelsea-buns.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Chelsea Buns plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/chelsea-buns",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

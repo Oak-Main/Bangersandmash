@@ -1,0 +1,319 @@
+{
+  "id": "030",
+  "slug": "bangers-and-mash",
+  "status": "published",
+  "titleEn": "Bangers & Mash with Onion Gravy",
+  "titleRegional": "English Public Houses · WWI slang, eternal dish",
+  "pronunciationEn": "[BANG-uhz uhn mash]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Coined during World War I meat rationing when high water-to-rusk sausage fillers burst loudly (\"banged\") over hot pan flames unless rendered gently.",
+  "spoSummary": "Bangers & Mash cooks unpricked coarse Cumberland or Lincolnshire sausages gently in a cool cast-iron pan to reach 75 °C (167 °F) for 30s followed by a 5-minute warm rest, pouring drippings into a patient 35-minute amber onion gravy served over riced, 4-minute steam-dried Maris Piper butter mash.",
+  "headnote": "Earned its cheeky \"bangers\" nickname during World War I meat shortages when high water-to-rusk sausage links exploded noisily over hot flame, proper Bangers & Mash defeats bursting through calm fat rendering. Starting unpricked coarse Cumberland or Lincolnshire hog-casing sausages inside barely warm cast-iron fat (155 °C / 310 °F) melts intramuscular pork fat smoothly without flashing seam steam, hitting UK FSA 75 °C (167 °F) core tenderness before a mandatory 5-minute off-heat rest frees savoury drippings straight into your 35-minute caramelised balsamic onion gravy. Meanwhile, peeling Maris Piper or King Edward potatoes in cold salted water, draining and steam-drying 4 full minutes off heat before pressing once through a ricer onto cold diced butter and warm milk ensures cloud-soft silk. Abroad, choose >=80% coarse pork-rusk bangers and Russet-Yukon blends.",
+  "course": "classic-bangers-and-regional-sausages",
+  "legacyCollection": "pub",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "English Public Houses (WWI Rusk Era)",
+  "era": "WWI slang, eternal dish",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Flagship",
+    "UK FSA Verified",
+    "Zero-Burst"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 35,
+    "passiveMinutes": 9,
+    "restSummary": "4-minute dry-steam potato window in colander + mandatory 5-minute warm sausage rest off the pan while finishing onion gravy.",
+    "totalMinutes": 59
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Sausage & Pudding Core Target",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Confirm centre core reaches 75 °C (167 °F) for 30s (or 70 °C held 2 min); start bangers slow at 155 °C (310 °F) unpricked."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "300 ml generous ladle",
+    "portionSizeUs": "1 1/4 cups ladle",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 8,
+          "metricUnit": "whole",
+          "usQty": 8,
+          "usUnit": "whole",
+          "item": "Pork sausages (Cumberland or Lincolnshire)",
+          "prepNote": "",
+          "pantryKey": "cumberland-pgi-coil",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 500,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "cups",
+          "item": "Beef stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Balsamic vinegar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "sprig",
+          "usQty": 1,
+          "usUnit": "sprig",
+          "item": "Thyme",
+          "prepNote": "Fresh sprig",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 160,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Buttered peas",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "Mash",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "kg",
+          "usQty": 2.25,
+          "usUnit": "lb",
+          "item": "Maris Piper potatoes",
+          "prepNote": "",
+          "pantryKey": "maris-piper-king-edward",
+          "scalable": true
+        },
+        {
+          "metricQty": 75,
+          "metricUnit": "g",
+          "usQty": 2.75,
+          "usUnit": "oz",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "ml",
+          "usQty": 0.5,
+          "usUnit": "cup",
+          "item": "Warm milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Onion gravy",
+      "items": [
+        {
+          "metricQty": 3,
+          "metricUnit": "whole",
+          "usQty": 3,
+          "usUnit": "whole",
+          "item": "Onions",
+          "prepNote": "thinly sliced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 40,
+          "metricUnit": "g",
+          "usQty": 2.75,
+          "usUnit": "tbsp",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "35-Min Amber Caramelised Onions",
+      "instruction": "Slice three onions thinly into even half-moons. Melt butter over low-medium heat with tsp caster sugar and generous sea salt, sweating patiently 20–25 minutes stirring periodically until deep amber mahogany jam forms. Do not rush.",
+      "timerMinutes": 25,
+      "sensoryCue": "Water steams completely off; onion sugars glow deep golden bronze smelling deeply sweet."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Cold-Pan Unpricked Bangers & Potato Boil",
+      "instruction": "Place whole unpricked sausages inside a barely warmed 30 cm cast-iron skillet with a light oil smear over medium-low flame (155 °C / 310 °F); turn gently 15–18 minutes until evenly brown and probe hits 75 °C (167 °F) for 30s. Simultaneously boil chunked Maris Pipers from cold 1.2% salted water 16–18 minutes until knife-tender.",
+      "timerMinutes": 18,
+      "sensoryCue": "Taut skins shine blister-free chestnut bronze; potatoes yield cleanly off knife tip."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "5-Min Sausage Rest, Drip Gravy & 4-Min Dry Mash",
+      "instruction": "Lift sausages onto warm plate resting 5 full minutes while stirring flour 60s into caramelised onions, whisking hot beef stock, balsamic vinegar, thyme, and resting sausage drippings 5–7 minutes glossy. Drain potatoes thoroughly, steam-dry cleanly 4 minutes off hob, rice onto cold diced butter first, then whip warm milk and plate proudly beside buttered peas.",
+      "timerMinutes": 9,
+      "sensoryCue": "Glossy velvety onion gravy coats warm spoon; crisp mash curls dissolve smooth cleanly without starch glue."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Natural casings tear loudly spurting clear juices early",
+      "rootCause": "Sausages dropped into smoking-hot skillet or poked clean with sharp fork prongs.",
+      "immediateFix": "Turn flame straight down and lift punctured sausages early once core hits 75 °C wrapping warm."
+    },
+    {
+      "symptom": "Stretchy grey wallpaper-paste mashed potatoes",
+      "rootCause": "Pushed hot wet potatoes straight into electric food processor or dumped cold milk early before butter fat coated starch.",
+      "immediateFix": "Only steam-dry chunks full 4 min cleanly, pass via manual potato ricer, and fold cold butter BEFORE warm whole milk."
+    },
+    {
+      "symptom": "Pale thin watery onion soup instead of thick shiny gravy",
+      "rootCause": "Started adding stock at 8 minutes when onions looked merely yellow translucent.",
+      "immediateFix": "Simmer open gravy briskly 6 further minutes whisking in 1/2 tsp Marmite + tiny cold butter knob gloss."
+    }
+  ],
+  "chefTips": [
+    "Always stir resting sausage juices from the platter straight back into finishing onion gravy.",
+    "A sharp smear of freshly mixed Colman’s English mustard across the plate edge cuts deep fat richness cleanly."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": true,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "UK FSA Pork & Sausage Standard: probe sausage or pork core to >= 75 °C (167 °F) for 30s (or 70 °C / 2 min) with zero pink juices, then honour rest window.",
+    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+  },
+  "plateSystem": {
+    "anchorRole": "Three plump coarse-cut Cumberland/Lincolnshire sausages cooked low and rested 5 minutes.",
+    "mashSlug": "roast-potatoes",
+    "mashNote": "Silk-riced Maris Piper butter mash whipped with warm milk (zero gluey food-processor purée).",
+    "gravySlug": "onion-gravy",
+    "gravyNote": "35-minute amber caramelised onion & malty bitter-ale gravy enriched with resting pan drippings.",
+    "sideCutSlug": "mushy-peas",
+    "sideCutNote": "Buttered garden peas (or braised red cabbage + dollop of Colman’s English mustard) cut rich fat.",
+    "combinedPrepOrder": [
+      "Start thinly sliced onions gently at T-40 min (cannot be rushed without tasting watery).",
+      "Submerge peeled Maris Pipers in cold salted water and lay sausages into cool 30 cm cast iron.",
+      "Steam-dry drained potatoes 4 full minutes; probe sausages >=75°C and rest 5 minutes on warm plate.",
+      "Rice mash with cold diced butter first, whisk resting pan juices into onion gravy, and plate high."
+    ]
+  },
+  "butcherSpecKey": "cumberland-pgi-coil",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Cold Cast-Iron & Unpricked Casings",
+      "tempC": 155,
+      "tempF": 310,
+      "textureCue": "Coarse Cumberland/Lincolnshire links start gentle at 155°C; never prick hog casings so fat & rusk hold juicy.",
+      "imageAvif": "/images/process/bangers-and-mash-s1.avif",
+      "imageWebp": "/images/process/bangers-and-mash-s1.webp",
+      "alt": "Bangers & Mash with Onion Gravy Stage 1 (Cold Cast-Iron & Unpricked Casings): Coarse Cumberland/Lincolnshire links start gentle at 155°C; never prick hog casings so fat & rusk hold juicy."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "4-Min Potato Steam-Dry & 35-Min Onions",
+      "tempC": 100,
+      "tempF": 212,
+      "textureCue": "Maris Pipers steam bone-dry 4 min before ricing with cold butter; onions darken mahogany before stock enters.",
+      "imageAvif": "/images/process/bangers-and-mash-s2.avif",
+      "imageWebp": "/images/process/bangers-and-mash-s2.webp",
+      "alt": "Bangers & Mash with Onion Gravy Stage 2 (4-Min Potato Steam-Dry & 35-Min Onions): Maris Pipers steam bone-dry 4 min before ricing with cold butter; onions darken mahogany before stock enters."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "FSA 75°C Probe & 5-Min Resting Gravy",
+      "tempC": 75,
+      "tempF": 167,
+      "textureCue": "Probe sausage cores at 75°C/30s, rest 5 min while stirring pan drippings into shiny onion gravy.",
+      "imageAvif": "/images/process/bangers-and-mash-s3.avif",
+      "imageWebp": "/images/process/bangers-and-mash-s3.webp",
+      "alt": "Bangers & Mash with Onion Gravy Stage 3 (FSA 75°C Probe & 5-Min Resting Gravy): Probe sausage cores at 75°C/30s, rest 5 min while stirring pan drippings into shiny onion gravy."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "onion-gravy",
+    "toad-in-the-hole",
+    "mushy-peas",
+    "braised-red-cabbage"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Ask independent butchers for unsmoked coarse pork shoulder-belly bangers (with breadcrumb rusk, sage, nutmeg) and pair 65% Russet + 35% Yukon Gold potatoes.",
+    "structuralBreakers": "Never substitute garlic-fennel Italian links, sweet American maple sausages, or wet waxy red potatoes in mash."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/bangers-and-mash-16x9.avif",
+    "hero16x9Webp": "/images/recipes/bangers-and-mash-16x9.webp",
+    "card4x3": "/images/recipes/bangers-and-mash-4x3.avif",
+    "card4x3Webp": "/images/recipes/bangers-and-mash-4x3.webp",
+    "square1x1": "/images/recipes/bangers-and-mash-1x1.webp",
+    "ogCard": "/images/og/bangers-and-mash.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Bangers & Mash with Onion Gravy plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/bangers-and-mash",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

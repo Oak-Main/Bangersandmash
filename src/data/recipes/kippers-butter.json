@@ -1,0 +1,190 @@
+{
+  "id": "003",
+  "slug": "kippers-butter",
+  "status": "published",
+  "titleEn": "Grilled Kippers with Butter",
+  "titleRegional": "Craster, Northumberland & Norfolk Smokehouses · Edwardian",
+  "pronunciationEn": "[KIP-uhz with BUT-uh]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Old English \"cypera\" named spawning salmon; 19th-century Northumberland curer John Woodger applied cold oak-kippering to split North Sea herring.",
+  "spoSummary": "Northumberland oak-smoked kippers require brief 7-minute high-grill searing (or 6-minute boiling-water jug steeping) dotted generously with salted butter and lemon to stay moist and flaky rather than dry.",
+  "headnote": "From coastal Craster smokehouses on the Northumberland cliffs to Edwardian railway breakfast cars, whole butterflied Atlantic herring cured overnight in oak and white-wood sawdust cooks in minutes. High radiant overhead grill heat at 240 °C (465 °F) blisters silver skins cleanly while salted butter melts deep into oily, mineral-rich fillets without drying flaky flesh. Turning once midway keeps edges succulent; alternatively, Britain’s ingenious jug-steep method immerses whole kippers tail-up in boiling kettle water for 6 minutes, delivering spotless moisture with almost zero kitchen smoke. Serve piping hot after a brief 2-minute butter-pool rest beside crusty wholemeal brown bread, cayenne dust, and bright lemon wedges. Abroad, buy whole frozen undyed oak-smoked Craster or Scottish kipper fillets.",
+  "course": "classic-bangers-and-regional-sausages",
+  "legacyCollection": "breakfast",
+  "region": "east-anglia-and-newmarket",
+  "countyOrigin": "Craster, Northumberland & Norfolk Smokehouses",
+  "era": "Edwardian",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "High-Omega-3",
+    "20-Minute",
+    "Gluten-Free (excl. toast)"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Fish"
+  ],
+  "timings": {
+    "prepMinutes": 5,
+    "cookMinutes": 8,
+    "passiveMinutes": 2,
+    "restSummary": "2-minute foil-tent carryover while salted butter pools across scorched oak-smoked flesh.",
+    "totalMinutes": 15
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Whole kippers (smoked herrings)",
+          "prepNote": "about 250g each",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 40,
+          "metricUnit": "g",
+          "usQty": 2.75,
+          "usUnit": "tbsp",
+          "item": "Salted butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Lemon",
+          "prepNote": "cut into wedges",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Cayenne pepper",
+          "prepNote": "a pinch",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "slices",
+          "usQty": 2,
+          "usUnit": "slices",
+          "item": "Brown bread and butter",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Line Grill Pan & Butter Dot",
+      "instruction": "Preheat overhead grill to 240 °C (465 °F) and line the tray with double foil. Arrange whole kippers skin-side down first or up according to sear choice and dot evenly with half the salted butter.",
+      "timerMinutes": 2,
+      "sensoryCue": "Butter softens softly across cold oak-smoked herring fillets."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Flash-Grill or Jug-Steep",
+      "instruction": "Grill 4 minutes until butter foams briskly, turn gently, dot with remaining butter, and broil 3–4 minutes more (or stand upright in a tall jug under boiling water for 6 minutes).",
+      "timerMinutes": 7,
+      "sensoryCue": "Edges blister lightly and clear flesh separates cleanly off backbone pin-bones."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Rest & Lemon-Cayenne Serve",
+      "instruction": "Lift carefully onto preheated plates and rest 2 minutes so melted smoky pan butter pools before dusting with cayenne and serving alongside buttered granary bread.",
+      "timerMinutes": 2,
+      "sensoryCue": "Glossy golden smoke-perfumed butter bathes flaky warm fillets."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Kipper flesh turns dry, tough, and salty",
+      "rootCause": "Grilled over 10 minutes or dried out under weak oven bake rather than fierce direct grill.",
+      "immediateFix": "Swirl hot salted butter + lemon juice generously across top and serve immediately on toasted granary."
+    },
+    {
+      "symptom": "Persistent smokehouse odour lingers indoors",
+      "rootCause": "Broiled uncovered under high fan without grease-catching foil.",
+      "immediateFix": "Use the traditional boiling-water jug method for zero oil-smoke aerosol."
+    },
+    {
+      "symptom": "Fillets crumble apart during flip",
+      "rootCause": "Lifted from tail end with a narrow fork rather than wide fish slice.",
+      "immediateFix": "Slide a wide slotted fish spatula right beneath the collar/spine to invert intact."
+    }
+  ],
+  "chefTips": [
+    "Avoid bright orange dyed kippers; seek naturally pale oak-amber Craster or Manx smoked herring.",
+    "A heavy splash of lemon cuts oily richness dramatically without disguising oak smoke."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Keep fresh fish/shellfish chilled <= 4 °C prior to cooking or shucking; serve dressed shellfish immediately over ice and verify cooked reheated fish reaches >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "smoked-haddock-poached-egg",
+    "kedgeree",
+    "potted-shrimps"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Substitute whole frozen UK oak-smoked kippers or natural hot-smoked Atlantic mackerel fillets heated quickly with salted butter.",
+    "structuralBreakers": "Never substitute cold-smoked Scandinavian pickled herring or artificially yellow-dyed canned kipper snacks."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/kippers-butter-16x9.avif",
+    "hero16x9Webp": "/images/recipes/kippers-butter-16x9.webp",
+    "card4x3": "/images/recipes/kippers-butter-4x3.avif",
+    "card4x3Webp": "/images/recipes/kippers-butter-4x3.webp",
+    "square1x1": "/images/recipes/kippers-butter-1x1.webp",
+    "ogCard": "/images/og/kippers-butter.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Grilled Kippers with Butter plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/kippers-butter",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

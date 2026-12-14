@@ -1,0 +1,242 @@
+{
+  "id": "014",
+  "slug": "honey-glazed-gammon",
+  "status": "published",
+  "titleEn": "Honey-Glazed Gammon",
+  "titleRegional": "Boxing Day & Farmhouse Curing Houses · Victorian",
+  "pronunciationEn": "[HUN-ee glayzd GAM-uhn]",
+  "speechLang": "en-GB",
+  "etymologyNote": "From Old Northern French \"gambon\" (hind leg), simmered gently to mellow salt cure before roasting under mustard, cloves, and amber honey.",
+  "spoSummary": "Unsmoked or lightly smoked gammon joint simmers gently in aromatic root-and-bay stock for 20 minutes per 500 g before cooling briefly 15 minutes to peel rind cleanly, studding scored fat with cloves, and roaring under honey-mustard glaze until core hits 75 °C (167 °F) followed by a 15-minute carve rest.",
+  "headnote": "Descended from old cured farmhouse winter bacon legs, poached-then-roasted gammon shines across cold Boxing Day tables and thick carved pub plates alike. Simmering the joint submerged cleanly with bay, black peppercorns, carrot, and onion draws excess curing salinity slowly out into an aromatic broth (an outstanding base later for northern Pea & Ham Soup) while cooking dense ham muscle smoothly toward tender hydration. Letting the lifted joint rest 15 minutes until cool enough to trim strips rind off cleanly without tearing precious soft sub-fat needed to carry clove-studded diamond scorings and crisp bubbling amber honey, hot Colman’s mustard, and demerara glaze. Always verify core hits 75 °C (167 °F) with a thermometer, then allow a calm 15-minute carve rest.",
+  "course": "toad-in-the-hole-bakes-and-pies",
+  "legacyCollection": "roasts",
+  "region": "lincolnshire-and-midlands",
+  "countyOrigin": "Boxing Day & Farmhouse Curing Houses",
+  "era": "Victorian",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Make-Ahead",
+    "Boxing-Day",
+    "UK FSA Verified"
+  ],
+  "allergens": [
+    "Mustard"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 130,
+    "passiveMinutes": 30,
+    "restSummary": "15-minute cooling window to strip rind without burning fingers + 15-minute post-glaze carve rest.",
+    "totalMinutes": 175
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "gasMark": "Gas 6",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    },
+    {
+      "label": "UK FSA Pork Sausage & Pudding Core Target",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Confirm centre core reaches 75 °C (167 °F) for 30s (or 70 °C held 2 min); start bangers slow at 155 °C (310 °F) unpricked."
+    }
+  ],
+  "yield": {
+    "baseServings": 8,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 2.5,
+          "metricUnit": "kg",
+          "usQty": 5.5,
+          "usUnit": "lb",
+          "item": "Unsmoked gammon joint",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Onion",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Carrots",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Bay leaves",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "whole",
+          "usQty": 10,
+          "usUnit": "whole",
+          "item": "Black peppercorns",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Whole cloves",
+          "prepNote": "for studding",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Glaze",
+      "items": [
+        {
+          "metricQty": 60,
+          "metricUnit": "ml",
+          "usQty": 4,
+          "usUnit": "tbsp",
+          "item": "Honey",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "English mustard",
+          "prepNote": "",
+          "pantryKey": "english-mustard",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Demerara sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Cold Water Soak & Gentle Stock Simmer",
+      "instruction": "If heavily dry-cured, soak gammon 3 hours in cold water and drain. Transfer into large stockpot submerged in cold fresh water with onion, carrots, bay, and peppercorns; simmer gently 20 minutes per 500 g (~100 min for 2.5 kg) until probe clears 70 °C.",
+      "timerMinutes": 100,
+      "sensoryCue": "Aromatic cured-ham steam gently ripples surface without fierce rolling boil."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "15-Min Strip Cool & Clove Diamond Score",
+      "instruction": "Preheat oven to 200 °C / 400 °F (fan 180 °C, gas 6). Lift joint gently onto foil-lined tin and wait 15 minutes to strip tough outer skin off cleanly leaving smooth 1 cm fat pad. Score deep diamonds and stud each intersection with a whole clove.",
+      "timerMinutes": 15,
+      "sensoryCue": "Even cream-white fat pad holds uniform crisp diamond geometry."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Honey-Mustard Glaze Bake & 15-Min Rest",
+      "instruction": "Brush generously with honey, hot English mustard, and demerara sugar; roast 25–30 minutes basting twice until crackling bronze glaze bubbles and core confirms 75 °C (167 °F). Rest 15 minutes before slicing thick slabs.",
+      "timerMinutes": 40,
+      "sensoryCue": "Burnished mahogany mustard crust glazes fragrant tender pink ham inside."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Glaze burns bitter tar black in roasting tin bottom",
+      "rootCause": "Excess sugar-honey drips charred onto dry metal shelf under fierce radiant heat.",
+      "immediateFix": "Line roasting tin cleanly with double foil and add 3 tbsp water around joint base."
+    },
+    {
+      "symptom": "Finished sliced ham tastes unpleasantly salt-sharp",
+      "rootCause": "Skipped pre-simmer soak on dry-cured country butcher gammon.",
+      "immediateFix": "Pair thin slices with bright sweet Bramley apple sauce or tart mustard piccalilli."
+    },
+    {
+      "symptom": "Entire fat layer tears off along with outer rind",
+      "rootCause": "Peeled completely stone cold or yanked upward forcefully rather than slicing softly.",
+      "immediateFix": "Use a thin sharp paring blade sliding directly beneath leather skin layer while still warm."
+    }
+  ],
+  "chefTips": [
+    "Reserve strained low-salt gammon stock in the fridge—it transforms split yellow peas into smoky Pea & Ham Soup next day.",
+    "Leftover cold slices cut razor-neat into mustard-buttered pub sandwiches all week."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": true,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "UK FSA Pork & Sausage Standard: probe sausage or pork core to >= 75 °C (167 °F) for 30s (or 70 °C / 2 min) with zero pink juices, then honour rest window.",
+    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "gammon-egg-chips",
+    "piccalilli",
+    "pie-and-mash",
+    "braised-red-cabbage"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Abroad, purchase raw uncured smoked-free or lightly brined fresh bone-in picnic ham (never pre-cooked glazed holiday ham).",
+    "structuralBreakers": "Never boil an already fully cooked commercial honey ham for 100 minutes—fibres turn dry cotton mush."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/honey-glazed-gammon-16x9.avif",
+    "hero16x9Webp": "/images/recipes/honey-glazed-gammon-16x9.webp",
+    "card4x3": "/images/recipes/honey-glazed-gammon-4x3.avif",
+    "card4x3Webp": "/images/recipes/honey-glazed-gammon-4x3.webp",
+    "square1x1": "/images/recipes/honey-glazed-gammon-1x1.webp",
+    "ogCard": "/images/og/honey-glazed-gammon.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Honey-Glazed Gammon plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/honey-glazed-gammon",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

@@ -1,0 +1,211 @@
+{
+  "id": "050",
+  "slug": "oysters-shallot-vinegar",
+  "status": "published",
+  "titleEn": "Whitstable Oysters with Shallot Vinegar",
+  "titleRegional": "Whitstable, Kent Coast · Roman Britain onwards",
+  "pronunciationEn": "[OYS-tuhz with SHAL-uht]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Cultivated off Whitstable sands since Roman occupation, paired briskly with diced banana shallots steeped sharp in red wine vinegar.",
+  "spoSummary": "Whitstable Native Oysters soak finely brunoised banana shallots cleanly in crisp red wine vinegar and cracked black pepper across a mandatory 30-minute mignonette steep before shucking live bivalves safely over bowls to save crisp natural sea liquor resting over crushed rock-salt ice.",
+  "headnote": "Harvested continuously off Kentish Whitstable beds since Roman legions shipped British barrels clear back to Rome, cold wild oysters reveal clean mineral cucumber notes only when crisp mignonette sharpness avoids overwhelming delicate sea liquor. The essential timing step starts half an hour ahead: finely dicing single long banana shallots and steeping them directly inside red wine vinegar with generous cracked black pepper for a full 30-minute rest turns pungent onion bite sweet pink-ruby while softening vinegar bite effortlessly. Always scrub cold tightly shut native shells, shuck calmly using thick linen towel guard catching every sweet salty liquor drop cleanly back into deep curved shells settled stable atop rock salt or crushed ice, and serve straight away with buttered granary bread.",
+  "course": "pub-sides-peas-and-pickles",
+  "legacyCollection": "seafood",
+  "region": "east-anglia-and-newmarket",
+  "countyOrigin": "Whitstable, Kent Coast (Roman Fishery)",
+  "era": "Roman Britain onwards",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "No-Cook",
+    "Dairy-Free",
+    "Gluten-Free (excl. bread)"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Molluscs",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 0,
+    "passiveMinutes": 30,
+    "restSummary": "30-minute shallot maceration in red wine vinegar and cracked black pepper so sharp alliums soften gently.",
+    "totalMinutes": 45
+  },
+  "temperatures": [
+    {
+      "label": "Chilled Prep & Serving Temperature",
+      "celsius": 4,
+      "fahrenheit": 39,
+      "note": "Hold raw shellfish/dairy cold at <= 4 °C until service; temper aged cheeses to 18 °C (65 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 6,
+          "metricUnit": "whole",
+          "usQty": 6,
+          "usUnit": "whole",
+          "item": "Fresh native oysters",
+          "prepNote": "alive and tightly closed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Banana shallot",
+          "prepNote": "very finely diced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 60,
+          "metricUnit": "ml",
+          "usQty": 0.25,
+          "usUnit": "cup",
+          "item": "Red wine vinegar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Cracked black pepper",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Crushed ice or rock salt",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Lemon wedges",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "slices",
+          "usQty": 2,
+          "usUnit": "slices",
+          "item": "Brown bread and butter",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "30-Min Pink Shallot Mignonette Steep",
+      "instruction": "Finely brunoise banana shallot into razor-neat 2 mm dice and submerge cleanly inside red wine vinegar alongside vigorous coarse cracked black pepper; cover and steep cool 30 full minutes until shallots tint rosy pink and harsh sting mellows.",
+      "timerMinutes": 30,
+      "sensoryCue": "Crisp ruby red vinegar perfumes mildly spicy onion without pungent burn."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Safe Hinge Shuck & Liquor Preservation",
+      "instruction": "Inspect fresh live oysters discarding any cracked shells that fail to snap shut on crisp tap. Fold thick dry kitchen cloth firmly over flat shell protecting hand cleanly, twist oyster knife gently at hinge ligament to pop lid, scrape top muscle free, and detach bottom adductor muscle gently keeping every sweet clear drop inside deep cupped shell.",
+      "timerMinutes": 12,
+      "sensoryCue": "Plump gleaming oyster sits bathed cleanly in clear crystal ocean brine with zero gritty mud."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Ice-Bed Platter & Granary Toast Serve",
+      "instruction": "Nestle open liquor-filled half-shells firmly upright onto deep crushed ice or coarse sea-salt mounds so liquid stays level; serve instantaneously beside steeped pink mignonette spoon, bright lemon wedges, and thin buttered granary bread.",
+      "timerMinutes": 3,
+      "sensoryCue": "Icy clean mineral brine bursts vibrant against crisp fruity pink shallot acidity."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Crumbly muddy shell grit litters clear oyster brine",
+      "rootCause": "Twisted knife blade clumsily shattering dry brittle lip edges rather than leveraging hinge.",
+      "immediateFix": "Use a clean small wet brush sweeping outer hinge dirt away before shucking and gently swipe stray inner rim shell grit off."
+    },
+    {
+      "symptom": "Bone-dry flattened clam meat missing briny juice",
+      "rootCause": "Tipped upside down shaking water straight out when flipping upper flat lid.",
+      "immediateFix": "Hold deep rounded shell cup rock-steady horizontal over bowl always preserving first pool liquid."
+    },
+    {
+      "symptom": "Sharp choking raw vinegar shock kills oyster subtlety",
+      "rootCause": "Dumped fresh chopped raw onion straight in vinegar 2 minutes pre-serve without steep.",
+      "immediateFix": "Make mignonette cleanly 30+ min early allowing crisp pink maceration mellow balance."
+    }
+  ],
+  "chefTips": [
+    "True native flat Ostrea edulis oysters peak strictly between September and April (\"months containing an R\"); summer months shine best with Pacific rock oysters.",
+    "A chilled glass of black Irish/London oyster stout alongside crusty brown bread builds unforgettable historic pairing."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Keep fresh fish/shellfish chilled <= 4 °C prior to cooking or shucking; serve dressed shellfish immediately over ice and verify cooked reheated fish reaches >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "dressed-crab",
+    "dover-sole",
+    "jellied-eels"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose fresh wild cold-water Pacific Kumamoto, Belon, or Blue Point oysters held cold alive till moment of shucking.",
+    "structuralBreakers": "Never serve frozen pre-shucked tubbed stewing oysters raw on the half-shell."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/oysters-shallot-vinegar-16x9.avif",
+    "hero16x9Webp": "/images/recipes/oysters-shallot-vinegar-16x9.webp",
+    "card4x3": "/images/recipes/oysters-shallot-vinegar-4x3.avif",
+    "card4x3Webp": "/images/recipes/oysters-shallot-vinegar-4x3.webp",
+    "square1x1": "/images/recipes/oysters-shallot-vinegar-1x1.webp",
+    "ogCard": "/images/og/oysters-shallot-vinegar.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Whitstable Oysters with Shallot Vinegar plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/oysters-shallot-vinegar",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

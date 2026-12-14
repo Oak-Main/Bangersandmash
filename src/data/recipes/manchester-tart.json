@@ -1,0 +1,291 @@
+{
+  "id": "080",
+  "slug": "manchester-tart",
+  "status": "published",
+  "titleEn": "Manchester Tart",
+  "titleRegional": "Manchester School Dinners & Victorian Bakehouses · School-dinner legend",
+  "pronunciationEn": "[MAN-ches-tuh taht]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Refined from Mrs Beeton’s 1861 \"Manchester Pudding\"—jam-coated pastry crowned with thick vanilla custard, snowy coconut, and glacé cherries.",
+  "spoSummary": "School-Dinner Legend Manchester Tart chills sweet shortcrust pastry 30 minutes before blind-baking crisp at 190 °C, blankets crisp base cleanly in raspberry jam (and optional controversial sliced banana), pours thick custard-powder egg cream chilled 60 minutes until set firmly before snowing desiccated coconut and halving glacé cherries neatly.",
+  "headnote": "Defended with fiercely nostalgic school-dinner loyalty straight from Mrs Beeton’s 1861 \"Manchester Pudding\" right onto modern Manchester bakery counters, unmistakable Manchester Tart captures simple retro brilliance: crunchy shortcrust shell, bright jam acidity, sturdy thick-cut pouring custard, snowy desiccated coconut, and bright glacé cherries. Crucially, unlike trembling French crème brûlée, classic Manchester custard gains thick sliceable stiffness gently from whipping plain egg yolks cleanly alongside authentic British custard powder (cornstarch-and-vanilla) heated gently until holding spoon shapes cleanly before chilling a full 60 minutes set—stopping wedges sliding cleanly apart onto saucers. Adding sliced ripe banana softly beneath cool set custard splits Mancunian camps cleanly; skip cleanly or embrace boldly!",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "baking",
+  "region": "cumbria-and-northern-fells",
+  "countyOrigin": "Manchester School Dinners & Victorian Bakehouses",
+  "era": "School-dinner legend",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Vegetarian",
+    "Retro-School-Classic"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 30,
+    "cookMinutes": 35,
+    "passiveMinutes": 90,
+    "restSummary": "30-minute pastry chill + 60-minute chilled custard set prior to cutting clean geometric slices.",
+    "totalMinutes": 155
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 190,
+      "fanCelsius": 170,
+      "fahrenheit": 375,
+      "gasMark": "Gas 5",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 8,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Shortcrust",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 1.5,
+          "usUnit": "cups",
+          "item": "Plain flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "Cold butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Egg yolk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Cold water",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 60,
+          "metricUnit": "g",
+          "usQty": 5,
+          "usUnit": "tbsp",
+          "item": "Raspberry jam",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Sliced banana (optional",
+          "prepNote": "controversial)",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Desiccated coconut",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Maraschino cherries",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Custard",
+      "items": [
+        {
+          "metricQty": 400,
+          "metricUnit": "ml",
+          "usQty": 1.75,
+          "usUnit": "cups",
+          "item": "Milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "whole",
+          "usQty": 3,
+          "usUnit": "whole",
+          "item": "Yolks",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Custard powder",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Vanilla",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "30-Min Shell Chill & 15-Min Blind Bake",
+      "instruction": "Preheat oven to 190 °C / 375 °F (fan 170 °C, gas 5). Rub cold butter cleanly into plain flour and sugar, bind with egg yolk and cool water drop; line 23 cm fluted tart ring trimming neatly, chill solid 30 minutes, then line with ceramic baking beans blind-baking crisp dry 15 minutes golden; strip weights and cool utterly flat.",
+      "timerMinutes": 50,
+      "sensoryCue": "Crisp pale biscuit shell rings hollow clean without shrinking."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Jam Floor & Thick Custard-Powder Set",
+      "instruction": "Spread fruity raspberry jam cleanly across cooled shell bottom (arranging thin neat banana coins over jam cleanly if traditional school-dinner style). Whisk egg yolks, sugar, custard powder, vanilla, and splash whole milk smooth; heat gently stirring briskly continuously with remaining warmed milk until pudding thickens dramatically thick glossy bubbling 2 min softly.",
+      "timerMinutes": 12,
+      "sensoryCue": "Satin bright pale-gold custard turns heavy thick dropping clumsily off spoon."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "60-Min Firm Set, Coconut Snow & Cherries",
+      "instruction": "Pour thick warm custard smoothly level inside tart edge covering jam cleanly; cover surface lightly clingfilm and chill strictly 60+ minutes solid before scattering generous crisp white desiccated coconut across crown and arranging halved crimson glacé cherries neatly round rim slicing clean geometric wedges.",
+      "timerMinutes": 65,
+      "sensoryCue": "Crisp bright coconut snowy topping highlights neat jewel cherries above tidy stiff vanilla custard."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Custard spills collapsed soft puddle across board slicing",
+      "rootCause": "Omitted crisp cornflour/custard powder thickening or tried carving lukewarm after 10 minutes chill.",
+      "immediateFix": "Always boil custard powder mixture gently full 2 minutes activating starch completely thick, then chill minimum 1 full hour."
+    },
+    {
+      "symptom": "Gummy raw lumps dot pale custard cream",
+      "rootCause": "Tipped raw custard powder directly straight into boiling hot scalded milk.",
+      "immediateFix": "Always slurry custard powder and dry sugar cleanly inside cold milk splash first before adding remaining hot milk."
+    },
+    {
+      "symptom": "Browning spotted limp banana slivers surfacing early",
+      "rootCause": "Exposed sliced banana above warm custard instead of pressing cleanly straight under jam layer.",
+      "immediateFix": "Press banana neatly flat into raspberry jam first completely submerged airtight beneath hot poured custard."
+    }
+  ],
+  "chefTips": [
+    "Genuine Bird’s Custard Powder imparts unmistakable nostalgic golden-vanilla tone instantly abroad.",
+    "Toasting half your desiccated coconut lightly pale brown adds delicious crunch beside raw snowy flakes."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "eccles-cakes",
+    "bakewell-tart",
+    "egg-custard-tart"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose Bird’s Custard Powder (or pure cornstarch + real vanilla + turmeric pinch for tint), unsweetened fine desiccated coconut, and seedy red raspberry jam.",
+    "structuralBreakers": "Never substitute soft watery sweet gelatin jelly boxes or thin canned milk pudding cups."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/manchester-tart-16x9.avif",
+    "hero16x9Webp": "/images/recipes/manchester-tart-16x9.webp",
+    "card4x3": "/images/recipes/manchester-tart-4x3.avif",
+    "card4x3Webp": "/images/recipes/manchester-tart-4x3.webp",
+    "square1x1": "/images/recipes/manchester-tart-1x1.webp",
+    "ogCard": "/images/og/manchester-tart.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Manchester Tart plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/manchester-tart",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

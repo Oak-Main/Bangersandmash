@@ -1,0 +1,289 @@
+{
+  "id": "019",
+  "slug": "lancashire-hotpot",
+  "status": "published",
+  "titleEn": "Lancashire Hotpot",
+  "titleRegional": "Lancashire Mill Towns · Industrial revolution",
+  "pronunciationEn": "[LANG-kuh-shuh HOT-pot]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Named after the deep stoneware \"hot pot\" left at bakery ovens by cotton-mill weavers to bake slow lamb and sliced potato tiles all day.",
+  "spoSummary": "Lancashire Hotpot sears diced bone-in lamb neck deeply, layers meat beneath Worcestershire lamb stock and tightly shingled 3 mm butter-brushed Maris Piper coins, slow-braises covered 90 minutes at 170 °C then uncovers 60 minutes at 200 °C before a 10-minute casserole settle.",
+  "headnote": "Sustaining 19th-century northern mill towns when workers dropped heavy glazed pots inside local bakery ovens before dawn shifts, Lancashire Hotpot balances rich slow collagen braising underneath crisp caramelised potato shingles. Choosing marbled lamb neck or bone-in best-end cutlets rather than lean leg delivers silky gelatinous mutton depth alongside traditional iron-rich lamb kidneys, simmered softly with onions and carrots inside Worcestershire-thickened stock. Tiling overlapping 3 mm floury potato coins neatly across the crown seals rising lamb stock steam underneath for 90 lidded minutes at 170 °C (340 °F), before opening the lid cleanly and cranking to 200 °C for the crisp golden finale. A quiet 10-minute trivet rest stabilizes molten lamb juices beneath crisp edges beside sharp pickled red cabbage.",
+  "course": "potato-mash-architectures",
+  "legacyCollection": "roasts",
+  "region": "cumbria-and-northern-fells",
+  "countyOrigin": "Lancashire Mill Towns (19th Century)",
+  "era": "Industrial revolution",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Gluten-Free Option",
+    "Make-Ahead"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Fish"
+  ],
+  "timings": {
+    "prepMinutes": 25,
+    "cookMinutes": 150,
+    "passiveMinutes": 10,
+    "restSummary": "10-minute casserole settle off the hob so bubbling lamb-stock juices thicken cleanly under blistered potato scallops.",
+    "totalMinutes": 185
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 170,
+      "fanCelsius": 150,
+      "fahrenheit": 340,
+      "gasMark": "Gas 3",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 800,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "lb",
+          "item": "Neck of lamb",
+          "prepNote": "cut into chunks",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Lamb’s kidneys",
+          "prepNote": "chopped (optional)",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "whole",
+          "usQty": 3,
+          "usUnit": "whole",
+          "item": "Onions",
+          "prepNote": "sliced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Carrots",
+          "prepNote": "sliced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 500,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "cups",
+          "item": "Lamb stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Worcestershire sauce",
+          "prepNote": "",
+          "pantryKey": "worcestershire-mushroom",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Bay leaf",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 900,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "lb",
+          "item": "Potatoes",
+          "prepNote": "sliced 3mm thick",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 40,
+          "metricUnit": "g",
+          "usQty": 2.75,
+          "usUnit": "tbsp",
+          "item": "Melted butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Meat Sear & Aromatic Vegetable Base",
+      "instruction": "Preheat oven to 170 °C / 340 °F (fan 150 °C, gas 3). Brown neck of lamb and optional kidney chunks thoroughly in dripping batches inside deep cast-iron casserole; remove, soften sliced onions and carrots 8 min, stir plain flour, then deglaze with lamb stock, Worcestershire sauce, and bay.",
+      "timerMinutes": 20,
+      "sensoryCue": "Caramelised brown meat fond dissolves cleanly into thick glossy stock."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Concentric 3 mm Potato Crown",
+      "instruction": "Return browned lamb cleanly inside pot, then lay peeled 3 mm sliced floury potatoes in neat overlapping concentric circles across entire top; brush evenly with melted butter and scatter flaky sea salt.",
+      "timerMinutes": 10,
+      "sensoryCue": "Tight shingled potato roof completely blankets meat beneath buttery sheen."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Dual-Temp Braise Crisp & 10-Min Rest",
+      "instruction": "Clamp lid tight and bake 90 minutes at 170 °C until meat tenders cleanly; lift lid off, boost oven to 200 °C / 400 °F (fan 180 °C, gas 6) and roast uncovered 60 further minutes until potato edges crisp golden. Rest 10 min before scooping.",
+      "timerMinutes": 160,
+      "sensoryCue": "Bottom potatoes turn fondant tender soaked in lamb gravy while top ridges snap blistered gold."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Pale slimy stewed top potato tiles after 2 hours",
+      "rootCause": "Oven lid stayed on full duration or too much stock drowned potato tiles.",
+      "immediateFix": "Stop stock just beneath tile underside and uncover cleanly into 200 °C blast for final 45–60 min."
+    },
+    {
+      "symptom": "Lamb neck cuts feel fibrous stiff instead of melting",
+      "rootCause": "Too lean leg chunks picked instead of marbled collar/neck/chops.",
+      "immediateFix": "Cover tightly again and simmer 30 further minutes—neck collagen needs sustained wet 170 °C heat."
+    },
+    {
+      "symptom": "Thin watery puddle underneath bottom spoons",
+      "rootCause": "Omitted early flour spoon toast into onion fat before adding stock.",
+      "immediateFix": "Simmer open casserole briefly on hob heat at end or serve alongside crusty soaking bread."
+    }
+  ],
+  "chefTips": [
+    "If unable to buy lamb kidneys locally, two oysters or extra smoky bacon trim add authentic historical Lancashire depth.",
+    "Sharp crunchy pickled red cabbage sits essential on every Lancashire table cutting oily shoulder richness."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "plateSystem": {
+    "anchorRole": "Slow-braised Lancashire lamb neck & optional kidney simmered beneath overlapping potato coins.",
+    "mashSlug": "roast-potatoes",
+    "mashNote": "Sliced 3 mm Maris Piper roof crisps in butter while soaking lamb stock from below.",
+    "gravySlug": "onion-gravy",
+    "gravyNote": "Flour-thickened Worcestershire lamb stock coats meat naturally without extra saucepans.",
+    "sideCutSlug": "braised-red-cabbage",
+    "sideCutNote": "Crisp pickled red cabbage and buttered kale supply sharp vinegar relief.",
+    "combinedPrepOrder": [
+      "Brown diced neck of lamb thoroughly, soften onions/carrots, and deglaze casserole.",
+      "Tile overlapping 3 mm potato discs across top and brush evenly with melted butter.",
+      "Bake covered 90 min at 170°C, uncover and crank to 200°C for final crispy lid hour.",
+      "Rest 10 min on trivet and serve straight from earthenware pot beside pickled red cabbage."
+    ]
+  },
+  "butcherSpecKey": "maris-piper-king-edward",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Loin-Neck Browning & Concentric Tiles",
+      "tempC": 170,
+      "tempF": 340,
+      "textureCue": "Lamb neck seared deep mahogany sits beneath tightly shingled 3 mm floury potato coins brushed with melted butter.",
+      "imageAvif": "/images/process/lancashire-hotpot-s1.avif",
+      "imageWebp": "/images/process/lancashire-hotpot-s1.webp",
+      "alt": "Lancashire Hotpot Stage 1 (Loin-Neck Browning & Concentric Tiles): Lamb neck seared deep mahogany sits beneath tightly shingled 3 mm floury potato coins brushed with melted butter."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Covered Slow-Braise Gelatin Melt",
+      "tempC": 170,
+      "tempF": 340,
+      "textureCue": "Lidded 90 min melts tough shoulder collagen into rich Worcestershire-scented gravy without scorching top tiles.",
+      "imageAvif": "/images/process/lancashire-hotpot-s2.avif",
+      "imageWebp": "/images/process/lancashire-hotpot-s2.webp",
+      "alt": "Lancashire Hotpot Stage 2 (Covered Slow-Braise Gelatin Melt): Lidded 90 min melts tough shoulder collagen into rich Worcestershire-scented gravy without scorching top tiles."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "200°C Crisp Potato Crown & 10-Min Rest",
+      "tempC": 200,
+      "tempF": 400,
+      "textureCue": "Uncovered 60-min top blast crisps outer potato shingles deep gold before resting beside pickled red cabbage.",
+      "imageAvif": "/images/process/lancashire-hotpot-s3.avif",
+      "imageWebp": "/images/process/lancashire-hotpot-s3.webp",
+      "alt": "Lancashire Hotpot Stage 3 (200°C Crisp Potato Crown & 10-Min Rest): Uncovered 60-min top blast crisps outer potato shingles deep gold before resting beside pickled red cabbage."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "braised-red-cabbage",
+    "mushy-peas",
+    "roast-potatoes"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use marbled bone-in lamb neck chops or boneless lamb shoulder cubes alongside high-starch Russet or Maris Piper tubers.",
+    "structuralBreakers": "Never use super-lean lamb loin chops (dry chewy after 2 hrs) or sweet waxy salad potatoes for the crispy shingled lid."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/lancashire-hotpot-16x9.avif",
+    "hero16x9Webp": "/images/recipes/lancashire-hotpot-16x9.webp",
+    "card4x3": "/images/recipes/lancashire-hotpot-4x3.avif",
+    "card4x3Webp": "/images/recipes/lancashire-hotpot-4x3.webp",
+    "square1x1": "/images/recipes/lancashire-hotpot-1x1.webp",
+    "ogCard": "/images/og/lancashire-hotpot.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Lancashire Hotpot plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/lancashire-hotpot",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

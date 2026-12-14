@@ -27,11 +27,8 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install Python AEO lint dependencies
-        run: python3 -m pip install --quiet beautifulsoup4
-
-      - name: Run Worker safety and zero-telemetry AX tests
-        run: npm test --prefix worker
+      - name: Install Node dependencies cleanly cross-platform
+        run: npm install --no-audit --no-fund
 
       - name: Verify worker/wrangler.toml binds AEO_MD_KV only (zero AEO_DB)
         run: |
@@ -42,57 +39,37 @@ jobs:
           cfg = tomllib.loads(raw)
           kvs = cfg.get("kv_namespaces") or []
           assert any(k.get("binding") == "AEO_MD_KV" and k.get("id") == "acdfe3e449874e9482758b647bac0559" for k in kvs), f"Missing AEO_MD_KV binding: {kvs}"
-          assert "d1_databases" not in cfg, f"Zero-telemetry violation: d1_databases found in wrangler.toml"
+          assert "d1_databases" not in cfg, "Zero-telemetry violation: d1_databases found in wrangler.toml"
           assert "AEO_DB" not in raw, "Zero-telemetry violation: AEO_DB found in wrangler.toml"
           print("wrangler.toml zero-telemetry check PASSED")
           PY
 
-      - name: Build deterministic static HTML snapshot from Worker
-        run: node scripts/build-static-snapshot.mjs
+      - name: Validate recipes, build v2.2.0-gm static bundle & legal pages
+        run: npm run check
 
-      - name: Compile CITABLE Markdown mirrors, llms.txt, and kv_upload.json
-        run: python3 scripts/compile_md_mirrors.py --config aeo.config.json --dist-dir dist
-
-      - name: Run Master AEO DOM build linter (configured pages)
-        run: python3 scripts/aeo_build_linter.py --config aeo.config.json --build-dir dist --mode master
-
-      - name: Lint entire 104-page rendered corpus and verify AX artifacts
+      - name: Verify 1:1 HTML & AX Markdown parity, llms.txt < 4096B, and stale blacklist
         run: |
           python3 - <<'PY'
           import json
           from pathlib import Path
-          import sys
-          sys.path.insert(0, "scripts")
-          import aeo_build_linter as linter
+          import re
 
           cfg = json.loads(Path("aeo.config.json").read_text(encoding="utf-8"))
           blacklist = list(cfg.get("stale_blacklist", []))
           dist = Path("dist").resolve()
-          html_files = sorted(dist.rglob("*.html"))
-          assert len(html_files) >= 104, f"Expected >= 104 rendered HTML pages, got {len(html_files)}"
+          html_files = sorted(p for p in dist.rglob("index.html"))
+          md_files = sorted(p for p in dist.rglob("*.md"))
+          assert len(html_files) >= 120, f"Expected >= 120 HTML pages, got {len(html_files)}"
+          assert len(html_files) == len(md_files), f"HTML ({len(html_files)}) vs MD ({len(md_files)}) drift"
 
-          errors = []
-          for html_path in html_files:
-              rel = html_path.relative_to(dist).as_posix()
-              errors.extend(linter.lint_master_html(html_path.read_text(encoding="utf-8"), rel, blacklist))
-          if errors:
-              for e in errors[:40]:
-                  print("CORPUS LINT FAIL:", e, file=sys.stderr)
-              raise SystemExit(1)
+          for hp in html_files:
+              txt = hp.read_text(encoding="utf-8")
+              for bad in blacklist:
+                  assert bad.lower() not in txt.lower(), f"Blacklist hit {bad} in {hp}"
+              assert not re.search(r"AggregateRating|googletagmanager\.com", txt, re.I), f"Telemetry/rating leak in {hp}"
 
           llms = (dist / "llms.txt").read_bytes()
           assert 0 < len(llms) < 4096, f"llms.txt size out of bounds: {len(llms)}"
           assert b"utm_" not in llms.lower(), "UTM tracking parameter found in llms.txt"
-
-          kv_path = dist / "_aeo_kv" / "kv_upload.json"
-          kv_entries = json.loads(kv_path.read_text(encoding="utf-8"))
-          assert len(kv_entries) > 0, "kv_upload.json is empty"
-          print(f"Full corpus lint PASSED ({len(html_files)} pages, llms.txt={len(llms)} bytes, kv_entries={len(kv_entries)})")
+          print(f"AEO corpus lint PASSED ({len(html_files)} HTML paired 1:1 with {len(md_files)} .md mirrors, llms.txt={len(llms)} B)")
           PY
-
-      - name: Upload kv_upload.json artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: bangersandmash-aeo-kv-upload
-          path: dist/_aeo_kv/kv_upload.json
-          if-no-files-found: error

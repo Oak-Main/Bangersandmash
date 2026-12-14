@@ -1,0 +1,307 @@
+{
+  "id": "092",
+  "slug": "christmas-pudding",
+  "status": "published",
+  "titleEn": "Christmas Pudding",
+  "titleRegional": "Victorian \"Stir-Up Sunday\" Canon · Victorian codification",
+  "pronunciationEn": "[KRIS-muhs PUD-ing]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Codified in Victorian households from medieval meat-and-plum pottage, stirred clockwise on Stir-up Sunday, aged in stout and flamed in warm brandy.",
+  "spoSummary": "Ceremonial Stir-Up Sunday Christmas Pudding soaks spiced mixed dried vine fruit, glacé cherries, grated apple, citrus zests, and chopped almonds overnight for 8 hours inside rich brandy or dark stout before stirring clockwise into shredded suet, soft breadcrumbs, flour, dark muscovado sugar, and eggs, steaming 6 unbroken hours, maturing weeks cool, reheating 2 hours steam, and blazing warm brandy flames.",
+  "headnote": "Stirred ceremonially across British homes every final Sunday before Advent clockwise with wishes kept private by family turns, majestic Victorian Christmas Pudding preserves medieval spice-fruit pottage completely intact across multi-stage alcohol preservation. Steeped generously overnight 8+ hours inside Cognac brandy or dark oatmeal stout alongside grated sharp Bramley apple and bright citrus oils, dense currants, sultanas, and raisins swell juicy cleanly before meeting shredded dry kidney suet, fresh breadcrumbs, self-bound flour, mixed spices, eggs, and dark muscovado sugar inside a buttered 1.2-litre basin. Steaming continuously gently 6 long hours caramelises natural dried-fruit sugars into deep black-mahogany velvet ready to age tightly wrapped cleanly up to six celebratory weeks—reheating smoothly 2 hours right before flaming warm ladled brandy over chilled hard brandy butter.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "desserts",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "Victorian \"Stir-Up Sunday\" Canon (Plum Pottage)",
+  "era": "Victorian codification",
+  "difficulty": "Involved",
+  "dietaryTags": [
+    "Ceremonial",
+    "Make-Ahead-Weeks"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Tree Nuts (Almonds)",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 40,
+    "cookMinutes": 480,
+    "passiveMinutes": 480,
+    "restSummary": "Overnight 12-hour dried fruit & orange brandy steep before 6-hour initial steaming and maturation.",
+    "totalMinutes": 1000
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 8,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14,
+          "usUnit": "oz",
+          "item": "Mixed dried fruit",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "Glacé cherries",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Chopped almonds",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "ml",
+          "usQty": 0.5,
+          "usUnit": "cup",
+          "item": "Brandy or stout",
+          "prepNote": "plus more for feeding",
+          "pantryKey": "malty-english-ale",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Orange and 1 lemon",
+          "prepNote": "Finely grated zest",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 110,
+          "metricUnit": "g",
+          "usQty": 4,
+          "usUnit": "oz",
+          "item": "Shredded suet",
+          "prepNote": "",
+          "pantryKey": "beef-dripping-suet",
+          "scalable": true
+        },
+        {
+          "metricQty": 110,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Fresh breadcrumbs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 110,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Plain flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 175,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Soft dark sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Mixed spice",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.5,
+          "usUnit": "tsp",
+          "item": "Grated nutmeg",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Apple",
+          "prepNote": "grated",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Eggs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Brandy butter",
+      "items": [
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "Soft butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 0.5,
+          "usUnit": "cup",
+          "item": "Icing sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 45,
+          "metricUnit": "ml",
+          "usQty": 3,
+          "usUnit": "tbsp",
+          "item": "Brandy",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "8-Hr Overnight Fruit Brandy Steep",
+      "instruction": "Tumble mixed currants, plump raisins, sultanas, halved glacé cherries, blanched chopped almonds, finely grated orange and lemon zests, brandy or stout, and freshly grated sharp apple cleanly inside grand mixing bowl; stir thoroughly, cover snug and leave soaking overnight 8+ hours swelling tender moist.",
+      "timerMinutes": 480,
+      "sensoryCue": "Alcohol darkens richly aromatic warming dry fruit cleanly without wet leftover slop."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Clockwise Stir, Pleated Basin & 6-Hr Initial Steam",
+      "instruction": "Add dry shredded beef kidney suet, fresh crustless white crumbs, plain flour, dark muscovado sugar, mixed spice, freshly grated nutmeg, and lightly beaten eggs into soaked bowl; summon household members stirring strictly clockwise with silent wishes evenly combined. Pack level firmly inside buttered 1.2-litre porcelain basin, top with buttered parchment and foil double-pleated wide across center tied firmly under rim string handle; steam 6 hours gently topping up boiling kettle water faithfully hourly.",
+      "timerMinutes": 375,
+      "sensoryCue": "Rich dense spicy pudding darkens mahogany smooth settling firm without burning dry."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Maturation Store, 2-Hr Reheat Steam & Brandy Flame",
+      "instruction": "Cool bone cold completely, unwrap wet baking parchment replacing neatly with clean dry pleated greaseproof and double foil storing cool dark spot 2–6 weeks feeding teaspoon brandy fortnightly through small skewer vents if desired. On Christmas Day reheat steaming briskly 2 full hours while whipping soft salted butter, sifted icing sugar, and brandy into crisp hard brandy butter. Turn dome neatly out onto hot platter, warm ladle clean brandy over candle flame till faint blue flicker catches, pour flaming dramatically straight atop dome and cut rich slices with cold brandy butter.",
+      "timerMinutes": 125,
+      "sensoryCue": "Shimmering pale blue brandy flames dance across gleaming dark moist spiced jewel sponge melting chilly brandy butter."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Pudding tastes fiercely alcoholic sharp stinging raw burn",
+      "rootCause": "Dumped excessive extra brandy weekly directly onto cool un-rested cake eaten straight away.",
+      "immediateFix": "Feed strictly tiny tablespoon amounts monthly max; remember 2-hour festive steaming evaporates harsh volatile sting softly."
+    },
+    {
+      "symptom": "Hard dry brick shrinking burnt hard inside steamer basin",
+      "rootCause": "Forgot hourly hot kettle refill letting deep boiling steamer pan boil utterly dry.",
+      "immediateFix": "Always set ceramic saucer or crumpled foil rope beneath basin monitoring water depth faithfully every 45–60 min."
+    },
+    {
+      "symptom": "Brandy refuses catching flame atop warm festive platter",
+      "rootCause": "Tried lighting chilly bottle-cold low-proof liqueur directly off spoon.",
+      "immediateFix": "Gently warm pure >=40% ABV Cognac/Brandy inside small steel ladle cleanly over burner 20s just till hot aromatic steam rises BEFORE tipping edge to match flame."
+    }
+  ],
+  "chefTips": [
+    "Placing clean foil sling handles knotted under rim twine saves burnt scalded fingers lifting blazing heavy 1.2 L hot pudding bowls out steamer.",
+    "Leftover slices fried lightly crisp inside foaming salted butter alongside brandy cream taste magical on Boxing Day afternoon."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "beef-dripping-roasting",
+  "pairedRecipeSlugs": [
+    "simnel-cake",
+    "spotted-dick",
+    "bread-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use pure shredded Atora beef or vegetable suet, dark muscovado sugar, stout/Cognac brandy, plump currant-raisin-sultana vine medley, and whole grated nutmeg.",
+    "structuralBreakers": "Never drop wet melting butter blocks trying to steam 6 hours cleanly or light low-proof sugary cordials."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/christmas-pudding-16x9.avif",
+    "hero16x9Webp": "/images/recipes/christmas-pudding-16x9.webp",
+    "card4x3": "/images/recipes/christmas-pudding-4x3.avif",
+    "card4x3Webp": "/images/recipes/christmas-pudding-4x3.webp",
+    "square1x1": "/images/recipes/christmas-pudding-1x1.webp",
+    "ogCard": "/images/og/christmas-pudding.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Christmas Pudding plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/christmas-pudding",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

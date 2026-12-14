@@ -1,0 +1,269 @@
+{
+  "id": "068",
+  "slug": "victoria-sponge",
+  "status": "published",
+  "titleEn": "Victoria Sponge",
+  "titleRegional": "Osborne House, Isle of Wight & WI Tea Tables · Victorian",
+  "pronunciationEn": "[vik-TAW-ree-uh spunj]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Named for Queen Victoria’s afternoon tea preference following Prince Albert’s death, standardised by equal-weight butter, sugar, eggs, and flour.",
+  "spoSummary": "Equal-weight English Victoria Sponge beats softened butter and caster sugar pale ivory for a full 5 minutes before staggering free-range eggs cleanly with folded sifted self-raising flour and milk, baking 25 minutes at 180 °C, cooling 5 min in tins and 20 min wire-rack complete before sandwiching jam and softly whipped cream.",
+  "headnote": "Named strictly after Queen Victoria’s private afternoon tea slice at Osborne House following Prince Albert’s death—and championed forever by Women’s Institute village competitions—true Victoria Sponge turns equal weights of salted-or-unsalted butter, caster sugar, shelled eggs, and sifted self-raising flour into weightless golden crumb through mechanical aeration alone. Skipping straight over creaming steps leaves coarse gummy close texture; beating room-temperature soft butter cleanly against fine caster sugar for a full uninterrupted 5 minutes packs millions of microscopic air bubbles capable of holding slowly added eggs without curdling. Sifting self-raising flour gently in alongside tiny spoonful of milk delivers soft dropping batter baked 24 minutes at 180 °C, cooling utterly 25+ minutes before crowning gently with raspberry jam and whipped cream.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "baking",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "Osborne House, Isle of Wight & WI Tea Tables",
+  "era": "Victorian",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Vegetarian",
+    "Afternoon-Tea",
+    "Flagship"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 25,
+    "cookMinutes": 25,
+    "passiveMinutes": 25,
+    "restSummary": "5-minute initial tin rest followed by 20-minute wire-rack complete cool before sandwiching raspberry jam and whipped cream.",
+    "totalMinutes": 75
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 180,
+      "fanCelsius": 160,
+      "fahrenheit": 350,
+      "gasMark": "Gas 4",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 8,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 225,
+          "metricUnit": "g",
+          "usQty": 8,
+          "usUnit": "oz",
+          "item": "Soft butter",
+          "prepNote": "plus extra for the tins",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 225,
+          "metricUnit": "g",
+          "usQty": 1.25,
+          "usUnit": "cups",
+          "item": "Caster sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "whole",
+          "usQty": 4,
+          "usUnit": "whole",
+          "item": "Large eggs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 225,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "cups",
+          "item": "Self-raising flour",
+          "prepNote": "sifted",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Baking powder",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Caster or icing sugar",
+          "prepNote": "to dust",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Filling",
+      "items": [
+        {
+          "metricQty": 60,
+          "metricUnit": "g",
+          "usQty": 5,
+          "usUnit": "tbsp",
+          "item": "Raspberry jam",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Double cream",
+          "prepNote": "softly whipped",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "5-Min Ivory Butter-Sugar Creaming",
+      "instruction": "Preheat oven to 180 °C / 350 °F (fan 160 °C, gas 4); butter and greaseproof-line two neat 20 cm round sandwich tins. Beat soft room-temp butter and fine caster sugar vigorously 5 full minutes until pale ivory, airy light, and completely doubled fluffy.",
+      "timerMinutes": 8,
+      "sensoryCue": "Pale buttercream whips silky light smelling faintly sweet cream."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Staggered Eggs & Gentle Flour Fold",
+      "instruction": "Beat room-temp eggs in cleanly one at a time chasing each with 1 tbsp sifted flour to hold smooth emulsion unbroken. Sift remaining self-raising flour and baking powder right atop bowl, folding softly with metal spoon and loosening gently with 2 tbsp milk into soft heavy dropping consistency.",
+      "timerMinutes": 6,
+      "sensoryCue": "Aerated satin batter falls effortlessly off lifted edge of spoon cleanly."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "24-Min Even Bake & 25-Min Complete Cool",
+      "instruction": "Divide cleanly level between twin tins, bake 22–25 minutes evenly golden until springy under light fingertip press and edges shrink minutely off tin rims. Rest 5 min inside tins, unmould smoothly atop cooling wire full 20+ minutes bone cold before sandwiching tart raspberry jam and soft-whipped cream topped with fine caster dust.",
+      "timerMinutes": 48,
+      "sensoryCue": "Tender light springy gold crumb sandwiches ruby jam cleanly atop plump snowy cream."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Crumb splits curdled wet like cottage cheese during egg mix",
+      "rootCause": "Cold fridge eggs plunged fast straight into slightly stiff butter-sugar base.",
+      "immediateFix": "Always hold eggs ambient room temp and whisk a tablespoon of measured dry flour immediately with final two eggs."
+    },
+    {
+      "symptom": "Heavy dense sunken middle streak like wet rubber",
+      "rootCause": "Undermixed creaming or knocked trapped air flat banging wet spoon roughly stirring flour.",
+      "immediateFix": "Beat butter+sugar faithfully 5 full min and fold sifted flour patiently via crisp gentle figure-eight blade cuts."
+    },
+    {
+      "symptom": "Whipped cream melts running slippery out sponge edge",
+      "rootCause": "Sandwiched slightly warm freshly pulled sponge straight out oven.",
+      "immediateFix": "Wait strictly full 25 minutes until sponge core cools completely cold before spreading jam and softly whipped cream."
+    }
+  ],
+  "chefTips": [
+    "Women’s Institute orthodox rules strictly prescribe a snowy dust of crunchy fine caster sugar cleanly on top—saving icing sugar purely for lemon cakes.",
+    "Weighing shelled whole eggs directly first (e.g., 4 eggs = ~225 g) then matching flour, sugar, and butter precisely to egg gram guarantees consistent lift."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "5-Min Pale Creaming & Equal Weights",
+      "tempC": 20,
+      "tempF": 68,
+      "textureCue": "Beat soft butter and caster sugar full 5 min ivory-pale before slowly staggering eggs with spoon of flour.",
+      "imageAvif": "/images/process/victoria-sponge-s1.avif",
+      "imageWebp": "/images/process/victoria-sponge-s1.webp",
+      "alt": "Victoria Sponge Stage 1 (5-Min Pale Creaming & Equal Weights): Beat soft butter and caster sugar full 5 min ivory-pale before slowly staggering eggs with spoon of flour."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Flat 180°C Even Twin-Tin Rise",
+      "tempC": 180,
+      "tempF": 350,
+      "textureCue": "24-min even heat produces pale-gold domed tops that spring lightly to finger press and pull clean from tin rims.",
+      "imageAvif": "/images/process/victoria-sponge-s2.avif",
+      "imageWebp": "/images/process/victoria-sponge-s2.webp",
+      "alt": "Victoria Sponge Stage 2 (Flat 180°C Even Twin-Tin Rise): 24-min even heat produces pale-gold domed tops that spring lightly to finger press and pull clean from tin rims."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Zero-Heat Cool Before Cream Sandwich",
+      "tempC": 22,
+      "tempF": 72,
+      "textureCue": "Cool completely on wire rack 20+ min so whipped double cream sits plump atop raspberry jam without weeping.",
+      "imageAvif": "/images/process/victoria-sponge-s3.avif",
+      "imageWebp": "/images/process/victoria-sponge-s3.webp",
+      "alt": "Victoria Sponge Stage 3 (Zero-Heat Cool Before Cream Sandwich): Cool completely on wire rack 20+ min so whipped double cream sits plump atop raspberry jam without weeping."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "scones-clotted-cream",
+    "lemon-drizzle",
+    "battenberg"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use cultured 82% European style butter, fine caster (superfine) baking sugar, self-raising soft flour (or AP + 1.5 tsp baking powder per cup), and tart seedless raspberry jam.",
+    "structuralBreakers": "Never bake with soft oil-based tub margarine spreads (crumb loses signature velvety richness cleanly)."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/victoria-sponge-16x9.avif",
+    "hero16x9Webp": "/images/recipes/victoria-sponge-16x9.webp",
+    "card4x3": "/images/recipes/victoria-sponge-4x3.avif",
+    "card4x3Webp": "/images/recipes/victoria-sponge-4x3.webp",
+    "square1x1": "/images/recipes/victoria-sponge-1x1.webp",
+    "ogCard": "/images/og/victoria-sponge.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Victoria Sponge plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/victoria-sponge",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

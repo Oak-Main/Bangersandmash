@@ -1,0 +1,199 @@
+{
+  "id": "006",
+  "slug": "porridge-honey",
+  "status": "published",
+  "titleEn": "Proper Porridge with Honey",
+  "titleRegional": "Borders & Northern Upland Kitchens · Medieval",
+  "pronunciationEn": "[POR-ij with HUN-ee]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Developed from medieval English pease-pottage stewpots before steel-cut pinhead oats replaced legumes along the Borders.",
+  "spoSummary": "Proper pinhead or coarse rolled oat porridge simmers slowly over the lowest flame for 18 minutes in whole milk with sea salt, followed by a 3-minute lidded off-heat rest that turns coarse oatmeal velvet-creamy before swirling cold cream and English heather honey.",
+  "headnote": "Long before instant microwave packets turned breakfast oats into watery wallpaper paste, upland British and Borders kitchens relied on steel-cut pinhead oats cooked patiently over glowing hob heat. Heating whole milk slowly with coarse oats allows beta-glucan starches to hydrate smoothly without bursting starchy hulls onto the pot floor, while an early pinch of crisp sea salt sharpens creamy sweetness right from the grain core. Equally vital is the off-heat resting beat: pulling the heavy saucepan off the burner with its lid clamped for 3 minutes softens residual chalkiness into silky falling ribbons. In Britain and abroad, finish piping bowls with cold whole milk or cream forming a contrasting moat plus bright floral English honey.",
+  "course": "classic-bangers-and-regional-sausages",
+  "legacyCollection": "breakfast",
+  "region": "scotland-and-borders",
+  "countyOrigin": "Borders & Northern Upland Kitchens",
+  "era": "Medieval",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Whole-Grain",
+    "Under-30-Min"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy"
+  ],
+  "timings": {
+    "prepMinutes": 2,
+    "cookMinutes": 20,
+    "passiveMinutes": 3,
+    "restSummary": "3-minute covered off-heat starch relaxation so pinhead oats turn velvet without chalkiness.",
+    "totalMinutes": 25
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 80,
+          "metricUnit": "g",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Pinhead or rolled porridge oats",
+          "prepNote": "",
+          "pantryKey": "butcher-rusk",
+          "scalable": true
+        },
+        {
+          "metricQty": 600,
+          "metricUnit": "ml",
+          "usQty": 2.5,
+          "usUnit": "cups",
+          "item": "Whole milk (or half milk",
+          "prepNote": "half water)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "tsp",
+          "item": "Sea salt",
+          "prepNote": "Pinch",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "English honey",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Cold milk or cream",
+          "prepNote": "to finish",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 25,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "oz",
+          "item": "Berries, optional",
+          "prepNote": "Generous handful",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Cold Combine & Gradual Heat",
+      "instruction": "Add oats, whole milk (or 50/50 milk-water), and fine sea salt into a cold heavy-bottomed saucepan; bring gradually up to a slow trembling simmer.",
+      "timerMinutes": 5,
+      "sensoryCue": "Gentle tiny rim bubbles form cleanly without scalding dairy skin."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Patient Low Simmer",
+      "instruction": "Cook over lowest flame for 15–18 minutes, stirring continuously with a wooden spurtle or spoon across the pan base so starches thicken velvet smooth.",
+      "timerMinutes": 17,
+      "sensoryCue": "Mixture drops from tilted wooden spoon in slow satin-creamy sheets."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "3-Min Rest & Cold Moat Serve",
+      "instruction": "Clamp lid on and rest 3 full minutes off the hob so residual steam completes starch hydration. Ladle into warm bowls, drizzle English honey, and pour a ring of cold cream around.",
+      "timerMinutes": 3,
+      "sensoryCue": "Warm velvet grain contrasts sharply against cool fresh dairy and golden honey."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Oatmeal sticks and scorches on the pot bottom",
+      "rootCause": "Boiled hard at medium heat or used thin stainless pan.",
+      "immediateFix": "Do not scrape dark pan crust—ladle clean top portion into fresh pot and stir slowly."
+    },
+    {
+      "symptom": "Porridge sets solid like concrete once ladled",
+      "rootCause": "Too few liquids cooked too fiercely; rolled oats absorbed quickly.",
+      "immediateFix": "Whisk 4 tbsp cold milk softly off-heat until loosened back to lazy ripple."
+    },
+    {
+      "symptom": "Tastes flat and starchy despite lots of honey",
+      "rootCause": "Omitted early pinch of sea salt during simmering.",
+      "immediateFix": "Stir a crisp flaky salt pinch straight through hot spoonful to wake dairy sweetness."
+    }
+  ],
+  "chefTips": [
+    "Pre-soak tough steel-cut pinhead oats overnight in fridge milk-water mix to cut morning simmering to 10 minutes.",
+    "Traditional wood spurtle stirring prevents crushing oat hulls while keeping bottom layer silky."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "staffordshire-oatcakes",
+    "crumpets-butter",
+    "scones-clotted-cream"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use coarse Scottish steel-cut pinhead oats or thick-rolled stone-milled porridge oats (organic jumbo oats work well).",
+    "structuralBreakers": "Never use quick-cook dust-fine 1-minute sachet oats—they break immediately into mushy wallpaper paste."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/porridge-honey-16x9.avif",
+    "hero16x9Webp": "/images/recipes/porridge-honey-16x9.webp",
+    "card4x3": "/images/recipes/porridge-honey-4x3.avif",
+    "card4x3Webp": "/images/recipes/porridge-honey-4x3.webp",
+    "square1x1": "/images/recipes/porridge-honey-1x1.webp",
+    "ogCard": "/images/og/porridge-honey.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Proper Porridge with Honey plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/porridge-honey",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

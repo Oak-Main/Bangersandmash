@@ -1,0 +1,230 @@
+{
+  "id": "051",
+  "slug": "mackerel-horseradish",
+  "status": "published",
+  "titleEn": "Smoked Mackerel with Horseradish Cream",
+  "titleRegional": "British Smokehouses · Smokehouse classic",
+  "pronunciationEn": "[SMOHKT MAK-ruhl with HAWS-rad-ish]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rich oil-dense Atlantic mackerel fillets cured over oak chips and balanced sharply with freshly grated English horseradish soured cream.",
+  "spoSummary": "Peppered Smoked Mackerel with Horseradish Cream whisks soured cream cleanly with grated fresh horseradish root, lemon juice, sugar, and salt rested 5 minutes to bloom heat before plating alongside de-skinned oak-cured mackerel, peppery watercress, rye toast, and lemon.",
+  "headnote": "Showcasing British cold and hot oak-smokehouse craft in barely fifteen effortless minutes, rich omega-dense Atlantic mackerel demands clean acid-heat cut rather than creamy blandness. Whisking cooling full-fat soured cream cleanly alongside freshly grated hot horseradish root (or strong pure creamed jar horseradish), bright squeeze lemon juice, and a tiny sugar pinch unlocks allyl isothiocyanate pungency over a quick 5-minute cream rest while thick dark rye toast browns crisp in toaster. Taking two gentle minutes to peel tough papery grey mackerel skin away and sweep fingertip lightly down central spine pin-bone seam guarantees silky clean bites contrasted against lively watercress leaves. Keep mackerel barely cool-room temp so smoky natural fish oils shine melting softly.",
+  "course": "pub-sides-peas-and-pickles",
+  "legacyCollection": "seafood",
+  "region": "east-anglia-and-newmarket",
+  "countyOrigin": "British Smokehouses",
+  "era": "Smokehouse classic",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "No-Cook",
+    "20-Minute",
+    "High-Omega-3"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Fish"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 0,
+    "passiveMinutes": 5,
+    "restSummary": "5-minute horseradish infusion in soured cream with lemon juice while rye toast warms.",
+    "totalMinutes": 20
+  },
+  "temperatures": [
+    {
+      "label": "Chilled Prep & Serving Temperature",
+      "celsius": 4,
+      "fahrenheit": 39,
+      "note": "Hold raw shellfish/dairy cold at <= 4 °C until service; temper aged cheeses to 18 °C (65 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 4,
+          "metricUnit": "whole",
+          "usQty": 4,
+          "usUnit": "whole",
+          "item": "Smoked mackerel fillets",
+          "prepNote": "peppered if possible",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Soured cream",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 38,
+          "metricUnit": "ml",
+          "usQty": 2.5,
+          "usUnit": "tbsp",
+          "item": "Grated fresh horseradish (or creamed)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Squeeze of lemon",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "tsp",
+          "item": "Sugar",
+          "prepNote": "Pinch",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Salt",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 160,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Watercress",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "slices",
+          "usQty": 2,
+          "usUnit": "slices",
+          "item": "Rye or brown bread",
+          "prepNote": "toasted",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Lemon wedges",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "5-Min Horseradish Cream Bloom",
+      "instruction": "In small ceramic bowl whisk soured cream smoothly with fiercely grated fresh horseradish (or clean un-sweetened English horseradish paste), bright fresh lemon juice, tiny pinch caster sugar, and flaky sea salt; leave resting 5 minutes so fierce root pungency integrates evenly.",
+      "timerMinutes": 5,
+      "sensoryCue": "Thick satin pale cream smells crisply nasal spicy lemon-warm."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Skin Peel & Pin-Bone Check",
+      "instruction": "Peel thin grey skin smoothly back from warm or cold peppered smoked mackerel fillets cleanly, break or slice fillets neatly on board sweeping fingertips steadily along central lateral ridge removing any tiny protruding pin bones cleanly.",
+      "timerMinutes": 5,
+      "sensoryCue": "Clean firm silvery oil-rich flaky fillets hold cracked black pepper coating cleanly."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Watercress Tangle & Hot Rye Toast",
+      "instruction": "Toast nutty brown rye or granary bread slices crisp, arrange rinsed chalk-stream watercress neatly onto cool plates alongside mackerel fillets, spoon generous horseradish cream onto rim, and serve with sharp lemon wedges.",
+      "timerMinutes": 5,
+      "sensoryCue": "Crisp peppery leaves and spicy nasal cream slice cleanly through rich smoky fish."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Horseradish sauce tastes mysteriously weak tame sweet",
+      "rootCause": "Grated old dried root weeks early or picked creamy mayo dressing jar instead of fiery root.",
+      "immediateFix": "Mix freshly scraped raw horseradish root or stir ½ tsp hot Colman’s English mustard powder cleanly into cold cream."
+    },
+    {
+      "symptom": "Soured cream splits runny watery over hot plate",
+      "rootCause": "Plated icy watery curd straight against steaming fish or melted toast.",
+      "immediateFix": "Whip thick full-fat 18%+ British soured cream or creme fraiche cleanly leaving toast crisp beside plate."
+    },
+    {
+      "symptom": "Stiff dry bony surprise midway through starter",
+      "rootCause": "Forgot quick central spine sweep along mackerel middle.",
+      "immediateFix": "Run finger firmly along lateral muscle fold removing fine pin-bones gently with fish tweezers."
+    }
+  ],
+  "chefTips": [
+    "Hot-smoked mackerel fillets taste richest served lightly cool room temperature rather than stone-cold straight out of chill.",
+    "Thinly sliced pickled baby beetroot or crunchy granny smith matchsticks sit wondrously alongside plate garnish."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Keep fresh fish/shellfish chilled <= 4 °C prior to cooking or shucking; serve dressed shellfish immediately over ice and verify cooked reheated fish reaches >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "kippers-butter",
+    "potted-shrimps",
+    "watercress-soup"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose natural hot-smoked cracked-pepper Atlantic mackerel fillets (or smoked trout fillets) with fresh horseradish + sour cream.",
+    "structuralBreakers": "Never substitute cheap tin tomato-sauce mackerel or sweetened mayo salad coleslaw dressings."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/mackerel-horseradish-16x9.avif",
+    "hero16x9Webp": "/images/recipes/mackerel-horseradish-16x9.webp",
+    "card4x3": "/images/recipes/mackerel-horseradish-4x3.avif",
+    "card4x3Webp": "/images/recipes/mackerel-horseradish-4x3.webp",
+    "square1x1": "/images/recipes/mackerel-horseradish-1x1.webp",
+    "ogCard": "/images/og/mackerel-horseradish.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Smoked Mackerel with Horseradish Cream plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/mackerel-horseradish",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

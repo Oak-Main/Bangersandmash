@@ -1,0 +1,237 @@
+{
+  "id": "061",
+  "slug": "cauliflower-cheese",
+  "status": "published",
+  "titleEn": "Cauliflower Cheese",
+  "titleRegional": "Victorian Roast Sideboards · Victorian",
+  "pronunciationEn": "[KOL-i-flow-uh cheez]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Elevated humble boiled brassica in Mrs Beeton’s Victorian kitchen by blanketing steamed florets in English-mustard cheddar mornay.",
+  "spoSummary": "Sunday Cauliflower Cheese steams separated whole cauliflower florets strictly 4 minutes crisp-tender before standing 5 minutes steaming utterly bone-dry in a colander so watery veg never splits silky English-mustard aged Cheddar mornay sauce baked bubbling bronze under crispy breadcrumbs at 200 °C for 25 minutes.",
+  "headnote": "Routinely eclipsing roast beef itself across traditional English pub carveries, rich Cauliflower Cheese turns disastrously watery unless you tame brassica steam condensation rigorously beforehand. Boiling whole heads recklessly leaves mushy grey soup puddles weeping directly under glossy cheddar mornay sauce mid-bake; breaking florets evenly chunky and steaming gently (rather than dunking soft) for strictly 4–5 minutes until crisp knife-point resistance remains leaves stalks structural—followed by a crucial 5-minute colander steam-dry window letting every stray droplet evaporate clean into kitchen air. Meanwhile whisking butter, plain flour, whole milk, sharp Colman’s English mustard, white pepper, and freshly grated aged clothbound cheddar OFF heat creates satin cheese velvet baked crisp beneath buttery crumb.",
+  "course": "onion-gravies-ale-jus-and-liquor",
+  "legacyCollection": "sides",
+  "region": "lincolnshire-and-midlands",
+  "countyOrigin": "Victorian Roast Sideboards",
+  "era": "Victorian",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Sunday-Roast"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Mustard"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 35,
+    "passiveMinutes": 10,
+    "restSummary": "5-minute colander steam-drain so watery florets never thin sauce, plus 5-minute bubbling rest out of the oven.",
+    "totalMinutes": 60
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "gasMark": "Gas 6",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Large cauliflower",
+          "prepNote": "broken into large florets",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.25,
+          "usUnit": "oz",
+          "item": "Mature cheddar",
+          "prepNote": "grated, plus 40g for the top",
+          "pantryKey": "glamorgan-caerphilly-expat",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "tsp",
+          "item": "Nutmeg",
+          "prepNote": "Pinch",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Salt and white pepper",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Breadcrumbs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Béchamel",
+      "items": [
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 600,
+          "metricUnit": "ml",
+          "usQty": 2.5,
+          "usUnit": "cups",
+          "item": "Milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "English mustard",
+          "prepNote": "",
+          "pantryKey": "english-mustard",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "4-Min Crisp Steam & 5-Min Colander Dry",
+      "instruction": "Preheat oven to 200 °C / 400 °F (fan 180 °C, gas 6). Break cauliflower evenly into crisp chunky florets including tender peeled stalk bites; steam (or minimal-water boil) strictly 4–5 minutes just crisp-tender, tip swiftly into wide mesh colander and leave steaming bone-dry full 5 minutes untouched.",
+      "timerMinutes": 10,
+      "sensoryCue": "Bright ivory cauliflower florets hold clean firm shape emitting steam without soggy dampness."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "English Mustard Cheddar Mornay Sauce",
+      "instruction": "Melt salted butter gently, stir flour 2 min sandy, then whisk hot whole milk slowly inside over medium-low heat simmering steadily 3 minutes smooth thick. Lift completely off heat and fold sharp English mustard paste, fresh nutmeg grating, white pepper, and three-quarters freshly grated mature Cheddar cleanly into creamy glossy sauce.",
+      "timerMinutes": 8,
+      "sensoryCue": "Glossy gold silky cheddar mornay slides smoothly off wooden spoon cleanly."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "200°C Bronze Bubble & 5-Min Table Rest",
+      "instruction": "Arrange completely steam-dried cauliflower neatly inside shallow buttered oven dish, ladle molten mustard cheese sauce across covering tips fully, scatter remaining Cheddar + crisp white crumbs over crust, and bake 20–25 minutes bubbling deep bronze. Rest 5 min before serving hot.",
+      "timerMinutes": 30,
+      "sensoryCue": "Toasted crunchy gold cheese crust cracks nicely revealing crisp intact tender florets inside lush thick sauce."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Watery grey curdled fluid pooling around bottom edges",
+      "rootCause": "Skipped mandatory 5-minute dry colander steam drain or boiled whole soggy stalks 12+ minutes.",
+      "immediateFix": "Steam crisp 4 min only and let drained cauliflower sit hot open air 5 full minutes steaming bone-dry first."
+    },
+    {
+      "symptom": "Grainy oily lumpy cheddar sauce crust",
+      "rootCause": "Used starchy bagged shredded cheddar or boiled raw grated cheddar furiously over flame.",
+      "immediateFix": "Always shred fresh block cheddar off heat into simmered roux."
+    },
+    {
+      "symptom": "Pale flat white sauce tasting heavily milky",
+      "rootCause": "Left out key sharp English mustard paste and grating of whole nutmeg.",
+      "immediateFix": "Add 1 generous tsp hot Colman’s mustard + subtle fresh nutmeg awakening dairy fats completely."
+    }
+  ],
+  "chefTips": [
+    "Never throw away crisp inner light green cauliflower leaves—steamed briefly alongside florets and arranged underneath sauce they add glorious buttery bite.",
+    "Add crisp fried smoked bacon lardons across top crumb for indulgent Tuesday main-course supper."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "glamorgan-caerphilly-expat",
+  "pairedRecipeSlugs": [
+    "roast-beef-yorkshire",
+    "cottage-pie",
+    "roast-potatoes"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use dense sweet head crisp white cauliflower, sharp aged clothbound Cheddar (or 20% tangy Gruyère mixed in), and genuine hot Colman’s English mustard.",
+    "structuralBreakers": "Never use thawed wet frozen mushy cauliflower chunks or processed plastic American cheddar sauce jars."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/cauliflower-cheese-16x9.avif",
+    "hero16x9Webp": "/images/recipes/cauliflower-cheese-16x9.webp",
+    "card4x3": "/images/recipes/cauliflower-cheese-4x3.avif",
+    "card4x3Webp": "/images/recipes/cauliflower-cheese-4x3.webp",
+    "square1x1": "/images/recipes/cauliflower-cheese-1x1.webp",
+    "ogCard": "/images/og/cauliflower-cheese.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Cauliflower Cheese plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/cauliflower-cheese",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

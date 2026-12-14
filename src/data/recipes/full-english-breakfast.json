@@ -1,0 +1,295 @@
+{
+  "id": "001",
+  "slug": "full-english-breakfast",
+  "status": "published",
+  "titleEn": "The Full English Breakfast",
+  "titleRegional": "England-wide · Victorian",
+  "pronunciationEn": "[fuhl ING-glish BREK-fuhst]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Standardised in Victorian country houses before spreading through Edwardian hotels and working-men caffs as an all-in-one hot breakfast.",
+  "spoSummary": "A proper Full English breakfast cooks thick coarse-cut pork sausages slowly from a cool cast-iron pan to reach 75 °C (167 °F) without splitting their hog casings, crisps dry-cured back bacon alongside Bury black pudding, sears halved plum tomatoes in the rendered dripping, and finishes British Lion eggs last onto preheated 80 °C plates.",
+  "headnote": "Born in Victorian country houses and honed inside British transport cafés, the Full English succeeds on thermal sequence rather than kitchen speed. Thick Cumberland or Lincolnshire sausages must start in a gentle, unpricked cast-iron pan around 155 °C (310 °F) so pork collagen melts gradually inside intact hog casings until probing 75 °C (167 °F) for 30 seconds, followed by a brief warming rest. Dry-cured back bacon then enters without boiling out grey brine foam, while 2 cm Bury black pudding discs blister crusted edges without turning chalky. Seared tomatoes, sautéed mushrooms, crisp dripping-fried bread, and British Lion eggs cooked in the final two minutes land onto preheated plates together. Outside the UK, source unlinked coarse pork bangers with traditional biscuit rusk and ask for loin-and-belly back bacon instead of thin streaky slices.",
+  "course": "classic-bangers-and-regional-sausages",
+  "legacyCollection": "breakfast",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "England-wide (Victorian Coffee-House & Rail-Hotel Tradition)",
+  "era": "Victorian",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "High-Protein",
+    "Single-Skillet",
+    "UK FSA Verified"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "passiveMinutes": 5,
+    "restSummary": "5-minute low-oven warming rest for bangers, back bacon, and black pudding while eggs cook last to exact order.",
+    "totalMinutes": 35
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Sausage & Pudding Core Target",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Confirm centre core reaches 75 °C (167 °F) for 30s (or 70 °C held 2 min); start bangers slow at 155 °C (310 °F) unpricked."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 4,
+          "metricUnit": "rashers",
+          "usQty": 4,
+          "usUnit": "rashers",
+          "item": "Dry-cured back bacon",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "whole",
+          "usQty": 4,
+          "usUnit": "whole",
+          "item": "Pork sausages (Cumberland or Lincolnshire)",
+          "prepNote": "",
+          "pantryKey": "cumberland-pgi-coil",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "slices",
+          "usQty": 2,
+          "usUnit": "slices",
+          "item": "Black pudding",
+          "prepNote": "",
+          "pantryKey": "bury-black-pudding-chub",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Large free-range eggs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14,
+          "usUnit": "oz (1 can)",
+          "item": "Baked beans",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Tomatoes",
+          "prepNote": "halved",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "whole",
+          "usQty": 4,
+          "usUnit": "whole",
+          "item": "Button mushrooms",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "slices",
+          "usQty": 2,
+          "usUnit": "slices",
+          "item": "White bread",
+          "prepNote": "fried in dripping",
+          "pantryKey": "beef-dripping-suet",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Beef dripping or vegetable oil",
+          "prepNote": "",
+          "pantryKey": "beef-dripping-suet",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Butter",
+          "prepNote": "brown sauce and tea, to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Cool-Pan Sausage Render",
+      "instruction": "Warm a heavy 30 cm frying pan with half the beef dripping over medium-low heat (155 °C / 310 °F). Lay in the unpricked sausages and roll gently for 14–16 minutes until evenly burnished and holding a 75 °C (167 °F) internal core temperature for 30 seconds.",
+      "timerMinutes": 15,
+      "sensoryCue": "Skins turn taut chestnut bronze with clear sputtering fat rather than burst seam juice."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Back Bacon & Black Pudding",
+      "instruction": "Push the cooked sausages onto a warm platter inside an 80 °C (175 °F) oven for a 5-minute warming rest. Lay dry-cured back bacon rashers and 2 cm Bury black pudding rounds into the rendered pork dripping; fry 3 minutes per side before transferring to rest warm.",
+      "timerMinutes": 6,
+      "sensoryCue": "Bacon fat turns lacy amber while black pudding surfaces crust crisp without drying inside."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Tomatoes, Mushrooms & Beans",
+      "instruction": "Set halved tomatoes cut-side down alongside whole chestnut or button mushrooms; sear undisturbed 4 minutes until caramelised while warming baked beans gently over low heat so their tomato liquor thickens rather than splits.",
+      "timerMinutes": 4,
+      "sensoryCue": "Tomato cut faces blister deep red-brown and absorb toasted savoury pork fond."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Fried Bread & Last-Minute Eggs",
+      "instruction": "Crisp day-old white bread 90 seconds per side in the remaining dripping, lift onto preheated plates, then crack in British Lion eggs last and spoon hot butter over the set whites.",
+      "timerMinutes": 3,
+      "sensoryCue": "Egg whites set clean opaque-gold underneath while yolks remain glossy and liquid."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Sausage skins split violently in the pan",
+      "rootCause": "High starter heat rapidly boiled water inside the casing before collagen softened, or skins were pricked with a fork.",
+      "immediateFix": "Drop burner to medium-low immediately, stop pricking links, and baste gently with pan dripping."
+    },
+    {
+      "symptom": "White milky scum pools around cooking bacon",
+      "rootCause": "Wet brine-injected supermarket bacon steamed instead of frying.",
+      "immediateFix": "Pat rashers dry on kitchen towel before hitting heat and spoon out pooled liquid once it evaporates."
+    },
+    {
+      "symptom": "Beans and fried bread turn lukewarm before plating",
+      "rootCause": "Eggs were fried too early and held while heavy meats finished.",
+      "immediateFix": "Hold seared sausages and bacon at 80 °C (175 °F) while bread fries and eggs cook in the last 90 seconds."
+    }
+  ],
+  "chefTips": [
+    "Preheat dinner plates at 80 °C (175 °F) for 10 minutes; a cold ceramic plate steals heat from eggs and beans within sixty seconds.",
+    "Only fry un-toasted day-old white bread in clear bacon/sausage dripping—stale crumb absorbs half as much grease as soft loaf slices."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": true,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "UK FSA Pork & Sausage Standard: probe sausage or pork core to >= 75 °C (167 °F) for 30s (or 70 °C / 2 min) with zero pink juices, then honour rest window.",
+    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+  },
+  "plateSystem": {
+    "anchorRole": "Coarse Cumberland/Lincolnshire sausages & dry-cured back bacon seared slow in their own fat.",
+    "mashSlug": "bubble-and-squeak",
+    "mashNote": "Day-old white bread fried crisp in rendered bacon dripping (or weekend bubble-and-squeak cakes) to trap yolk.",
+    "gravySlug": "onion-gravy",
+    "gravyNote": "Reduced baked-bean tomato liquor and tamarind brown sauce stand in for morning pub gravy.",
+    "sideCutSlug": "mushy-peas",
+    "sideCutNote": "Seared vine-plum tomatoes cut-side down and sautéed field mushrooms cut rich pork fat cleanly.",
+    "combinedPrepOrder": [
+      "Warm plates at 80°C (175°F) and start thick sausages cold-pan 14 minutes before target breakfast.",
+      "Add dry-cured back bacon and 2 cm black pudding slices for 6–8 minutes total; rest meats warm.",
+      "Halved plum tomatoes cut-side down and mushrooms take 4 minutes in rendered pork dripping.",
+      "Fry white bread crisp 90 seconds per side, then fry British Lion eggs last onto preheated plates."
+    ]
+  },
+  "butcherSpecKey": "cumberland-pgi-coil",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Cold Cast-Iron Render & Unpricked Skin",
+      "tempC": 155,
+      "tempF": 310,
+      "textureCue": "Begin thick pork bangers in barely warmed dripping; casings tighten taut without splitting or steaming water out.",
+      "imageAvif": "/images/process/full-english-breakfast-s1.avif",
+      "imageWebp": "/images/process/full-english-breakfast-s1.webp",
+      "alt": "The Full English Breakfast Stage 1 (Cold Cast-Iron Render & Unpricked Skin): Begin thick pork bangers in barely warmed dripping; casings tighten taut without splitting or steaming water out."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Single-Pan Zone Searing & Bean Simmer",
+      "tempC": 175,
+      "tempF": 345,
+      "textureCue": "Bacon fat crisps lace-gold at edges, sliced Bury pudding crusts 3 min per side, cut tomatoes caramelise face-down.",
+      "imageAvif": "/images/process/full-english-breakfast-s2.avif",
+      "imageWebp": "/images/process/full-english-breakfast-s2.webp",
+      "alt": "The Full English Breakfast Stage 2 (Single-Pan Zone Searing & Bean Simmer): Bacon fat crisps lace-gold at edges, sliced Bury pudding crusts 3 min per side, cut tomatoes caramelise face-down."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "FSA 75°C Core Hold & Warmed-Plate Rest",
+      "tempC": 75,
+      "tempF": 167,
+      "textureCue": "Probe sausage cores at 75°C for 30s and rest 5 min in an 80°C low oven while lacy-edged eggs fry last.",
+      "imageAvif": "/images/process/full-english-breakfast-s3.avif",
+      "imageWebp": "/images/process/full-english-breakfast-s3.webp",
+      "alt": "The Full English Breakfast Stage 3 (FSA 75°C Core Hold & Warmed-Plate Rest): Probe sausage cores at 75°C for 30s and rest 5 min in an 80°C low oven while lacy-edged eggs fry last."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "black-pudding-egg-toast",
+    "bacon-butty",
+    "crumpets-butter"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Combine Canadian back bacon with pork belly or substitute British coarse bangers with butcher coarse-ground sage-pepper hog-casing links.",
+    "structuralBreakers": "Never substitute sweet maple-flavoured breakfast links or water-pumped turkey bacon; both skew caramelisation and fat depth."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/full-english-breakfast-16x9.avif",
+    "hero16x9Webp": "/images/recipes/full-english-breakfast-16x9.webp",
+    "card4x3": "/images/recipes/full-english-breakfast-4x3.avif",
+    "card4x3Webp": "/images/recipes/full-english-breakfast-4x3.webp",
+    "square1x1": "/images/recipes/full-english-breakfast-1x1.webp",
+    "ogCard": "/images/og/full-english-breakfast.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "The Full English Breakfast plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/full-english-breakfast",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

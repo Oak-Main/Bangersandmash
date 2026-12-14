@@ -1,0 +1,262 @@
+{
+  "id": "031",
+  "slug": "fish-and-chips",
+  "status": "published",
+  "titleEn": "Fish & Chips",
+  "titleRegional": "Lancashire & East End Coastal Frying Ranges · Victorian (1860s)",
+  "pronunciationEn": "[fish uhn chips]",
+  "speechLang": "en-GB",
+  "etymologyNote": "1860s fusion combining Sephardic-London fried fish with northern chipped potatoes, famously shielded from World War II rationing by Winston Churchill.",
+  "spoSummary": "Chippy-grade Fish & Chips pairs twice-cooked Maris Piper batons—soaked 30 minutes to wash excess sugar, blanched pale at 130 °C, rested 5 minutes, and refried crisp at 190 °C—alongside flaky white cod dipped in ice-cold lager batter fried 7 minutes at 180 °C and drained on a wire rack.",
+  "headnote": "Saved from wartime rationing lists to preserve national morale, classic coastal Fish & Chips relies entirely on temperature separation and starch dehydration across two distinct frying baths. Thick-cut Maris Piper batons must soak 30 minutes inside cold water before drying utterly bone-dry so surface sugars never scorch black early during soft 130 °C (265 °F) blanching; cooling blanched chips cleanly allows cooked gelatinised starches to set into micro-crusts waiting to shatter crisp during the roaring 190 °C (375 °F) second drop. Meanwhile, whisking plain flour briskly with icy-cold lager moments before dipping salted flour-dusted cod triggers thermal shock at 180 °C (355 °F)—locking brittle airy gold armour safely round moist pearly fillets drained strictly over open wire racks beside vinegar and marrowfat peas.",
+  "course": "potato-mash-architectures",
+  "legacyCollection": "pub",
+  "region": "east-anglia-and-newmarket",
+  "countyOrigin": "Lancashire & East End Coastal Frying Ranges (1860s)",
+  "era": "Victorian (1860s)",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Flagship",
+    "Coastal-Classic"
+  ],
+  "allergens": [
+    "Gluten",
+    "Fish",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 20,
+    "cookMinutes": 25,
+    "passiveMinutes": 35,
+    "restSummary": "30-minute cold chip starch rinse plus 5-minute wire-rack drainage after 130°C blanch and 180°C batter fry.",
+    "totalMinutes": 80
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14,
+          "usUnit": "oz",
+          "item": "Skinless cod or haddock fillets",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Beef dripping or sunflower oil",
+          "prepNote": "for frying",
+          "pantryKey": "beef-dripping-suet",
+          "scalable": false
+        },
+        {
+          "metricQty": 160,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Mushy peas",
+          "prepNote": "tartare sauce, lemon, malt vinegar — to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "Batter",
+      "items": [
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 1.25,
+          "usUnit": "cups",
+          "item": "Plain flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Baking powder",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Very cold lager",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "tsp",
+          "item": "Salt",
+          "prepNote": "Pinch",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Chips",
+      "items": [
+        {
+          "metricQty": 800,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "lb",
+          "item": "Maris Piper potatoes",
+          "prepNote": "cut thick",
+          "pantryKey": "maris-piper-king-edward",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "30-Min Chip Rinse & Soft 130°C Blanch",
+      "instruction": "Slice Maris Piper potatoes into thick even 1.5 cm batons, soak 30 minutes in icy water, drain, and pat utterly bone-dry inside clean tea towels. Heat pure dripping or sunflower oil to 130 °C (265 °F) and fry chips 6–8 minutes pale soft without colour; drain onto wide lined tray and rest 5 minutes.",
+      "timerMinutes": 38,
+      "sensoryCue": "Potatoes turn uniformly velvety soft inside pale cream outer skin without crisp edges."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Ice-Cold Lager Batter & 180°C Fish Fry",
+      "instruction": "Raise fryer oil cleanly to 180 °C (355 °F). Whisk plain flour, baking powder, and salt, pouring icy lager in briskly leaving pea-sized lumps cleanly intact. Pat thick cod fillets bone-dry, dredge lightly in dusted plain flour, plunge cleanly through cold batter, and lower smoothly away from you frying 6–8 minutes deep amber crisp; drain atop wire rack.",
+      "timerMinutes": 10,
+      "sensoryCue": "Airy blistered batter sings brittle crackle over opaque pearly cod flakes."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "190°C Crisp Chip Refry & Malt Vinegar",
+      "instruction": "Crank oil sharply to 190 °C (375 °F), drop rested blanched chips back in for 3–4 minutes until audible bronze crunch sounds cleanly, drain briefly over wire basket, salt lavishly, douse generously with brewed barley malt vinegar, and serve hot beside marrowfat mushy peas and lemon.",
+      "timerMinutes": 5,
+      "sensoryCue": "Shattering crisp outside batons crack cleanly to soft steaming starch centres."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Batter slips cleanly off fish fillets like loose soggy blanket",
+      "rootCause": "Skipped patting wet cod bone-dry and omitted light dry plain-flour pre-dredge before batter dip.",
+      "immediateFix": "Always dry fish surfaces crisply on paper, dust light dry plain flour evenly, shake excess, and immediately dunk chilled batter."
+    },
+    {
+      "symptom": "Soft limp steamed chips collapsing within two minutes",
+      "rootCause": "Attempted single-stage fry or drained thick fish on soggy grease-trapped kitchen paper.",
+      "immediateFix": "Strictly observe double-fry temperatures (130 °C blanch then 190 °C crisp) and rest finished fried food solely over airy metal wire racks."
+    },
+    {
+      "symptom": "Thick doughy heavy breading instead of glass crackle",
+      "rootCause": "Mixed smooth resting pancake batter early at room temperature instead of ice-cold lager shock.",
+      "immediateFix": "Keep lager bottle icy in freezer 20 min before dunking directly into hot vat within 3 minutes."
+    }
+  ],
+  "chefTips": [
+    "Traditional Yorkshire chip shops swear solely by clarified pure beef dripping yielding unmatched nutty aroma and golden glass armour.",
+    "Hold finished cod fillets warm inside a 100 °C low oven on an open wire cooling rack while crisp second chip fry finishes in 3 minutes."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "maris-piper-king-edward",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "30-Min Chip Rinse & 130°C Soft Blanch",
+      "tempC": 130,
+      "tempF": 265,
+      "textureCue": "Dry thick-cut Maris Pipers blanch pale soft at 130°C for 6–8 min so second fry forms glassy armour.",
+      "imageAvif": "/images/process/fish-and-chips-s1.avif",
+      "imageWebp": "/images/process/fish-and-chips-s1.webp",
+      "alt": "Fish & Chips Stage 1 (30-Min Chip Rinse & 130°C Soft Blanch): Dry thick-cut Maris Pipers blanch pale soft at 130°C for 6–8 min so second fry forms glassy armour."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Ice-Cold Lager Batter & 180°C Lowering",
+      "tempC": 180,
+      "tempF": 355,
+      "textureCue": "Whisk icy lager into plain flour moments before lowering floured cod tail-first into smoking dripping/oil.",
+      "imageAvif": "/images/process/fish-and-chips-s2.avif",
+      "imageWebp": "/images/process/fish-and-chips-s2.webp",
+      "alt": "Fish & Chips Stage 2 (Ice-Cold Lager Batter & 180°C Lowering): Whisk icy lager into plain flour moments before lowering floured cod tail-first into smoking dripping/oil."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "190°C Crisp Refry & Wire-Rack Drain",
+      "tempC": 190,
+      "tempF": 375,
+      "textureCue": "Crisp blanched chips 3 min at 190°C while coated fillets drain crisp on wire rack—never soggy paper.",
+      "imageAvif": "/images/process/fish-and-chips-s3.avif",
+      "imageWebp": "/images/process/fish-and-chips-s3.webp",
+      "alt": "Fish & Chips Stage 3 (190°C Crisp Refry & Wire-Rack Drain): Crisp blanched chips 3 min at 190°C while coated fillets drain crisp on wire rack—never soggy paper."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "mushy-peas",
+    "scampi-chips",
+    "piccalilli"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use wild Alaskan cod, haddock, or Atlantic pollock fillets paired with high-starch Idaho Russet potatoes and pilsner/lager.",
+    "structuralBreakers": "Never fry creamy pale chips inside low-smoke virgin olive oil or use waxy yellow boiling potatoes (turn burnt brown limp)."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/fish-and-chips-16x9.avif",
+    "hero16x9Webp": "/images/recipes/fish-and-chips-16x9.webp",
+    "card4x3": "/images/recipes/fish-and-chips-4x3.avif",
+    "card4x3Webp": "/images/recipes/fish-and-chips-4x3.webp",
+    "square1x1": "/images/recipes/fish-and-chips-1x1.webp",
+    "ogCard": "/images/og/fish-and-chips.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Fish & Chips plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/fish-and-chips",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

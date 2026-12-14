@@ -1,0 +1,242 @@
+{
+  "id": "037",
+  "slug": "hunters-chicken",
+  "status": "published",
+  "titleEn": "Hunter’s Chicken",
+  "titleRegional": "1990s British Pub Menus · 1990s pub board",
+  "pronunciationEn": "[HUN-tuhz CHIK-in]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Modern British chain-pub staple marrying French \"poulet chasseur\" name with smokehouse streaky bacon, sweet-tangy glaze, and molten cheddar.",
+  "spoSummary": "Gastropub Hunter’s Chicken wraps seasoned boneless chicken breasts tightly in dry-cured smoked streaky bacon roasted 20 minutes at 200 °C, coats thickly with reduced cider-Worcestershire passata barbecue glaze and mature grated cheddar, bakes further 15 minutes until >= 74 °C (165 °F) core, and rests 5 minutes.",
+  "headnote": "Born onto 1990s British tavern boards as hearty comfort dining rather than classic French chasseur, proper Hunter’s Chicken upgrades fast commercial chain sauces through crisp dry-cured streaky bacon wrapping and homemade smoky cider-vinegar glaze. Wrapping lean boneless poultry breasts neatly inside overlapping strips of smoky streaky bacon creates a protective fat basting jacket that prevents breast proteins from drying stringy at 200 °C (400 °F) while bacon renders golden edges cleanly. Simmering strained passata separately with dark brown sugar, crisp cider vinegar, Worcestershire sauce, and smoky Spanish paprika condenses shiny thick barbecue lustre instead of burning wet over cold meat. Bake briskly beneath blanket of sharp aged English cheddar until core hits UK FSA 74 °C (165 °F) cleanly, resting 5 minutes beside crisp chips and buttered garden peas.",
+  "course": "classic-bangers-and-regional-sausages",
+  "legacyCollection": "pub",
+  "region": "scotland-and-borders",
+  "countyOrigin": "1990s British Pub Menus",
+  "era": "1990s pub board",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Weeknight-Hit",
+    "UK FSA Verified"
+  ],
+  "allergens": [
+    "Dairy",
+    "Fish",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 35,
+    "passiveMinutes": 5,
+    "restSummary": "5-minute resting window after verifying 74°C (165°F) chicken breast core beneath bubbling mature cheddar.",
+    "totalMinutes": 55
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "gasMark": "Gas 6",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    },
+    {
+      "label": "UK FSA Poultry Safety Target",
+      "celsius": 74,
+      "fahrenheit": 165,
+      "note": "Confirm deepest poultry muscle clear of bone reaches 74 °C (165 °F) before resting."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 4,
+          "metricUnit": "whole",
+          "usQty": 4,
+          "usUnit": "whole",
+          "item": "Chicken breasts",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 8,
+          "metricUnit": "rashers",
+          "usQty": 8,
+          "usUnit": "rashers",
+          "item": "Smoked streaky bacon",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.25,
+          "usUnit": "oz",
+          "item": "Mature cheddar",
+          "prepNote": "grated",
+          "pantryKey": "glamorgan-caerphilly-expat",
+          "scalable": true
+        },
+        {
+          "metricQty": 160,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Chips and peas",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "Sauce",
+      "items": [
+        {
+          "metricQty": 150,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Passata",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 36,
+          "metricUnit": "g",
+          "usQty": 3,
+          "usUnit": "tbsp",
+          "item": "Brown sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Cider vinegar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Worcestershire sauce",
+          "prepNote": "",
+          "pantryKey": "worcestershire-mushroom",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Smoked paprika",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Smoky Bacon Wrap & 20-Min Initial Roast",
+      "instruction": "Preheat oven to 200 °C / 400 °F (fan 180 °C, gas 6). Wrap each seasoned chicken breast spirally inside 2 taut rashers smoked streaky bacon tucked cleanly seam-down in baking dish; roast 20 minutes until bacon begins bronzing.",
+      "timerMinutes": 20,
+      "sensoryCue": "Pork dripping sizzles gently round breast keeping interior taut juicy."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Simmer Homemade Pub Barbecue Glaze",
+      "instruction": "While chicken roasts, gently simmer passata, soft brown sugar, tangy cider vinegar, Worcestershire sauce, and sweet smoked paprika 10 minutes in a small saucepan until spoon-thick shiny glaze coats.",
+      "timerMinutes": 10,
+      "sensoryCue": "Bubbling vinegar-sugar tomato glaze thickens fragrant glossy mahogany."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Cheddar Blanket, 74°C Core & 5-Min Rest",
+      "instruction": "Spoon thick glossy glaze generously across crisp bacon chicken tops, crown thickly with freshly grated mature cheddar, and bake 12–15 minutes further until cheese blisters brown-spotted and deepest breast centre verifies UK FSA 74 °C (165 °F). Rest 5 minutes before serving alongside hot chips.",
+      "timerMinutes": 20,
+      "sensoryCue": "Golden melted aged cheddar hugs smoky crisp bacon without leaking excess water."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Pale limp steamed bacon sagging soggy underneath cheese",
+      "rootCause": "Dumped wet sauce + heavy cheese across raw pale bacon straight from minute one.",
+      "immediateFix": "Always pre-roast bare bacon-wrapped chicken full 20 min before ladling sticky glaze and grated cheddar."
+    },
+    {
+      "symptom": "Dry chalky breast fibres beneath nicely melted cheese",
+      "rootCause": "Left small fillets roaring 45+ minutes without probing 74 °C core.",
+      "immediateFix": "Use crisp digital probe straight from side seam pulling out cleanly at 74 °C, resting 5 min to rehydrate."
+    },
+    {
+      "symptom": "Orange oily puddle separates around sauce tray",
+      "rootCause": "Used oily cheap yellow mild cheddar or didn’t skim excess rendered bacon oil midway.",
+      "immediateFix": "Tip away any excess tray bacon oil cleanly after 20-min bake before applying glaze."
+    }
+  ],
+  "chefTips": [
+    "Thickly grated extra-mature clothbound cheddar grips sauce far cleaner than watery pre-bagged shredded cheddar.",
+    "Slip freshly sliced red onion rings under cheddar melt for subtle sweetness."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": true,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "UK FSA & food-safety standard: probe thickest poultry muscle away from bone to >= 74 °C (165 °F) / 75 °C prior to resting and serving.",
+    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "gammon-egg-chips",
+    "onion-gravy",
+    "mushy-peas"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Combine skinless poultry breasts, standard American smokehouse streaky bacon strips, strained tomato purée (passata), and sharp aged cheddar.",
+    "structuralBreakers": "Never wrap thin turkey bacon or douse straight from sugary corn-syrup BBQ squeeze bottles."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/hunters-chicken-16x9.avif",
+    "hero16x9Webp": "/images/recipes/hunters-chicken-16x9.webp",
+    "card4x3": "/images/recipes/hunters-chicken-4x3.avif",
+    "card4x3Webp": "/images/recipes/hunters-chicken-4x3.webp",
+    "square1x1": "/images/recipes/hunters-chicken-1x1.webp",
+    "ogCard": "/images/og/hunters-chicken.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Hunter’s Chicken plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/hunters-chicken",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

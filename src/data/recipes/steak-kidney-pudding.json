@@ -1,0 +1,261 @@
+{
+  "id": "029",
+  "slug": "steak-kidney-pudding",
+  "status": "published",
+  "titleEn": "Steak & Kidney Pudding",
+  "titleRegional": "Victorian Thames Coaching Inns & The Cheshire Cheese · Victorian",
+  "pronunciationEn": "[stayk uhnd KID-nee PUD-ing]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Victorian Fleet Street tavern showstopper encased in pillowy shredded beef-suet pastry steamed continuously for 4 hours inside a ceramic basin.",
+  "spoSummary": "Victorian Steak & Kidney Pudding binds shredded beef suet and self-raising flour into soft pastry inside a greased basin packed tightly with raw floured chuck, trimmed kidneys, onions, and stock, steamed continuously 4 hours until pale velvety suet flows rich gravy upon first slice, resting 10 minutes.",
+  "headnote": "Preserved fondly on Fleet Street tavern menus since the Victorian era, traditional steamed Steak & Kidney Pudding contrasts starkly against baked crisp pastry pies by harnessing pure shredded beef suet hydration. Binding dry kidney suet grains gently with self-raising flour and cold water lines a buttered porcelain basin seamlessly without melting prematurely until submerged boiling water steams upward for 4 unbroken hours. Packing strictly raw flour-dusted chuck steak, snipped kidney chunks, sweet chopped onions, Worcestershire, and rich beef stock inside the suet belly creates its own magical pressure cooker: meat collagen dissolves totally spoon-tender straight into thickening sauce inside a pillowy, pale ivory suet sponge. Cool off steamer heat cleanly for 10–15 minutes before inverting dramatically.",
+  "course": "toad-in-the-hole-bakes-and-pies",
+  "legacyCollection": "pies",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "Victorian Thames Coaching Inns & The Cheshire Cheese",
+  "era": "Victorian",
+  "difficulty": "Involved",
+  "dietaryTags": [
+    "Heritage-Ceremonial",
+    "UK FSA Verified"
+  ],
+  "allergens": [
+    "Gluten",
+    "Mustard",
+    "Fish",
+    "Offal (Consume Cooked >= 70 °C/2 min)"
+  ],
+  "timings": {
+    "prepMinutes": 35,
+    "cookMinutes": 240,
+    "passiveMinutes": 15,
+    "restSummary": "10-minute pudding-basin settle off the steamer plus 5-minute cooling before inverting onto warm platter.",
+    "totalMinutes": 290
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Safe Offal & Liver Core Hold",
+      "celsius": 70,
+      "fahrenheit": 158,
+      "note": "Verify thickest core holds at least 70 °C (158 °F) for 2 full minutes using a clean food thermometer."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Suet crust",
+      "items": [
+        {
+          "metricQty": 350,
+          "metricUnit": "g",
+          "usQty": 2.75,
+          "usUnit": "cups",
+          "item": "Self-raising flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 175,
+          "metricUnit": "g",
+          "usQty": 6,
+          "usUnit": "oz",
+          "item": "Shredded beef suet",
+          "prepNote": "",
+          "pantryKey": "beef-dripping-suet",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Cold water",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Filling",
+      "items": [
+        {
+          "metricQty": 700,
+          "metricUnit": "g",
+          "usQty": 1.5,
+          "usUnit": "lb",
+          "item": "Braising steak",
+          "prepNote": "cubed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7,
+          "usUnit": "oz",
+          "item": "Ox kidney",
+          "prepNote": "cubed",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Seasoned flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Onion",
+          "prepNote": "chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "ml",
+          "usQty": 1.25,
+          "usUnit": "cups",
+          "item": "Beef stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Worcestershire sauce",
+          "prepNote": "",
+          "pantryKey": "worcestershire-mushroom",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Mustard",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Suet Pastry Line & Raw Flour Pack",
+      "instruction": "Stir self-raising flour, dry shredded beef kidney suet, and sea salt cleanly together, mixing gently with cold water to form soft smooth pastry. Roll two-thirds out carefully to line a well-buttered 1.2-litre porcelain pudding basin neatly.",
+      "timerMinutes": 15,
+      "sensoryCue": "Cool speckled pale pastry sits plush across basin walls with overhanging rim."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Tight Meat Load & Pleated Foil Collar",
+      "instruction": "Toss marbled diced chuck steak and snipped kidney cleanly in seasoned flour, pack firmly inside pastry alongside chopped onion, and pour mixed beef stock, Worcestershire sauce, and dry mustard up to 1.5 cm below top rim. Seal dampened rolled lid neatly and cover with double pleated parchment and foil tied securely with kitchen twine.",
+      "timerMinutes": 20,
+      "sensoryCue": "Firmly wrapped domed foil pleat leaves clear room for suet sponge steam-rise."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "4-Hr Gentle Simmer Steam & 10-Min Invert Rest",
+      "instruction": "Stand neatly on upturned saucer inside deep lidded pot filled halfway with boiling water; steam gently 4 hours topping up kettle boiling water hourly (verify >= 70 °C/2-min kidney safety if probed before wrap or continuous high simmer). Lift carefully, rest 10–15 min to settle molten broth, invert onto hot platter and carve cleanly.",
+      "timerMinutes": 255,
+      "sensoryCue": "Tender snowy ivory suet sponge slices cleanly releasing dark bubbling Worcestershire gravy."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Bottom pot runs bone dry scorching scorching basin cracked",
+      "rootCause": "Steamed furiously high without hourly boiling kettle water check.",
+      "immediateFix": "Place crumpled foil/saucer trivet below basin and check water level faithfully every 60 minutes."
+    },
+    {
+      "symptom": "Pudding bursts leaking brown gravy into boiling pot water",
+      "rootCause": "Pushed thin pastry lid seams dry without damp edge finger-pinch or forgot pleated foil expand space.",
+      "immediateFix": "Dampen overhanging suet rim gently with cold water and press top lid cleanly tight before string-tying pleated cover."
+    },
+    {
+      "symptom": "Pasty heavy wet dough pudding jacket",
+      "rootCause": "Water ratio far exceeded dry flour-suet absorption or boiled furiously cold.",
+      "immediateFix": "Ensure steamer water holds brisk steady simmer from minute one and let basin rest 10 min out of steam before cutting."
+    }
+  ],
+  "chefTips": [
+    "Never cook meat before sealing—raw floured beef juices emulsify directly inside the basin crust creating unmistakable velvet liquor.",
+    "Steamed seasonal Savoy greens and floury boiled potatoes sit ideal alongside cutting rich beef dripping sauce."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": true,
+    "requiresOffalTemp": true,
+    "requiresRestWindow": true,
+    "coreTempRule": "Braised ox/lamb kidney fillings must be held at or above 70 °C (158 °F) for 2 minutes (standard 90+ min braise passes this easily) prior to cooling cleanly under cold pie lids.",
+    "storageAndReheatRule": "Refrigerate cooled pies below 4 °C within 90 min; reheat whole wedges piping hot >= 75 °C inside 200 °C oven."
+  },
+  "butcherSpecKey": "beef-dripping-roasting",
+  "pairedRecipeSlugs": [
+    "steak-kidney-pie",
+    "braised-red-cabbage",
+    "spotted-dick"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Seek genuine dry shredded beef kidney suet (Atora UK boxes online or local butcher frozen leaf suet) + marbled beef chuck.",
+    "structuralBreakers": "Never attempt boiled suet puddings using soft butter or vegetable margarine—fats melt cleanly away into water leaving solid flour cement."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/steak-kidney-pudding-16x9.avif",
+    "hero16x9Webp": "/images/recipes/steak-kidney-pudding-16x9.webp",
+    "card4x3": "/images/recipes/steak-kidney-pudding-4x3.avif",
+    "card4x3Webp": "/images/recipes/steak-kidney-pudding-4x3.webp",
+    "square1x1": "/images/recipes/steak-kidney-pudding-1x1.webp",
+    "ogCard": "/images/og/steak-kidney-pudding.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Steak & Kidney Pudding plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/steak-kidney-pudding",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

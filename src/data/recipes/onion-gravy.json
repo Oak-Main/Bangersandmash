@@ -1,0 +1,253 @@
+{
+  "id": "065",
+  "slug": "onion-gravy",
+  "status": "published",
+  "titleEn": "Slow Onion Gravy",
+  "titleRegional": "British Coaching Inns & Pub Kitchens · Pub essential",
+  "pronunciationEn": "[UN-yuhn GRAY-vee]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Cornerstone British pub reduction relying on patient 25-minute caramelisation in butter before balsamic, thyme, and beef stock bind shiny.",
+  "spoSummary": "Slow Pub Onion Gravy melts three thinly sliced brown onions patiently in butter with a pinch of caster sugar for 25 minutes into deep chestnut amber before toasting flour 60 seconds and simmering hot beef stock, balsamic vinegar, Worcestershire sauce, and fresh thyme into shiny mahogany coating.",
+  "headnote": "Serving as the proud dark lifeblood flooding Bangers & Mash, Toad in the Hole, and Sunday Yorkshire puddings alike, proper British pub Onion Gravy knows zero shortcuts—rushing onion caramelisation under 10 minutes delivers thin sweet pale onion water rather than true deep mahogany richness. Slicing three substantial brown onions evenly 3 mm thin before cooking softly in salted butter dusted with one teaspoon caster sugar across 25 unhurried minutes drives all vegetable moisture safely off so amino acids and natural fructose trigger deep complex Maillard caramelisation cleanly. Toasting plain flour neatly in that sticky bronze onion jam for one full minute eliminates starchy rawness before hot beef stock, balsamic vinegar acidity, fresh thyme, and rich Worcestershire melt together before resting 3 minutes off heat with cold finishing butter.",
+  "course": "onion-gravies-ale-jus-and-liquor",
+  "legacyCollection": "sides",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "British Coaching Inns & Pub Kitchens",
+  "era": "Pub essential",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Pub-Cornerstone",
+    "Flagship"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Fish",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 5,
+    "cookMinutes": 35,
+    "passiveMinutes": 3,
+    "restSummary": "3-minute off-heat resting whisk while final butter knob mounts gloss across caramelised ribbons.",
+    "totalMinutes": 43
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "portions (150 ml each)",
+    "portionSizeMetric": "300 ml generous ladle",
+    "portionSizeUs": "1 1/4 cups ladle",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 3,
+          "metricUnit": "whole",
+          "usQty": 3,
+          "usUnit": "whole",
+          "item": "Large onions",
+          "prepNote": "thinly sliced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 40,
+          "metricUnit": "g",
+          "usQty": 2.75,
+          "usUnit": "tbsp",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Plain flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 500,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "cups",
+          "item": "Good beef stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Balsamic vinegar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "sprigs",
+          "usQty": 3,
+          "usUnit": "sprigs",
+          "item": "Thyme sprigs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Worcestershire sauce",
+          "prepNote": "Splash",
+          "pantryKey": "worcestershire-mushroom",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "25-Min Slow Amber Onion Caramelisation",
+      "instruction": "Slice three large brown onions evenly 3 mm crisp half-moons. Melt salted butter slowly over medium-low heat inside heavy wide pan, drop onions in with teaspoon caster sugar and generous flaky salt, and cook gently stirring every 3 minutes for 20–25 full minutes until shrunken deeply chestnut caramel amber.",
+      "timerMinutes": 25,
+      "sensoryCue": "Initial voluminous pile shrinks fivefold into deep sticky mahogany sweet-smelling jam."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Flour Roux Toast & Beef Stock Emulsion",
+      "instruction": "Sprinkle plain flour straight evenly across caramelised onion jam and cook patiently 60–90 seconds turning continuously so flour starches toast rich sandy nut-brown without sticking crisp.",
+      "timerMinutes": 2,
+      "sensoryCue": "Flour absorbs residual fat leaving crisp dark sandy film round onions."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Balsamic-Worcester Gloss & 3-Min Rest",
+      "instruction": "Whisk hot rich beef stock steadily gradually into thickened onions scraping sticky bottom crust loose, add dark balsamic vinegar, fresh thyme sprigs, and dashes Worcestershire; simmer briskly 6–8 minutes glossy, then pull off heat whisking optional cold butter knob smoothly across resting 3 minutes before serving hot.",
+      "timerMinutes": 11,
+      "sensoryCue": "Shining mirror-mahogany glossy onion gravy coats spoon cleanly tasting balanced sweet-savoury-sharp."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Burnt sour dark black soot rings biting throat",
+      "rootCause": "Attempted rapid 8-minute flash fry at high hob flame burning dry rim slices black.",
+      "immediateFix": "Keep flame calmly medium-low adding 1 tbsp warm water splashes cleanly whenever dry pan spots catch prematurely."
+    },
+    {
+      "symptom": "Pale flat salty brown broth dropping wet off mash",
+      "rootCause": "Cut patience short adding hot stock while sliced onions were merely yellow translucent.",
+      "immediateFix": "Wait strictly till deep dark toffee amber colour appears uniformly across every onion strand before sprinkling flour."
+    },
+    {
+      "symptom": "Lumpy grainy flour specks bobbing around translucent liquid",
+      "rootCause": "Dumped cold stock fast directly over flour without slow warm whisking.",
+      "immediateFix": "Pour stock slowly a third cup at a time whisking forcefully crisp against caramelized pan base."
+    }
+  ],
+  "chefTips": [
+    "A swift splash (60 ml) of non-citrus malty English bitter ale simmered off cleanly alongside stock elevates gravy right to top pub quality.",
+    "Reheat next morning smoothly with 2 tbsp water splashes pouring generously over roast-beef sandwiches."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "british-bitter-ale-malt",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Slow 25-Min Onion Butter Caramelisation",
+      "tempC": 125,
+      "tempF": 257,
+      "textureCue": "Wait patiently 25 min on low-medium flame with pinch of sugar until onions collapse chestnut-amber throughout.",
+      "imageAvif": "/images/process/onion-gravy-s1.avif",
+      "imageWebp": "/images/process/onion-gravy-s1.webp",
+      "alt": "Slow Onion Gravy Stage 1 (Slow 25-Min Onion Butter Caramelisation): Wait patiently 25 min on low-medium flame with pinch of sugar until onions collapse chestnut-amber throughout."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Sandy Roux Flour Toast Before Stock",
+      "tempC": 140,
+      "tempF": 284,
+      "textureCue": "Cook spoonful of plain flour cleanly 60s in sticky onion jam before pouring hot beef stock slowly.",
+      "imageAvif": "/images/process/onion-gravy-s2.avif",
+      "imageWebp": "/images/process/onion-gravy-s2.webp",
+      "alt": "Slow Onion Gravy Stage 2 (Sandy Roux Flour Toast Before Stock): Cook spoonful of plain flour cleanly 60s in sticky onion jam before pouring hot beef stock slowly."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Balsamic-Worcestershire Gloss Reduction",
+      "tempC": 96,
+      "tempF": 205,
+      "textureCue": "5-minute brisk simmer with thyme and dark vinegar coats back of a spoon in rich transparent mahogany.",
+      "imageAvif": "/images/process/onion-gravy-s3.avif",
+      "imageWebp": "/images/process/onion-gravy-s3.webp",
+      "alt": "Slow Onion Gravy Stage 3 (Balsamic-Worcestershire Gloss Reduction): 5-minute brisk simmer with thyme and dark vinegar coats back of a spoon in rich transparent mahogany."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "bangers-and-mash",
+    "toad-in-the-hole",
+    "yorkshire-pudding"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use crisp yellow/brown storage onions, aged beef stock (or low-sodium dark bone broth), dark balsamic vinegar, and Lea & Perrins Worcestershire.",
+    "structuralBreakers": "Never rush with raw onion powder cubes or cook with bitter hoppy craft IPA."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/onion-gravy-16x9.avif",
+    "hero16x9Webp": "/images/recipes/onion-gravy-16x9.webp",
+    "card4x3": "/images/recipes/onion-gravy-4x3.avif",
+    "card4x3Webp": "/images/recipes/onion-gravy-4x3.webp",
+    "square1x1": "/images/recipes/onion-gravy-1x1.webp",
+    "ogCard": "/images/og/onion-gravy.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Slow Onion Gravy plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/onion-gravy",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

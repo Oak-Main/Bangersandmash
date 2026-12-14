@@ -1,0 +1,180 @@
+{
+  "id": "002",
+  "slug": "bacon-butty",
+  "status": "published",
+  "titleEn": "Proper Bacon Butty",
+  "titleRegional": "Transport Cafés & Northern Industrial Bakeries, England · Modern classic",
+  "pronunciationEn": "[BAY-kuhn BUT-ee]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Northern English dialect word \"butty\" shortens \"butter-and-bread\", designating a generously buttered breadcake stuffed with hot back bacon.",
+  "spoSummary": "A proper British bacon butty starts dry-cured back or smoky streaky rashers in a cold heavy skillet so fat renders crisp before protein dries, resting briefly inside a thickly buttered white Lancashire bap or morning roll.",
+  "headnote": "Across Lancashire transport cafés and Midlands market bakeries, the bacon butty respects minimalism: crusty-crisp cured pork, soft floury breadcoat, salted English butter, and zero lettuce. Placing bacon rashers into a cold frying pan before lighting the burner gives thick streaks time to melt out clear dripping as heat rises toward 165 °C (330 °F), basting lean medallions crisp instead of curling dry around scorched edges. Allowing the sandwich to sit 60 seconds after closing softens generous cold salted butter straight into hot bacon ridges without collapsing the chewy white bap crumb. In North America, choose dry-cured rind-on back rashers or uncured thick-cut centre rashers on soft Kaiser or brioche-free white flour rolls.",
+  "course": "classic-bangers-and-regional-sausages",
+  "legacyCollection": "breakfast",
+  "region": "east-anglia-and-newmarket",
+  "countyOrigin": "Transport Cafés & Northern Industrial Bakeries, England",
+  "era": "Modern classic",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "15-Minute",
+    "Handheld",
+    "Zero-Fluff"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy"
+  ],
+  "timings": {
+    "prepMinutes": 3,
+    "cookMinutes": 10,
+    "passiveMinutes": 3,
+    "restSummary": "2-minute cold-pan rendering start followed by 1-minute butter steam-melt inside split floury bap.",
+    "totalMinutes": 16
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "pieces",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 8,
+          "metricUnit": "rashers",
+          "usQty": 8,
+          "usUnit": "rashers",
+          "item": "Smoked streaky bacon",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Soft white baps or rolls",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Salted butter",
+          "prepNote": "softened",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "HP brown sauce or ketchup",
+          "prepNote": "to taste",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Cold-Pan Fat Render",
+      "instruction": "Arrange bacon rashers flat in a cold cast-iron skillet with zero extra oil, then set burner to medium heat.",
+      "timerMinutes": 4,
+      "sensoryCue": "Pale ribbons turn translucent and begin pooling clear sizzling dripping across the pan floor."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Crisp & Caramelise",
+      "instruction": "Turn rashers once fat edges bronze and fry 4–5 minutes further until mahogany lace forms on both sides; drain 30 seconds on warm paper.",
+      "timerMinutes": 5,
+      "sensoryCue": "Fat crackles crisply without dark acrid charring."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Thick Butter & Press",
+      "instruction": "Split soft floury white baps, spread generous salted butter right to the rims, pile hot rashers inside, drizzle brown sauce if desired, and pause 60 seconds to steam-melt.",
+      "timerMinutes": 1,
+      "sensoryCue": "Cold salted butter softens into glossy golden puddles around steaming crisp edges."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Bacon curls tightly with soggy grey fat",
+      "rootCause": "Cold pan step was skipped and high flame curled lean meat before fat rendered.",
+      "immediateFix": "Press curled strips briefly with a heavy pan weight and lower heat immediately."
+    },
+    {
+      "symptom": "White roll turns soggy and falls apart",
+      "rootCause": "Excess wet dripping was poured onto bread directly without draining.",
+      "immediateFix": "Drain rashers cleanly for 30 seconds and choose sturdy soft oven-bottom baps over airy cotton rolls."
+    },
+    {
+      "symptom": "Dry chalky lean loin medallion",
+      "rootCause": "Rashers overcooked after fat had finished crisping.",
+      "immediateFix": "Pull rashers once fat turns translucent gold; residual pan heat finishes crunch."
+    }
+  ],
+  "chefTips": [
+    "A 1:1 mix of crisp streaky rashers and meaty back bacon gives unmatched crunch and bite.",
+    "Serve alongside a brewed mug of hot Yorkshire or Assam builder’s tea with cold whole milk."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "bury-black-pudding-chub",
+  "pairedRecipeSlugs": [
+    "full-english-breakfast",
+    "black-pudding-egg-toast",
+    "crumpets-butter"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use thick-cut uncured dry-rubbed bacon alongside sturdy flour-dusted Kaiser rolls or soft English morning baps.",
+    "structuralBreakers": "Avoid wafer-thin pre-cooked microwave bacon or crusty artisan sourdough batons that tear the filling out on first bite."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/bacon-butty-16x9.avif",
+    "hero16x9Webp": "/images/recipes/bacon-butty-16x9.webp",
+    "card4x3": "/images/recipes/bacon-butty-4x3.avif",
+    "card4x3Webp": "/images/recipes/bacon-butty-4x3.webp",
+    "square1x1": "/images/recipes/bacon-butty-1x1.webp",
+    "ogCard": "/images/og/bacon-butty.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Proper Bacon Butty plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/bacon-butty",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

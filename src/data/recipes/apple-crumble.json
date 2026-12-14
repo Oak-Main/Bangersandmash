@@ -1,0 +1,236 @@
+{
+  "id": "088",
+  "slug": "apple-crumble",
+  "status": "published",
+  "titleEn": "Apple Crumble",
+  "titleRegional": "World War II British Rationing Kitchens · Wartime invention",
+  "pronunciationEn": "[AP-uhl KRUM-buhl]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Invented on 1940s Home Front radio to replace fat-heavy rolled pastry lids with loose butter-rubbed flour and demerara rubble over sour Bramleys.",
+  "spoSummary": "Wartime-Born British Apple Crumble par-simmers sour Bramley chunks gently 5 minutes with caster sugar and cinnamon so apples slump tender without turning cold paste beneath loose butter-flour-demerara rubble scattered un-pressed across fruit, baked deeply golden 40 minutes at 190 °C and rested 10 minutes before serving hot beside custard.",
+  "headnote": "Devised rapidly on 1940s British wartime radio kitchens saving precious butter and rationing shortening while keeping orchard desserts joyful, authentic British Apple Crumble stands completely distinct from sugary oat-heavy American crisps. Two mechanical details safeguard classic crunchy topping versus damp gummy pastry crust: first, briefly pre-simmering peeled sour Bramley cooking apples 5 quick minutes with sugar, cinnamon, and water flash-melts tough core edges so fruit slumps cleanly underneath baking heat without leaving cavernous air voids or hard crunchy pale apples beneath browned crusts; second, gently rubbing chilled salted butter into plain flour and stirring crunchy demerara crystals LOOSELY scattered over fruit—NEVER pressed down compact—baked 40 minutes at 190 °C (375 °F) and cooled patiently 10 minutes delivers shatter-crunch butter biscuit rubble.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "desserts",
+  "region": "lincolnshire-and-midlands",
+  "countyOrigin": "World War II British Rationing Kitchens",
+  "era": "Wartime invention",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Autumnal"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Fish"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 40,
+    "passiveMinutes": 10,
+    "restSummary": "10-minute post-oven rest letting molten Bramley pectin cool below scorching before spooning with warm custard.",
+    "totalMinutes": 65
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 190,
+      "fanCelsius": 170,
+      "fahrenheit": 375,
+      "gasMark": "Gas 5",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 6,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 6,
+          "metricUnit": "whole",
+          "usQty": 6,
+          "usUnit": "whole",
+          "item": "Bramley apples",
+          "prepNote": "peeled and chunked",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Caster sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Water",
+          "prepNote": "Splash",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.5,
+          "usUnit": "tsp",
+          "item": "Cinnamon",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Custard",
+          "prepNote": "cream or ice cream, to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "Crumble",
+      "items": [
+        {
+          "metricQty": 180,
+          "metricUnit": "g",
+          "usQty": 1.5,
+          "usUnit": "cups",
+          "item": "Plain flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 120,
+          "metricUnit": "g",
+          "usQty": 4.25,
+          "usUnit": "oz",
+          "item": "Cold butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 90,
+          "metricUnit": "g",
+          "usQty": 0.5,
+          "usUnit": "cup",
+          "item": "Demerara sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "tsp",
+          "item": "Salt",
+          "prepNote": "Pinch",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "5-Min Bramley Simmer & Loose Butter Rubble",
+      "instruction": "Preheat oven to 190 °C / 375 °F (fan 170 °C, gas 5). Peel, core, and cut sour Bramley cooking apples into chunky 2.5 cm slices; tumble inside wide pan with caster sugar, water splash, and cinnamon simmering strictly 5 minutes just until outer corners begin softening translucent while holding distinct chunks, then spread inside deep baking dish.",
+      "timerMinutes": 10,
+      "sensoryCue": "Warm tangy orchard steam scents bright spice while thick wedges stay structural."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Un-Pressed Crumble Top & 40-Min Gold Bake",
+      "instruction": "Rub diced cold salted butter gently with cool fingertips into plain flour and flaky salt pinch until mixture looks like varied fine-and-coarse crunchy breadcrumbs (pea-size nuggets shine!). Stir crunchy demerara sugar lightly through, scatter LOOSELY gently evenly across apple layer—NEVER pat down tight!—and bake 35–40 minutes deeply golden crisp bubbling sticky tart juice along rim.",
+      "timerMinutes": 42,
+      "sensoryCue": "Bubbling deep golden biscuit rubble crackles crisp over amber caramel apple corners."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "10-Min Settle & Hot Pouring Custard",
+      "instruction": "Pull baked dish carefully onto wire trivet resting 10 full minutes so molten sour apple pectin drops smoothly off volcanic boil before spooning warmly beside proper rich vanilla custard, pouring double cream, or cold vanilla ice cream.",
+      "timerMinutes": 10,
+      "sensoryCue": "Crisp crumbly toasted flour pebbles crunch noisily against fluffy tart warm apple froth."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Damp soggy floury paste crust fused gummy straight over apples",
+      "rootCause": "Patted heavy thick crumble flat tightly sealing steam trapped inside beneath dry solid roof.",
+      "immediateFix": "Always drop loose fluffy rubble lightly gently off fingertips allowing hot apple steam to vent freely through rocky crumbs."
+    },
+    {
+      "symptom": "Mushy sweet tasteless baby-food applesauce layer",
+      "rootCause": "Simmered sweet soft eating apples 20 minutes early dissolving fruit utterly completely.",
+      "immediateFix": "Choose crisp high-acid sour apples cut chunky gently warmed strictly 4–5 min max prior to oven."
+    },
+    {
+      "symptom": "Pale chalky un-baked dry dusty raw white flour toppings",
+      "rootCause": "Too few butter ratio rubbed dry or forgot chunky demerara sugar crystals.",
+      "immediateFix": "Maintain faithful 120 g cold butter : 180 g plain flour : 90 g demerara ratio yielding rich butter-baked crunch."
+    }
+  ],
+  "chefTips": [
+    "Dropping handful plump dark autumn hedgerow blackberries gently into cooled simmered apples builds classic Hedgerow Blackberry & Apple Crumble.",
+    "Adding 30 g coarse medium oatmeal lightly mixed inside plain-flour crumble adds delightfully nutty crunch without sliding purely oat."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "dorset-apple-cake",
+    "sticky-toffee-pudding",
+    "egg-custard-tart"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose crisp sour Granny Smith or Northern Spy baking apples paired cleanly with cultured 82% salted butter, plain AP flour, and crunchy raw turbinado/demerara sugar.",
+    "structuralBreakers": "Never flatten tightly packed sticky maple-rolled-oat breakfast granola slabs on top calling it classic English crumble."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/apple-crumble-16x9.avif",
+    "hero16x9Webp": "/images/recipes/apple-crumble-16x9.webp",
+    "card4x3": "/images/recipes/apple-crumble-4x3.avif",
+    "card4x3Webp": "/images/recipes/apple-crumble-4x3.webp",
+    "square1x1": "/images/recipes/apple-crumble-1x1.webp",
+    "ogCard": "/images/og/apple-crumble.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Apple Crumble plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/apple-crumble",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

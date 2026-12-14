@@ -1,0 +1,240 @@
+{
+  "id": "005",
+  "slug": "kedgeree",
+  "status": "published",
+  "titleEn": "Smoked Haddock Kedgeree",
+  "titleRegional": "Anglo-Indian Coastal Table · Victorian",
+  "pronunciationEn": "[KEJ-uh-ree]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Adapted by Victorian British families returning from Bengal from the spiced lentil-and-rice khichri, swapping lentils for poached smoked haddock.",
+  "spoSummary": "Authentic Anglo-Indian kedgeree poaches undyed oak-smoked haddock gently in milk for 7 minutes, uses a ladle of smoky milk to glaze butter-caramelised curry basmati rice, and folds flaky fish and double cream gently over low heat with soft 6.5-minute eggs.",
+  "headnote": "Carried home from Bengal by Victorian British officers, kedgeree swaps spiced lentil khichri for North Sea oak-smoked haddock gently poached in whole milk—creating an unforgettable slow-weekend breakfast table dish. Two structural rules prevent dry, broken rice and mushy fish: poach fillets barely below a boil for 6–8 minutes and keep the smoky milk to rehydrate steamed basmati; and rest boiled eggs immediately in cold water after 6 minutes 30 seconds so yolks set fudgy amber without chalky grey rims. Tempering sweet onions 8 minutes in butter before blooming medium Madras curry powder prevents bitter raw spice dust. Gently fold haddock, cream, and parsley off fierce flame so glossy flakes stay chunky and jewel-bright. Abroad, use cold-smoked sustainable cod, pollock, or undyed Scottish finnan haddie.",
+  "course": "classic-bangers-and-regional-sausages",
+  "legacyCollection": "breakfast",
+  "region": "east-anglia-and-newmarket",
+  "countyOrigin": "Anglo-Indian Coastal Table (Victorian Era)",
+  "era": "Victorian",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "High-Protein",
+    "Pescatarian",
+    "Gluten-Free"
+  ],
+  "allergens": [
+    "Dairy",
+    "Eggs",
+    "Fish"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 30,
+    "passiveMinutes": 10,
+    "restSummary": "10-minute off-heat rice steaming & egg-shell ice shock so flaky haddock stays intact during folding.",
+    "totalMinutes": 55
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 500,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "lb",
+          "item": "Undyed smoked haddock fillet",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.5,
+          "usUnit": "oz",
+          "item": "Basmati rice",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 600,
+          "metricUnit": "ml",
+          "usQty": 2.5,
+          "usUnit": "cups",
+          "item": "Whole milk (for poaching)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Onion",
+          "prepNote": "finely chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 8,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Medium curry powder",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "whole",
+          "usQty": 4,
+          "usUnit": "whole",
+          "item": "Eggs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 45,
+          "metricUnit": "ml",
+          "usQty": 3,
+          "usUnit": "tbsp",
+          "item": "Double cream",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "g",
+          "usQty": 0.5,
+          "usUnit": "oz",
+          "item": "Flat-leaf parsley, chopped",
+          "prepNote": "Small bunch",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Lemon wedges",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Gentle Milk Poach & 6.5-Min Eggs",
+      "instruction": "Barely simmer smoked haddock in whole milk for 6–8 minutes until flaking cleanly, lifting out onto a warm tray while straining the smoky milk. Soft-boil eggs 6.5 minutes, then plunge straight into iced water to chill and peel.",
+      "timerMinutes": 8,
+      "sensoryCue": "Fish turns translucent pearl-white and splits effortlessly along natural flakes."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Basmati Steam & Onion-Curry Tempering",
+      "instruction": "Simmer rinsed basmati in salted water until al dente, drain thoroughly, and rest covered 5 minutes. Meanwhile soften finely chopped onions in butter 8 minutes until sweet gold, then stir curry powder 60 seconds until fragrant.",
+      "timerMinutes": 14,
+      "sensoryCue": "Grains separate distinct and fluffy; toasted spice oils scent whole kitchen."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Glossy Rice Fold & Gentle Fish Finish",
+      "instruction": "Stir drained rice and one ladle of warm smoky poaching milk through spiced onions, gently fold chunky flaked haddock, double cream, and chopped flat parsley 2 minutes over low heat, then top with quartered jammy eggs and lemon.",
+      "timerMinutes": 5,
+      "sensoryCue": "Rice looks satin-glazed with large pale fish flakes completely intact."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Fish breaks into tiny dry shreds",
+      "rootCause": "Vigorously stirred rice and fish together over high burner.",
+      "immediateFix": "Turn burner to lowest setting and fold fish gently with a silicone spatula just twice at end."
+    },
+    {
+      "symptom": "Sticky, wet porridge-like rice grains",
+      "rootCause": "Basmati wasn’t rinsed pre-boil or overcooked past al dente before adding cream.",
+      "immediateFix": "Spread hot rice out onto wide sheet tray for 3 min steam-dry before tossing into spiced butter."
+    },
+    {
+      "symptom": "Harsh raw chalky curry bitterness",
+      "rootCause": "Curry powder dumped onto liquid rather than bloomed in butter.",
+      "immediateFix": "Briefly fry a little butter and mild spice in a corner pan and swirl through warm dish."
+    }
+  ],
+  "chefTips": [
+    "Save remaining smoked haddock poaching milk for an impromptu soup starter or creamy parsley fish pie.",
+    "Adding a pinch of turmeric boosts authentic golden warmth naturally without artificial yellow haddock dyes."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "smoked-haddock-poached-egg",
+    "kippers-butter",
+    "mulligatawny"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Substitute undyed Finnan Haddie with lightly cold-smoked Atlantic cod, hot-smoked sea trout, or poached salmon + tiny pinch smoked salt.",
+    "structuralBreakers": "Do not use canned tuna or un-rinsed short-grain pudding rice, both ruining texture and smoky coastal flavour."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/kedgeree-16x9.avif",
+    "hero16x9Webp": "/images/recipes/kedgeree-16x9.webp",
+    "card4x3": "/images/recipes/kedgeree-4x3.avif",
+    "card4x3Webp": "/images/recipes/kedgeree-4x3.webp",
+    "square1x1": "/images/recipes/kedgeree-1x1.webp",
+    "ogCard": "/images/og/kedgeree.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Smoked Haddock Kedgeree plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/kedgeree",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

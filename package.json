@@ -1,0 +1,25 @@
+{
+  "name": "bangersandmash-uk",
+  "version": "2.2.0-gm",
+  "type": "module",
+  "private": true,
+  "description": "Bangers & Mash (bangersandmash.uk) — Modern British Gastropub & English Heritage Cookbook (92 dual-unit recipes, Potato Cultivar Mash Calculator, Sausage-to-Gravy Pairing Engine, passive-rest timing parity, UK FSA safety checks, 54-term glossary, Offline PWA, 1:1 AX Markdown mirrors, and 8 WebMCP tools).",
+  "scripts": {
+    "validate:recipes": "node scripts/validate-recipes.ts --strict",
+    "validate:content": "node scripts/validate-recipes.ts --strict",
+    "generate:media": "node scripts/generate-media.mjs",
+    "build": "node scripts/legal-build.mjs --check-only && node scripts/validate-recipes.ts --strict && node scripts/build.mjs && node scripts/legal-build.mjs --out dist",
+    "lint:aeo": "node scripts/lint-aeo.mjs",
+    "test": "node --test tests/unit/safety-and-rest-parity.test.mjs && npm test --prefix worker",
+    "check": "npm run validate:recipes && npm run build && npm run test && npm run lint:aeo"
+  },
+  "dependencies": {
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

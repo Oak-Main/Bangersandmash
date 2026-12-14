@@ -1,0 +1,256 @@
+{
+  "id": "085",
+  "slug": "trifle",
+  "status": "published",
+  "titleEn": "Proper English Trifle",
+  "titleRegional": "Georgian Glass-Bowl Celebration Canon · Georgian",
+  "pronunciationEn": "[TRY-fuhl]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Grew from Tudor sweetened cream \"trifle\" into an architectural four-layer glass celebration: sherry sponge, berries, pouring custard, and whipped cream.",
+  "spoSummary": "Celebratory Proper English Trifle spreads raspberry jam cleanly over Madeira or sponge slices bathed evenly inside generous medium sherry across a 30-minute soak beneath juicy raspberries, cools thick silky pouring custard cleanly under parchment cartouche until firm, crowns smoothly under billowing whipped double cream, and cools 4 hours so layers marry into glass-bowl perfection.",
+  "headnote": "Standing towering inside glass heirloom bowls on British Sunday tables since Georgian spice feasts, authoritative Proper English Trifle succeeds exclusively on structural boundary discipline—never touching soggy gelatin jelly packets. Laying sliced Madeira pound cake or ladyfingers generously spread with tangy raspberry conserve snugly across the bowl base and pouring genuine medium nutty Spanish sherry over an unhurried 30-minute soak locks plump alcoholic moisture softly below tart whole red berries so pink drips never taint creamy golden pouring custard cooled cleanly under buttered paper cartouche. Gently spooning rich cool cornflour-stabilised egg custard completely smooth, billowing cool whipped double cream across top, and holding covered at least 4 full chill hours lets distinct architectural strata fuse crisply beside toasted almond flakes.",
+  "course": "puddings-and-pint-side-desserts",
+  "legacyCollection": "desserts",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "Georgian Glass-Bowl Celebration Canon",
+  "era": "Georgian",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Vegetarian",
+    "Make-Ahead-Centrepiece"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Tree Nuts (Almonds)",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 40,
+    "cookMinutes": 15,
+    "passiveMinutes": 270,
+    "restSummary": "30-minute sherry-sponge soak plus 4-hour full refrigerator meld so all four architectural layers set harmoniously.",
+    "totalMinutes": 325
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 8,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Trifle sponge or Madeira cake",
+          "prepNote": "sliced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Medium sherry",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 48,
+          "metricUnit": "g",
+          "usQty": 4,
+          "usUnit": "tbsp",
+          "item": "Raspberry jam",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14,
+          "usUnit": "oz",
+          "item": "Raspberries (or tinned fruit",
+          "prepNote": "for the purists’ controversy)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "ml",
+          "usQty": 1.25,
+          "usUnit": "cups",
+          "item": "Double cream",
+          "prepNote": "whipped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Flaked almonds and a cherry",
+          "prepNote": "to finish",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Custard",
+      "items": [
+        {
+          "metricQty": 600,
+          "metricUnit": "ml",
+          "usQty": 2.5,
+          "usUnit": "cups",
+          "item": "Milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "whole",
+          "usQty": 5,
+          "usUnit": "whole",
+          "item": "Yolks",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 60,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "cup",
+          "item": "Sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Cornflour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Vanilla",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Jam-Lined Sponge & 30-Min Sherry Soak",
+      "instruction": "Sandwich sliced sponge fingers or Madeira cake generously with tart seedy raspberry jam and arrange snugly covering base cleanly inside clear deep glass trifle bowl. Sprinkle dry or medium Amontillado sherry evenly across sponge layers and leave resting calm 30 minutes until thoroughly soaked softly moist; dot whole sweet fresh raspberries cleanly over crown.",
+      "timerMinutes": 35,
+      "sensoryCue": "Jam sponge absorbs golden fortified nutty sherry smelling richly boozy fruity without floating wet puddle."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Cartouche-Cooled Pouring Egg Custard",
+      "instruction": "Whisk egg yolks, fine caster sugar, custard cornflour, and pure vanilla smoothly inside jug; gradually pour hot scalded milk whisking briskly back into saucepan, cooking softly over gentle heat stirring rhythmically until thick velvet satin custard holds heavy spoon ribbons. Pour flat directly onto wide tray pressed tightly under buttered greaseproof cartouche cooling completely cold.",
+      "timerMinutes": 25,
+      "sensoryCue": "Skin-free shiny golden-vanilla cream thickens rich spreadable cleanly."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "4-Hr Full Layer Chill, Cream Billows & Almonds",
+      "instruction": "Spread chilled thick custard smoothly edge-to-edge completely sealing berries airtight from top cream. Whip chilled double cream gently into pillowy soft holding peaks piping or dolloping smoothly across glass crown; scatter warm lightly toasted flaked almonds and retro maraschino/fresh berries atop, and chill strictly 4 full hours before plunging deep spoon.",
+      "timerMinutes": 245,
+      "sensoryCue": "Four distinct luminous contrasting horizontal stripes stand sharp cleanly beneath crisp glass walls."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Weeping pink watery jam juice bleeds straight into cream",
+      "rootCause": "Poured scorching hot runny custard directly onto wet un-sealed berries collapsing fruit cells early.",
+      "immediateFix": "Wait till silky egg custard completely chills cool thick under paper skin guard BEFORE spreading cleanly atop berries."
+    },
+    {
+      "symptom": "Rubber tough skin sheets spoiling thick yellow custard layer",
+      "rootCause": "Left hot stirred saucepan standing uncovered cooling on counter exposed dry air.",
+      "immediateFix": "Always press buttered round parchment paper (\"cartouche\") directly touching hot top liquid skin cleanly while chilling."
+    },
+    {
+      "symptom": "Boiled sponge crumb turns flat alcoholic mushy soup",
+      "rootCause": "Used tiny airy sweet trifle sponge submerged under pint liquid.",
+      "immediateFix": "Choose dense firm butter Madeira pound cake resting neatly across 150 ml clean sherry soak."
+    }
+  ],
+  "chefTips": [
+    "A classic Georgian traditionalist skips fluorescent strawberry jelly completely letting rich juice-stained sponge and firm custard perform structural work cleanly.",
+    "Overnight chilling creates extraordinary cake-to-cream harmony right before Boxing Day carving."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "eton-mess",
+    "summer-pudding",
+    "victoria-sponge"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose dense firm butter Madeira cake (or dry Savoiardi ladyfingers), authentic nutty Amontillado or Harvey’s Bristol Cream Sherry, real fresh vanilla bean yolks, and whipping heavy cream.",
+    "structuralBreakers": "Never build classic traditional trifle around artificial neon raspberry packet gelatin cubes or aerosol cream."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/trifle-16x9.avif",
+    "hero16x9Webp": "/images/recipes/trifle-16x9.webp",
+    "card4x3": "/images/recipes/trifle-4x3.avif",
+    "card4x3Webp": "/images/recipes/trifle-4x3.webp",
+    "square1x1": "/images/recipes/trifle-1x1.webp",
+    "ogCard": "/images/og/trifle.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Proper English Trifle plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/trifle",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

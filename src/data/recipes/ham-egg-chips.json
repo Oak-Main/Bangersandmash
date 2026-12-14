@@ -1,0 +1,199 @@
+{
+  "id": "042",
+  "slug": "ham-egg-chips",
+  "status": "published",
+  "titleEn": "Ham, Egg & Chips",
+  "titleRegional": "British Transport Cafés · Cafe classic",
+  "pronunciationEn": "[ham eg uhn chips]",
+  "speechLang": "en-GB",
+  "etymologyNote": "The classic British \"caff\" cold-or-warm thick carved gammon trinity elevated solely by twice-cooked chips and lacy butter-fried eggs.",
+  "spoSummary": "Transport-café Ham, Egg & Chips synchronises double-cooked Maris Piper chips soaked cold, blanched at 130 °C, rested 10 minutes, and refried crisp at 190 °C with thick-carved honey-roast ham briefly warmed 3 minutes under overhead grill before topping with sunny-side-up buttered eggs.",
+  "headnote": "Championing pure British transport-café restraint since post-war motorways expanded, Ham, Egg & Chips proves three straightforward staples require zero heavy gravies when every element hits crisp peak condition. The error haunting rushed pub cooks is treating carved cold roasted ham casually: throwing thick-cut ham straight into scorching pans chars dry edges while frying cold chunks drops pan warmth immediately; instead, give thick 1.5 cm quality carved cooked gammon a gentle 3-minute overhead grill kiss simply to warm fats translucent without drying juices. Coordinating double-cooked Maris Piper batons across a relaxed 10-minute post-blanch rest frees hands completely to blister golden 190 °C crunchy chips while basting free-range British Lion eggs in pure salted butter.",
+  "course": "classic-bangers-and-regional-sausages",
+  "legacyCollection": "pub",
+  "region": "east-anglia-and-newmarket",
+  "countyOrigin": "British Transport Cafés",
+  "era": "Cafe classic",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Quick-Lunch",
+    "Café-Classic"
+  ],
+  "allergens": [
+    "Dairy",
+    "Eggs",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 5,
+    "cookMinutes": 25,
+    "passiveMinutes": 15,
+    "restSummary": "15-minute soaked chip dry-down between 130°C blanch and 190°C crisp finish.",
+    "totalMinutes": 45
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Thick slices carved cooked ham (about 200g each)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "whole",
+          "usQty": 4,
+          "usUnit": "whole",
+          "item": "Large eggs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 800,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "lb",
+          "item": "Potatoes for chips",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Oil or dripping",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "beef-dripping-suet",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Butter for the eggs",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Malt vinegar and ketchup on the table",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Chip Blanch at 130°C & 10-Min Rest",
+      "instruction": "Cut floury Maris Piper batons thick and even, rinse starch cold 5 min, dry crisply in clean tea towel, blanch pale at 130 °C (265 °F) for 6 minutes until knife-soft, and lift onto wire tray resting 10+ minutes while preheating overhead grill.",
+      "timerMinutes": 16,
+      "sensoryCue": "Chipped potatoes steam matte white holding firm soft structure cleanly."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Gentle Grill Warm & 190°C Crisp Refry",
+      "instruction": "Slide thick carved ham slices briefly beneath warm grill 3 minutes per side merely to wake surface fats aromatic warm (resting gently under loose foil). Crank fryer oil cleanly to 190 °C (375 °F) frying chips 3–4 minutes deeply crisp amber.",
+      "timerMinutes": 8,
+      "sensoryCue": "Chips rattle sharply in crisp basket while ham smells sweet roasted."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Butter-Fried Eggs & Malt Vinegar Finish",
+      "instruction": "Melt salted butter gently in spotless frying pan cracking eggs directly inside until whites set lace-crisp around runny yolks. Slide eggs cleanly onto warm carved ham slabs flanking crisp sea-salted chips doused liberally in malt vinegar.",
+      "timerMinutes": 4,
+      "sensoryCue": "Liquid amber yolks cascade naturally over warm ham ridges into crunchy chips."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Ham turns tough leathery jerky curled up at edges",
+      "rootCause": "Fried ham vigorously long past cooking when meat was already roasted tender.",
+      "immediateFix": "Remember carved ham is fully pre-cooked—simply warm softly 2–3 min per side or serve traditional cellar-cool against hot chips."
+    },
+    {
+      "symptom": "Limp pale chips wet with grease",
+      "rootCause": "Skipped 10-minute cool rest between 130 °C blanch and 190 °C crisp finish.",
+      "immediateFix": "Always allow 10-min rest so blanched exterior skin forms clean dry crunch barrier."
+    },
+    {
+      "symptom": "Egg whites stick burned onto ham pan residue",
+      "rootCause": "Fried delicate eggs over brown sugary ham pan crust.",
+      "immediateFix": "Fry eggs in clean melted butter in separate skillet right as second chip batch drains crisp."
+    }
+  ],
+  "chefTips": [
+    "A generous spoonful of sharp homemade yellow piccalilli or English mustard powder paste wakes sweet cured ham brilliantly.",
+    "Classic caff plating sprinkles crisp chips firmly with flaky sea salt and Sarson’s barley malt vinegar immediately."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "gammon-egg-chips",
+    "bacon-butty",
+    "piccalilli"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Ask deli/butcher counters to slice 1.5 cm thick real bone-in city or country baked roast ham cleanly off-the-bone (never glued sandwich deli loaf).",
+    "structuralBreakers": "Never serve paper-thin 1 mm sliced plastic sandwich packet ham."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/ham-egg-chips-16x9.avif",
+    "hero16x9Webp": "/images/recipes/ham-egg-chips-16x9.webp",
+    "card4x3": "/images/recipes/ham-egg-chips-4x3.avif",
+    "card4x3Webp": "/images/recipes/ham-egg-chips-4x3.webp",
+    "square1x1": "/images/recipes/ham-egg-chips-1x1.webp",
+    "ogCard": "/images/og/ham-egg-chips.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Ham, Egg & Chips plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/ham-egg-chips",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

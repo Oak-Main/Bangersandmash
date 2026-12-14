@@ -1,0 +1,258 @@
+{
+  "id": "055",
+  "slug": "mulligatawny",
+  "status": "published",
+  "titleEn": "Mulligatawny Soup",
+  "titleRegional": "Anglo-Indian Club Houses · Raj era",
+  "pronunciationEn": "[mul-i-guh-TAW-nee]",
+  "speechLang": "en-GB",
+  "etymologyNote": "British spelling of Tamil \"milagu-tanni\" (\"pepper-water\"), enriched in colonial clubs with grated Bramley-style eating apple, rice, and chicken thigh.",
+  "spoSummary": "Anglo-Indian Mulligatawny sweats diced carrots, onions, celery, grated sharp eating apple, and mild curry powder gently in butter 12 minutes, simmers diced chicken thighs and basmati rice 25 minutes in rich stock until thickest thigh pieces probe >= 74 °C (165 °F), rests 5 minutes, and finishes sharp with fresh lemon, coriander, and mango chutney.",
+  "headnote": "Adapted freely across eighteenth-century Madras and Calcutta British mess halls directly from spicy South Indian Tamil \"milagu-tanni\" (\"pepper-water\"), comforting English Mulligatawny softens fiery pepper broth gently through diced vegetables, tart orchard apple, whole chicken thighs, and fluffy basmati rice. Sautéing sweet finely grated sharp apple alongside carrots, celery, and onions gently in salted butter releases mellow sweetness cleanly while blooming mild Madras curry powder and plain flour two crucial fragrant minutes BEFORE adding wet chicken stock—eliminating harsh gritty raw spice bitterness cleanly. Simmering dark boneless thigh chunks steadily 25 minutes safely brings thickest chicken cuts to UK FSA 74 °C (165 °F) before a quiet 5-minute rest marries bright lemon juice and warm mango chutney sweetness effortlessly.",
+  "course": "onion-gravies-ale-jus-and-liquor",
+  "legacyCollection": "soups",
+  "region": "scotland-and-borders",
+  "countyOrigin": "Anglo-Indian Club Houses (Tamil \"Milagu-Tanni\")",
+  "era": "Raj era",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Anglo-Indian",
+    "UK FSA Verified"
+  ],
+  "allergens": [
+    "Gluten",
+    "Celery"
+  ],
+  "timings": {
+    "prepMinutes": 20,
+    "cookMinutes": 40,
+    "passiveMinutes": 5,
+    "restSummary": "5-minute broth rest after confirming 74°C chicken thigh dice so flavours marry before lemon squeeze.",
+    "totalMinutes": 65
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Poultry Safety Target",
+      "celsius": 74,
+      "fahrenheit": 165,
+      "note": "Confirm deepest poultry muscle clear of bone reaches 74 °C (165 °F) before resting."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "300 ml generous ladle",
+    "portionSizeUs": "1 1/4 cups ladle",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Chicken thighs",
+          "prepNote": "diced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Onion",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Carrot",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Celery stick",
+          "prepNote": "chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Eating apple",
+          "prepNote": "grated",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Mild curry powder",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1200,
+          "metricUnit": "ml",
+          "usQty": 5,
+          "usUnit": "cups",
+          "item": "Chicken stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 36,
+          "metricUnit": "g",
+          "usQty": 3,
+          "usUnit": "tbsp",
+          "item": "Rice",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Squeeze of lemon",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Chopped coriander",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Mango chutney",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Butter Veg Sweat, Apple & Spice Bloom",
+      "instruction": "Melt butter cleanly in heavy soup pot over medium-low heat; sweat finely chopped onion, carrot, and celery softly 10 minutes without browning. Fold grated crisp eating apple, mild curry powder, and plain flour smoothly cooking 2 full minutes fragrant.",
+      "timerMinutes": 12,
+      "sensoryCue": "Aromatic sweet apple-curry paste coats golden vegetables smelling warmly toasted."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "25-Min Chicken Thigh & Basmati Simmer >=74°C",
+      "instruction": "Gradually whisk hot chicken stock smooth into spiced base, tip rinsed long-grain basmati rice and evenly diced boneless chicken thighs cleanly in, bring softly up to gentle simmer and cook 25 minutes until rice softens velvet and thickest chicken pieces confirm UK FSA >= 74 °C (165 °F).",
+      "timerMinutes": 25,
+      "sensoryCue": "Rice starch turns stock slightly creamy amber while chicken chunks cut pearl tender."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "5-Min Stand, Lemon Sharpener & Chutney",
+      "instruction": "Pull pot briefly off direct flame resting 5 minutes covered so spices marry harmoniously; stir brisk squeeze lemon juice cleanly in balancing seasoning, ladle steaming bowls, scatter fresh chopped coriander leaves, and crown each with sweet mango chutney.",
+      "timerMinutes": 5,
+      "sensoryCue": "Bright yellow spiced curry broth balances sweet tart mango fruit against citrus freshness."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Dry chalky rubbery diced chicken shreds",
+      "rootCause": "Picked lean white chicken breast boiled hard instead of juicy thigh meat.",
+      "immediateFix": "Always pick boneless skinless thighs chopped neat 1.5 cm biting cleanly tender at 74 °C."
+    },
+    {
+      "symptom": "Unpleasantly gritty raw chalk spice coating throat",
+      "rootCause": "Stirred cold dry curry powder directly into hot watery soup liquid.",
+      "immediateFix": "Always cook ground spices strictly inside melted butter-fat for full 90–120 seconds prior to liquids."
+    },
+    {
+      "symptom": "Bland thick rice mush turning dry porridge on stove",
+      "rootCause": "Boiled uncovered long past 25 min with leftover whole cup dry rice.",
+      "immediateFix": "Measure strict 3 tbsp raw rice only per 1.2 L stock and whisk splash hot stock gently to serve."
+    }
+  ],
+  "chefTips": [
+    "Wait until ladled hot bowls hit table before plopping cool sweet mango chutney right atop centre.",
+    "A tiny swirl of thick unsweetened coconut cream or cold single cream renders velvety supper depth."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": true,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "UK FSA & food-safety standard: probe thickest poultry muscle away from bone to >= 74 °C (165 °F) / 75 °C prior to resting and serving.",
+    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "kedgeree",
+    "chicken-tikka-masala",
+    "piccalilli"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use juicy boneless chicken thighs, Granny Smith or Cox’s orange pippin eating apples, Madras medium curry powder, and aged Major Grey’s chutney.",
+    "structuralBreakers": "Never use harsh sweet-and-sour pineapple chunks or hot dry-paste chili blends overpowering apple balance."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/mulligatawny-16x9.avif",
+    "hero16x9Webp": "/images/recipes/mulligatawny-16x9.webp",
+    "card4x3": "/images/recipes/mulligatawny-4x3.avif",
+    "card4x3Webp": "/images/recipes/mulligatawny-4x3.webp",
+    "square1x1": "/images/recipes/mulligatawny-1x1.webp",
+    "ogCard": "/images/og/mulligatawny.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Mulligatawny Soup plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/mulligatawny",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

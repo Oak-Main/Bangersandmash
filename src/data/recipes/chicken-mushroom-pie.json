@@ -1,0 +1,258 @@
+{
+  "id": "024",
+  "slug": "chicken-mushroom-pie",
+  "status": "published",
+  "titleEn": "Chicken & Mushroom Pie",
+  "titleRegional": "British Coaching Inns & Family Tables · Modern classic",
+  "pronunciationEn": "[CHIK-in uhnd MUSH-room py]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Evolved from Georgian chicken fricassee pies, folding bone-tender poached thighs and fried chestnut mushrooms into tarragon cream.",
+  "spoSummary": "Chicken & Mushroom Pie poaches skinless chicken thighs 12 minutes to >= 74 °C (165 °F) while gently pan-browning chestnut mushrooms and leeks in butter, binding a glossy tarragon-Dijon velouté rested 15 minutes before baking inside puff pastry for 30 minutes and resting 10 minutes.",
+  "headnote": "Britain’s #1 poll-topping comfort pie transforms humble poultry and woodland mushrooms through careful moisture discipline and clean French-English velouté craft. Using skinless boneless chicken thighs rather than dry white breasts ensures meat stays juicy across double cooking: first simmer gently 12 minutes in seasoned chicken stock until meat hits UK FSA 74 °C (165 °F) in the thickest piece while transferring rich poultry liquor straight into a butter-flour roux, then caramelise sliced chestnut mushrooms and buttered leeks separately so dark natural liquor evaporates without turning creamy tarragon sauce watery grey. Cooling the glossy Dijon cream filling completely for 15 minutes prevents buttery puff pastry from softening underneath before roaring 30 minutes at 200 °C and resting 10 minutes.",
+  "course": "toad-in-the-hole-bakes-and-pies",
+  "legacyCollection": "pies",
+  "region": "london-pie-mash-and-pub-classics",
+  "countyOrigin": "British Coaching Inns & Family Tables",
+  "era": "Modern classic",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "UK FSA Verified",
+    "Pub-Classic"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs",
+    "Mustard"
+  ],
+  "timings": {
+    "prepMinutes": 25,
+    "cookMinutes": 45,
+    "passiveMinutes": 25,
+    "restSummary": "15-minute velouté cooling so crisp puff pastry doesn’t go soggy, plus 10-minute slice rest.",
+    "totalMinutes": 95
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "gasMark": "Gas 6",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    },
+    {
+      "label": "UK FSA Poultry Safety Target",
+      "celsius": 74,
+      "fahrenheit": 165,
+      "note": "Confirm deepest poultry muscle clear of bone reaches 74 °C (165 °F) before resting."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 600,
+          "metricUnit": "g",
+          "usQty": 1.25,
+          "usUnit": "lb",
+          "item": "Chicken thighs",
+          "prepNote": "skinless",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 9,
+          "usUnit": "oz",
+          "item": "Chestnut mushrooms",
+          "prepNote": "sliced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Leek",
+          "prepNote": "sliced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 40,
+          "metricUnit": "g",
+          "usQty": 1.5,
+          "usUnit": "oz",
+          "item": "Plain flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "ml",
+          "usQty": 1.25,
+          "usUnit": "cups",
+          "item": "Chicken stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Double cream",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Chopped tarragon or parsley",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Dijon mustard",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 320,
+          "metricUnit": "g",
+          "usQty": 11.5,
+          "usUnit": "oz",
+          "item": "Sheet puff pastry",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Egg",
+          "prepNote": "beaten",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Stock Poach >=74°C & Dry Mushroom Brown",
+      "instruction": "Poach chicken thighs gently inside simmering stock for 12 minutes until digital thermometer reads at least 74 °C (165 °F) in thickest cut; lift out to cool slightly before chopping chunky, reserving stock. Sweat sliced leek and chestnut mushrooms hard in butter 8 minutes until mushroom moisture evaporates crisp.",
+      "timerMinutes": 20,
+      "sensoryCue": "Mushrooms bronze edge-crisp with zero grey pooled pan broth."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Tarragon Velouté & 15-Min Chill",
+      "instruction": "Stir flour evenly into mushroom butter cooking 2 min, whisk in hot reserved chicken stock gradually until glassy spoon-thick. Off heat fold double cream, Dijon mustard, chopped tarragon, and diced poached chicken; season boldly and rest 15 minutes to cool.",
+      "timerMinutes": 20,
+      "sensoryCue": "Velouté cools pale satin-gold packed thickly with herbs and chunky poultry."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Puff Seal, 200°C Bake & 10-Min Rest",
+      "instruction": "Spoon cooled creamy filling inside deep pie tin, crown with chilled all-butter puff pastry, crimp rims cleanly, vent centre, brush beaten egg, and bake at 200 °C / 400 °F (fan 180 °C, gas 6) for 25–30 minutes puffed golden brown; rest 10 min before scooping.",
+      "timerMinutes": 40,
+      "sensoryCue": "Crumbly layered puff flakes neatly across creamy herbal poultry filling."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Velouté turns runny soup splitting oil dots",
+      "rootCause": "Cream boiled violently after adding off heat or watery button mushrooms boiled inside butter.",
+      "immediateFix": "Always fry mushrooms fiercely first till pan goes dry, then fold cream gently off direct boil."
+    },
+    {
+      "symptom": "Dry stringy poultry shreds",
+      "rootCause": "Skinless chicken breasts simmered furiously at rolling boil.",
+      "immediateFix": "Always choose dark bone-free chicken thighs poached softly just until probing 74 °C."
+    },
+    {
+      "symptom": "Soggy raw pastry under-layer clinging to pie rim",
+      "rootCause": "Baked straight over hot piping sauce without cooling period.",
+      "immediateFix": "Cool creamy filling 15–20 min completely and preheat thick oven shelf crisp."
+    }
+  ],
+  "chefTips": [
+    "Wait until baking day if freezing; unbaked chilled tarragon filling keeps 48 hrs before throwing crispy puff pastry sheet on top.",
+    "A crisp bitter watercress salad dressed lightly with sharp cider vinaigrette balances lush cream perfectly."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": true,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "UK FSA & food-safety standard: probe thickest poultry muscle away from bone to >= 74 °C (165 °F) / 75 °C prior to resting and serving.",
+    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "steak-ale-pie",
+    "leek-potato-soup",
+    "braised-red-cabbage"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use boneless skinless chicken thighs, cremini/chestnut mushrooms, fresh French tarragon, and pure butter frozen puff sheets.",
+    "structuralBreakers": "Never substitute tinned condensed mushroom soup or skinless white chicken tenders."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/chicken-mushroom-pie-16x9.avif",
+    "hero16x9Webp": "/images/recipes/chicken-mushroom-pie-16x9.webp",
+    "card4x3": "/images/recipes/chicken-mushroom-pie-4x3.avif",
+    "card4x3Webp": "/images/recipes/chicken-mushroom-pie-4x3.webp",
+    "square1x1": "/images/recipes/chicken-mushroom-pie-1x1.webp",
+    "ogCard": "/images/og/chicken-mushroom-pie.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Chicken & Mushroom Pie plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/chicken-mushroom-pie",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

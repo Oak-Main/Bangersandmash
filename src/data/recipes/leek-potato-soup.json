@@ -1,0 +1,210 @@
+{
+  "id": "052",
+  "slug": "leek-potato-soup",
+  "status": "published",
+  "titleEn": "Leek & Potato Soup",
+  "titleRegional": "Traditional English & Borders Farmhouse Table · Timeless",
+  "pronunciationEn": "[leek uhnd puh-TAY-toh soop]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Relies on patient 15-minute lidded butter-sweating without browning so pale sweet leeks perfume creamy collapsed Maris Piper soup.",
+  "spoSummary": "Velvet English Leek & Potato Soup sweats thoroughly washed sliced leeks gently covered in salted butter for 15 minutes with zero colour before simmering floury Maris Piper dice 20 minutes in light stock, resting 5 minutes safely off flame before smooth blending with double cream, white pepper, and snipped chives.",
+  "headnote": "Found across every traditional farmhouse lunch menu in Britain, classic Leek & Potato Soup hinges entirely on gentle covered butter sweating and choosing properly floury potatoes rather than shiny waxy tubers. Washing sliced leeks twice carefully inside cold water lifts hidden field sand trapped between rings before slow covered cooking in pure butter over lowest flame turns crisp onion-green rings utterly sweet silk-soft across 15 minutes with zero brown caramelisation (darkening turns delicate ivory broth muddy beige). Simmering high-starch Maris Pipers gently for 20 minutes lets potato amylose spill directly into light stock as natural thickener, creating astonishing satin gloss once rested 5 minutes off the burner and whizzed smooth with cold double cream and crisp white pepper.",
+  "course": "pub-sides-peas-and-pickles",
+  "legacyCollection": "soups",
+  "region": "scotland-and-borders",
+  "countyOrigin": "Traditional English & Borders Farmhouse Table",
+  "era": "Timeless",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian Option",
+    "Gluten-Free",
+    "Velvet-Soup"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 35,
+    "passiveMinutes": 5,
+    "restSummary": "5-minute pot cool before blending piping-hot starch liquid smoothly without lid splatter.",
+    "totalMinutes": 55
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "300 ml generous ladle",
+    "portionSizeUs": "1 1/4 cups ladle",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 4,
+          "metricUnit": "whole",
+          "usQty": 4,
+          "usUnit": "whole",
+          "item": "Large leeks",
+          "prepNote": "sliced and well washed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "oz",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 500,
+          "metricUnit": "g",
+          "usQty": 4,
+          "usUnit": "cups",
+          "item": "Floury potatoes",
+          "prepNote": "diced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1000,
+          "metricUnit": "ml",
+          "usQty": 4.25,
+          "usUnit": "cups",
+          "item": "Light chicken or vegetable stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Double cream",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "White pepper",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "Chives",
+          "prepNote": "to finish",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Double-Wash & 15-Min Zero-Colour Sweat",
+      "instruction": "Quarter and thinly slice washed green-white leeks soaking rings cleanly inside cold bowl so farm grit drops to bottom; lift clean out and drain. Melt salted butter slowly inside heavy soup pot, toss drained leeks with pinch sea salt, clamp tight lid on and sweat gently over lowest flame 15 minutes until collapsed velvety soft without browning.",
+      "timerMinutes": 17,
+      "sensoryCue": "Steaming sweet buttery leeks collapse silk soft bright jade-cream without golden edge scorch."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Maris Piper Simmer & 5-Min Cool Rest",
+      "instruction": "Tip evenly diced peeled floury Maris Piper potatoes and crisp light chicken or vegetable stock into pot; cover halfway and simmer softly 20 minutes until potatoes shatter smoothly against spoon back. Pull cleanly off heat and rest 5 minutes so extreme scalding liquid subsides safely.",
+      "timerMinutes": 25,
+      "sensoryCue": "Collapsed cloudy potato starch hugs soft melting leek shreds thick."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Silk Blend, White Pepper & Cream Swirl",
+      "instruction": "Blend smooth cleanly via stick blender or tall liquidiser (passing via fine sieve if cooking dinner-party formal), return low briefly swirling double cream, crisp salt, and freshly ground white pepper cleanly in, and serve piping hot dotted with crisp snipped chives.",
+      "timerMinutes": 5,
+      "sensoryCue": "Pearly ivory velvet gloss coats spoon back softly without dark pepper spots."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Unpleasant sandy soil crunch across clean silky spoonfuls",
+      "rootCause": "Chopped unsplit whole leeks straight into butter trapping mud between tightly layered leaves.",
+      "immediateFix": "Always split leeks lengthways down core first and swish sliced ribbons aggressively inside deep bowl of cold water."
+    },
+    {
+      "symptom": "Gluey chewy sticky gelatinous slime after blending",
+      "rootCause": "Ran high-speed upright blender at max power continuously over 2 minutes tearing potato starch cells.",
+      "immediateFix": "Pulse swiftly in short bursts just until silken smooth or pass gently through fine potato ricer / mouli first."
+    },
+    {
+      "symptom": "Dull grey-tan muddy broth tint",
+      "rootCause": "Burned leeks golden crisp at high heat early before potatoes added.",
+      "immediateFix": "Keep flame low covered strictly with lid sweating leeks soft translucent green-ivory only."
+    }
+  ],
+  "chefTips": [
+    "Keep half the green tender upper leek leaves strictly intact alongside pale shanks—it tints authentic soup gorgeous sage-cream green.",
+    "Serve beside crisp warm cheese scones or crusty cheddar Welsh rarebit fingers."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "maris-piper-king-edward",
+  "pairedRecipeSlugs": [
+    "watercress-soup",
+    "cream-mushroom-soup",
+    "welsh-rarebit"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Combine fresh sweet garden leeks, floury Maris Piper or Idaho Russet potatoes, unsalted cultured butter, and light stock.",
+    "structuralBreakers": "Never blend continuously with oily margarine or waxy red potatoes which yield watery glue."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/leek-potato-soup-16x9.avif",
+    "hero16x9Webp": "/images/recipes/leek-potato-soup-16x9.webp",
+    "card4x3": "/images/recipes/leek-potato-soup-4x3.avif",
+    "card4x3Webp": "/images/recipes/leek-potato-soup-4x3.webp",
+    "square1x1": "/images/recipes/leek-potato-soup-1x1.webp",
+    "ogCard": "/images/og/leek-potato-soup.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Leek & Potato Soup plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/leek-potato-soup",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

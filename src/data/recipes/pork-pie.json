@@ -1,0 +1,325 @@
+{
+  "id": "026",
+  "slug": "pork-pie",
+  "status": "published",
+  "titleEn": "Melton Mowbray Pork Pie",
+  "titleRegional": "Melton Mowbray, Leicestershire · Georgian / PGI protected",
+  "pronunciationEn": "[MEL-tuhn MOH-bray pawk py]",
+  "speechLang": "en-GB",
+  "etymologyNote": "18th-century fox-hunting pocket pie originating in Melton Mowbray using hand-raised boiling lard crust, uncured chopped shoulder, and poured bone jelly.",
+  "spoSummary": "Melton Mowbray Pork Pie pours boiling lard-and-water hot-water crust into strong flour, hand-raises a free-standing barrel around chilled uncured coarsely chopped pork shoulder and bacon, bakes bare at 180 °C for 90 minutes to >= 75 °C core, then funnels hot trotter-gelatine stock inside for an overnight 8-hour chill.",
+  "headnote": "Protected in Leicestershire’s market town of Melton Mowbray, authentic English hunting-pocket Pork Pie showcases three centuries of architectural pastry craft: hand-raised hot-water crust. Pouring boiling pig lard and water straight onto strong bread flour gelatinises surface starch instantly while melted fat stays warm and clay-mouldable, allowing you to hand-raise a self-supporting cylinder standing completely without tins once cooled slightly around a floured jam jar. Inside goes coarse-chopped UNCURED pork shoulder (which bakes natural grey-beige, never pink cured salami style!) balanced gently with smoky bacon, white pepper, nutmeg, and fresh sage until probed >= 75 °C (167 °F). Wait till baked barrel cools to warm before slowly pouring hot pork-bone gelatine stock inside the top vent, enforcing a calm overnight 8-hour chill so crisp amber slices reveal jewel-like jelly mosaics.",
+  "course": "toad-in-the-hole-bakes-and-pies",
+  "legacyCollection": "pies",
+  "region": "lincolnshire-and-midlands",
+  "countyOrigin": "Melton Mowbray, Leicestershire (PGI Heritage)",
+  "era": "Georgian / PGI protected",
+  "difficulty": "Involved",
+  "dietaryTags": [
+    "PGI-Protected",
+    "Serve-Chilled",
+    "UK FSA Verified"
+  ],
+  "allergens": [
+    "Gluten",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 60,
+    "cookMinutes": 90,
+    "passiveMinutes": 480,
+    "restSummary": "Overnight 8-hour fridge set after funnelling hot bone-stock jelly through the steam vent so slices hold clean.",
+    "totalMinutes": 630
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 180,
+      "fanCelsius": 160,
+      "fahrenheit": 350,
+      "gasMark": "Gas 4",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    },
+    {
+      "label": "UK FSA Pork Sausage & Pudding Core Target",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Confirm centre core reaches 75 °C (167 °F) for 30s (or 70 °C held 2 min); start bangers slow at 155 °C (310 °F) unpricked."
+    }
+  ],
+  "yield": {
+    "baseServings": 1,
+    "unitLabel": "slices",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Hot-water crust",
+      "items": [
+        {
+          "metricQty": 450,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "cups",
+          "item": "Strong flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "Lard",
+          "prepNote": "",
+          "pantryKey": "beef-dripping-suet",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Water",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Filling",
+      "items": [
+        {
+          "metricQty": 700,
+          "metricUnit": "g",
+          "usQty": 1.5,
+          "usUnit": "lb",
+          "item": "Pork shoulder",
+          "prepNote": "coarsely chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.25,
+          "usUnit": "oz",
+          "item": "Bacon",
+          "prepNote": "chopped",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "White pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Mace",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.5,
+          "usUnit": "tsp",
+          "item": "Ground ginger",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Chopped sage",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Egg",
+          "prepNote": "beaten, for glazing",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Jelly",
+      "items": [
+        {
+          "metricQty": 300,
+          "metricUnit": "ml",
+          "usQty": 1.25,
+          "usUnit": "cups",
+          "item": "Hot pork stock with 2 leaves gelatine",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Boil Hot-Water Crust & Raise Barrel",
+      "instruction": "Boil lard and salted water briskly until fat melts completely, pour straight onto strong bread flour and knead warm until smooth pliable dough. Reserve one-third covered warm for lid; work remainder cleanly upward around floured glass jar until forming sturdy free-standing shell; chill barrel 20 min firm.",
+      "timerMinutes": 30,
+      "sensoryCue": "Warm smooth matte dough holds sharp upright cylinder walls without sagging."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Pack Coarse Uncured Pork & Bare Bake",
+      "instruction": "Combine coarsely hand-chopped (never minced mush!) uncured pork shoulder and bacon with sage, mace, ginger, white pepper, and salt; pack firmly into chilled shell avoiding air gaps. Lid, crimp edges tightly, cut wide central steam hole, brush beaten egg, and bake bare at 180 °C / 350 °F (fan 160 °C, gas 4) 90 min (glazing twice mid-bake) until core holds 75 °C (167 °F) for 30s.",
+      "timerMinutes": 90,
+      "sensoryCue": "Rich mahogany hot-water wall stands bow-curved subtly outside tender spiced grey-pink uncured meat."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Jelly Funnel Pour & 8-Hr Overnight Set",
+      "instruction": "Cool baked pie on rack 1 hour till lukewarm, bloom gelatine leaves into hot seasoned pork/chicken stock, and pour slowly through paper funnel into steam chimney shaking gently so broth fills every air space. Refrigerate strictly overnight 8+ hours before slicing wedges.",
+      "timerMinutes": 480,
+      "sensoryCue": "Clear set golden savoury jelly fills crisp gaps neatly between solid marble pork and crisp pastry."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Paste barrel slumps collapsed mid-bake onto tray",
+      "rootCause": "Oven too fierce early or hot-water dough pressed warm directly without 20-min cool set before loading.",
+      "immediateFix": "Chill raised empty shell 20 min, bake tightly inside loose parchment belly band collar for first 45 min, then peel collar crisp."
+    },
+    {
+      "symptom": "Pork centre turns out dry crumbling gray sawdust",
+      "rootCause": "Supermarket minced sausage meat or cured pink bacon dominated uncured shoulder.",
+      "immediateFix": "Always hand-chop uncured 80/20 fat-to-lean shoulder/belly into ~8 mm cubes so natural pork juices self-baste."
+    },
+    {
+      "symptom": "Pouring jelly leaks straight down through bottom seam cracks",
+      "rootCause": "Poured scorching boiling liquid into dry shell or bottom seam cracked.",
+      "immediateFix": "Pour stock lukewarm (barely liquid 45 °C) slowly 2 tbsp at a time so gelatin seals slight pin-cracks fast."
+    }
+  ],
+  "chefTips": [
+    "Unquestionably tastes strongest cold straight from fridge next day beside yellow piccalilli and sharp English mustard.",
+    "Boiling melted lard cleanly prevents flour hydration cracks while creating famous biscuit-crunch walls."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": true,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "UK FSA Pork & Sausage Standard: probe sausage or pork core to >= 75 °C (167 °F) for 30s (or 70 °C / 2 min) with zero pink juices, then honour rest window.",
+    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+  },
+  "butcherSpecKey": "bury-black-pudding-chub",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Hand-Raised Hot-Water Lard Pastry Shell",
+      "tempC": 55,
+      "tempF": 131,
+      "textureCue": "Boiling lard-and-water strong-flour paste moulded warm around jam jar into free-standing barrel.",
+      "imageAvif": "/images/process/pork-pie-s1.avif",
+      "imageWebp": "/images/process/pork-pie-s1.webp",
+      "alt": "Melton Mowbray Pork Pie Stage 1 (Hand-Raised Hot-Water Lard Pastry Shell): Boiling lard-and-water strong-flour paste moulded warm around jam jar into free-standing barrel."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Uncured Chopped Pork & 75°C Center Bake",
+      "tempC": 180,
+      "tempF": 350,
+      "textureCue": "Coarsely chopped shoulder + mace baked bare 90 min (mid-bake double glaze) to bow gently grey inside.",
+      "imageAvif": "/images/process/pork-pie-s2.avif",
+      "imageWebp": "/images/process/pork-pie-s2.webp",
+      "alt": "Melton Mowbray Pork Pie Stage 2 (Uncured Chopped Pork & 75°C Center Bake): Coarsely chopped shoulder + mace baked bare 90 min (mid-bake double glaze) to bow gently grey inside."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Hot Gelatine Stock Pour & Overnight Chill",
+      "tempC": 4,
+      "tempF": 39,
+      "textureCue": "Funnel clear seasoned trotter/bone jelly slowly into baked air-gap, chilling 8 hrs to glassy mosaic slice.",
+      "imageAvif": "/images/process/pork-pie-s3.avif",
+      "imageWebp": "/images/process/pork-pie-s3.webp",
+      "alt": "Melton Mowbray Pork Pie Stage 3 (Hot Gelatine Stock Pour & Overnight Chill): Funnel clear seasoned trotter/bone jelly slowly into baked air-gap, chilling 8 hrs to glassy mosaic slice."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "piccalilli",
+    "ploughmans-lunch",
+    "scotch-egg"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use grass-fed uncured boneless pork butt/shoulder + fresh fatback/belly and pure rendered pig lard with high-protein bread flour.",
+    "structuralBreakers": "Never use cold shortcrust butter pastry, food-processor beef/pork paste, or cured nitrated ham sausages."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/pork-pie-16x9.avif",
+    "hero16x9Webp": "/images/recipes/pork-pie-16x9.webp",
+    "card4x3": "/images/recipes/pork-pie-4x3.avif",
+    "card4x3Webp": "/images/recipes/pork-pie-4x3.webp",
+    "square1x1": "/images/recipes/pork-pie-1x1.webp",
+    "ogCard": "/images/og/pork-pie.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Melton Mowbray Pork Pie plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/pork-pie",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

@@ -1,0 +1,229 @@
+{
+  "id": "053",
+  "slug": "pea-ham-soup",
+  "status": "published",
+  "titleEn": "Pea & Ham Soup",
+  "titleRegional": "London Fog & Northern Industrial Kitchens · Pottage tradition",
+  "pronunciationEn": "[pee uhn ham soop]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Descendant of London’s 19th-century pea-soup \"London Particular\", built by simmering a whole smoked ham hock directly with yellow split peas.",
+  "spoSummary": "Northern Pea & Ham Soup simmers whole unsmoked or lightly oak-smoked ham hock submerged gently for 90 minutes into aromatic ham stock, cools hock 15 minutes cleanly to shred tender meat, boils yellow split peas and mirepoix 45 minutes into velvet pottage blended half-smooth before returning warm ham and white pepper.",
+  "headnote": "Direct culinary descendant of thick Victorian London fog pottage (\"London Particular\"), comforting northern Pea & Ham Soup lets humble cured smoked ham hock perform double magic as meat garnish and gelatinous bone stock. Gently simmering a meaty cured hock submerged 90 minutes loosens collagen joints while transferring deep oak-smoke salinity into golden cooking liquor—removing the hock carefully onto a platter to cool 15 minutes lets fingers shred tender ribbons cleanly away from heavy bone and tough rind without burns. Pouring rinsed yellow split peas, onion, carrot, celery, and bay leaf cleanly into strained smokey broth breaks peas smoothly down over 45 gentle minutes; blending only half leaves traditional peasant texture thick beside shredded salty pork and sharp white pepper.",
+  "course": "onion-gravies-ale-jus-and-liquor",
+  "legacyCollection": "soups",
+  "region": "cumbria-and-northern-fells",
+  "countyOrigin": "London Fog & Northern Industrial Kitchens",
+  "era": "Pottage tradition",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Make-Ahead",
+    "Freezer-Friendly",
+    "High-Fibre"
+  ],
+  "allergens": [
+    "Gluten",
+    "Celery"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 120,
+    "passiveMinutes": 15,
+    "restSummary": "15-minute ham hock cooling out of simmering liquor so shredded pork separates cleanly without scalding fingers.",
+    "totalMinutes": 150
+  },
+  "temperatures": [
+    {
+      "label": "Stovetop Pan & Simmer Control",
+      "celsius": 98,
+      "fahrenheit": 208,
+      "note": "Maintain steady gentle hob heat avoiding hard scorching unless actively caramelising."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "300 ml generous ladle",
+    "portionSizeUs": "1 1/4 cups ladle",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Smoked ham hock (about 900g)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 500,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "lb",
+          "item": "Yellow split peas",
+          "prepNote": "rinsed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Onion",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Carrots",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Celery sticks",
+          "prepNote": "chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Bay leaves",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1800,
+          "metricUnit": "ml",
+          "usQty": 7.5,
+          "usUnit": "cups",
+          "item": "Water or light stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "White pepper",
+          "prepNote": "To taste / as needed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "slices",
+          "usQty": 2,
+          "usUnit": "slices",
+          "item": "Crusty bread",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "90-Min Smoked Hock Bone Simmer & 15-Min Cool",
+      "instruction": "Submerge whole smoked ham hock inside heavy stockpot with 1.8 litres cold water, bring up gently to lazy simmer, skim surface froth cleanly, cover half-lidded and simmer 90 minutes until meat tears easily off bone. Lift hock out cleanly onto wide board resting 15 minutes cool enough to shred meat neatly.",
+      "timerMinutes": 105,
+      "sensoryCue": "Broth turns aromatic amber smelling cleanly of hardwood smoked pork and ham bone."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "45-Min Yellow Split-Pea & Root Pottage",
+      "instruction": "Pour rinsed yellow split peas, diced onion, carrot, celery, and crisp bay leaves directly into hot reserved ham liquor (skim fat slightly if preferred); simmer half-lidded 45 minutes stirring occasionally off pan bottom until split peas dissolve tender silky.",
+      "timerMinutes": 45,
+      "sensoryCue": "Split peas collapse into thick creamy gold soup hugging softened carrot confetti."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Half-Smooth Northern Texture & Ham Return",
+      "instruction": "Remove bay leaves, blend precisely half the pot smooth (leaving half chunky northern style!), stir shredded smoked ham strips thoroughly back in warming piping hot 5 minutes cleanly, season sharply with white pepper (check salt carefully!), and serve alongside buttered crusty bread.",
+      "timerMinutes": 8,
+      "sensoryCue": "Thick silky gold pottage carries tender smoky meat strands cleanly in every spoonful."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Finished soup turns shockingly bitter rock-salty",
+      "rootCause": "Added extra sea salt before tasting already salty cured pork hock broth.",
+      "immediateFix": "Wait strictly until final blending to salt; dilute overly salty batch easily with cubed raw floury potato simmered 15 min."
+    },
+    {
+      "symptom": "Stiff dry hard pea pebbles refuse softening after 1 hour",
+      "rootCause": "Old dusty multi-year dried split peas cooked directly alongside salt or heavy acid early.",
+      "immediateFix": "Keep split peas simmer briskly covered topping slightly with unsalted kettle water 20 more min."
+    },
+    {
+      "symptom": "Charred sticky pea crust scalded onto steel pot bottom",
+      "rootCause": "Failed to stir thick heavy settling split pea starch during final 20 minutes.",
+      "immediateFix": "Use thick heavy cast-iron pot and scrape wood spoon rhythmically across bottom every 5 minutes."
+    }
+  ],
+  "chefTips": [
+    "Yellow split peas deliver authentic mellow earthiness whereas bright green split peas create classic vibrant St Germain soup.",
+    "Reheating next morning thickens pot dramatically—whisk splash hot boiling water cleanly back to spoon flow."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "pairedRecipeSlugs": [
+    "oxtail-soup",
+    "welsh-rarebit",
+    "mushy-peas"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Ask meat counters for un-glazed smoky smoked pork hock/shank (shanks work superbly) alongside bright yellow split peas.",
+    "structuralBreakers": "Never substitute soft red coral lentils (vanishes into flat soup in 10 min lacking substantial split-pea sweetness) or pre-sliced salty honey deli ham."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/pea-ham-soup-16x9.avif",
+    "hero16x9Webp": "/images/recipes/pea-ham-soup-16x9.webp",
+    "card4x3": "/images/recipes/pea-ham-soup-4x3.avif",
+    "card4x3Webp": "/images/recipes/pea-ham-soup-4x3.webp",
+    "square1x1": "/images/recipes/pea-ham-soup-1x1.webp",
+    "ogCard": "/images/og/pea-ham-soup.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Pea & Ham Soup plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/pea-ham-soup",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

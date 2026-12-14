@@ -1,0 +1,238 @@
+{
+  "id": "040",
+  "slug": "sausage-casserole",
+  "status": "published",
+  "titleEn": "Sausage & Bean Casserole",
+  "titleRegional": "Mid-Century Family Slow-Cooker Kitchens · Mid-century",
+  "pronunciationEn": "[SOS-ij KAS-uh-rohl]",
+  "speechLang": "en-GB",
+  "etymologyNote": "One-pot British weekday institution combining sage/Cumberland bangers, smoky paprika tomatoes, and creamy butter/haricot beans.",
+  "spoSummary": "Weekday Sausage & Bean Casserole browns eight unpricked pork sausages evenly before simmering gently 40 minutes inside smoky paprika tomato-and-cannellini bean stock until sausages reach UK FSA 75 °C (167 °F) and rest 5 minutes so hearty bean sauce clings velvet thick.",
+  "headnote": "Britain’s quintessential weeknight comforting supper elevates store-cupboard tins cleanly through proper sear sequencing and slow bean emulsion. Browning eight coarse unpricked Cumberland or herbed pork sausages gently first extracts savoury pork fat and brown pan crust across a heavy Dutch oven—never prick skins, allowing internal sage juices to steam inside taut hog casings cleanly while resting briefly aside. Softening sliced onions and fragrant garlic across those savoury drippings alongside sweet smoked Spanish paprika and concentrated tomato purée thickens cleanly with starchy tinned haricot or cannellini beans inside simmering chicken stock over 35–40 calm minutes until bangers safely probe 75 °C (167 °F) for 30s. A quiet 5-minute pot rest melts bean starch smooth right alongside buttery mash or crusty doorstop bread.",
+  "course": "classic-bangers-and-regional-sausages",
+  "legacyCollection": "pub",
+  "region": "lincolnshire-and-midlands",
+  "countyOrigin": "Mid-Century Family Slow-Cooker Kitchens",
+  "era": "Mid-century",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "One-Pot",
+    "UK FSA Verified"
+  ],
+  "allergens": [
+    "Gluten"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 50,
+    "passiveMinutes": 5,
+    "restSummary": "5-minute uncovered pot rest so bean-thickened tomato gravy settles cleanly around 75°C pork sausages.",
+    "totalMinutes": 70
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Sausage & Pudding Core Target",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Confirm centre core reaches 75 °C (167 °F) for 30s (or 70 °C held 2 min); start bangers slow at 155 °C (310 °F) unpricked."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 generous pub portion (~280 g)",
+    "portionSizeUs": "1 generous pub portion (~10 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 8,
+          "metricUnit": "whole",
+          "usQty": 8,
+          "usUnit": "whole",
+          "item": "Pork sausages",
+          "prepNote": "",
+          "pantryKey": "cumberland-pgi-coil",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "Onion",
+          "prepNote": "sliced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "Garlic cloves",
+          "prepNote": "sliced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14,
+          "usUnit": "oz",
+          "item": "Tin chopped tomatoes",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14,
+          "usUnit": "oz",
+          "item": "Tin cannellini or haricot beans",
+          "prepNote": "drained",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Chicken stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Tomato purée",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Smoked paprika",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "Dried mixed herbs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "slices",
+          "usQty": 2,
+          "usUnit": "slices",
+          "item": "Crusty bread",
+          "prepNote": "to serve",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Gentle Whole-Sausage Brown",
+      "instruction": "Brown eight unpricked coarse pork sausages evenly in heavy flameproof casserole with splash oil over medium-low heat 10–12 minutes until golden bronze; transfer gently to warm side plate without piercing.",
+      "timerMinutes": 12,
+      "sensoryCue": "Intact skins shine bronzed gold leaving tasty caramel fond coating pan floor."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Paprika Sofrito & Stock Deglaze",
+      "instruction": "Melt sliced onion and crushed garlic patiently 8 minutes in leftover fat until translucent sweet, stir tomato purée and smoked paprika 60s aromatic, then pour chopped plum tomatoes, hot chicken stock, dried mixed herbs, and drained white beans.",
+      "timerMinutes": 10,
+      "sensoryCue": "Smoky bright brick-red gravy thickens as hot broth scrubs golden pan fond clean."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "40-Min Bean Simmer, 75°C Check & 5-Min Rest",
+      "instruction": "Nestle sausages and resting tray juices halfway down into bubbling beans, half-cover lid, and simmer softly 35–40 minutes (or low slow-cooker 5–6 hrs) until glossy sauce thickens and sausages verify >= 75 °C (167 °F) for 30s. Rest 5 min uncovered off heat before serving.",
+      "timerMinutes": 45,
+      "sensoryCue": "Creamy whole white beans suspend inside smoky velvety tomato gravy surrounding plump bangers."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Watery thin soup refusing to hug sausages",
+      "rootCause": "Cooked tight lidded entire simmer trapping steam moisture without starch release.",
+      "immediateFix": "Remove lid for final 12 min or crush 2 tbsp cannellini beans gently with fork edge to thicken naturally."
+    },
+    {
+      "symptom": "Mushy disintegrated bean slurry",
+      "rootCause": "Stirred vigorously or boiled aggressively at full rapid bubble.",
+      "immediateFix": "Keep simmer very soft shaking pot gently by handles rather than smashing beans early."
+    },
+    {
+      "symptom": "Burnt sour bitter paprika edge",
+      "rootCause": "Dumped smoky paprika into dry scorching skillet without onions present.",
+      "immediateFix": "Stir paprika softly into damp softened onions for strictly 30s right before wet tomatoes enter."
+    }
+  ],
+  "chefTips": [
+    "A small glug of dark Worcestershire sauce or splash of dry cider brightens sweet tinned tomatoes into deep gastropub flavour.",
+    "Leftovers improve remarkably next day reheated gently until steaming piping hot."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": true,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "UK FSA Pork & Sausage Standard: probe sausage or pork core to >= 75 °C (167 °F) for 30s (or 70 °C / 2 min) with zero pink juices, then honour rest window.",
+    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+  },
+  "butcherSpecKey": "cumberland-pgi-coil",
+  "pairedRecipeSlugs": [
+    "bangers-and-mash",
+    "braised-red-cabbage",
+    "onion-gravy"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Choose coarse unsmoked pork sausages (with pepper/sage notes) and cannellini or Great Northern white beans with Spanish Pimentón dulce.",
+    "structuralBreakers": "Never drop spicy chorizo-only unless balanced with pork bangers, or cook without browning links first."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/sausage-casserole-16x9.avif",
+    "hero16x9Webp": "/images/recipes/sausage-casserole-16x9.webp",
+    "card4x3": "/images/recipes/sausage-casserole-4x3.avif",
+    "card4x3Webp": "/images/recipes/sausage-casserole-4x3.webp",
+    "square1x1": "/images/recipes/sausage-casserole-1x1.webp",
+    "ogCard": "/images/og/sausage-casserole.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Sausage & Bean Casserole plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/sausage-casserole",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

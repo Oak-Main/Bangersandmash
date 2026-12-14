@@ -1,0 +1,224 @@
+{
+  "id": "017",
+  "slug": "yorkshire-pudding",
+  "status": "published",
+  "titleEn": "Perfect Yorkshire Puddings",
+  "titleRegional": "Yorkshire · Georgian (1737)",
+  "pronunciationEn": "[YAWK-shuh PUD-ing]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Born in 18th-century Yorkshire as \"dripping pudding\" baked directly underneath turning beef spits to catch every savoury drop.",
+  "spoSummary": "Four ingredients—equal volumes of plain flour, whole eggs, and milk plus salt—rest at least 30 minutes before hitting smoking 220 °C beef dripping in heavy dark steel muffin tins for 20 undisturbed minutes until puffed bronze crisp.",
+  "headnote": "Invented explicitly in 1737 Yorkshire as \"dripping pudding\" baked directly beneath open beef roasting spits, crisp towering Yorkshires require no baking powder—only protein elasticity, resting patience, and blinding heat transfer. Measuring flour, cracked whole eggs, and full-fat milk strictly by equal volume yields delicate custard-batter liquidity that expands violently when chilled resting starches shock against smoking 220 °C (425 °F) pure rendered beef dripping. A mandatory 30-minute rest (overnight chilled works even better) allows gliadin and glutenin flour strands to relax uniformly so thin puffed walls stretch triple height instead of collapsing heavy and rubbery mid-bake. Never open the oven latch during the crucial 20-minute oven spring, and serve briskly while hollow warm interiors stand proud ready for hot onion-roast gravy.",
+  "course": "toad-in-the-hole-bakes-and-pies",
+  "legacyCollection": "roasts",
+  "region": "cumbria-and-northern-fells",
+  "countyOrigin": "Yorkshire (1737 Sir George Strickland Receipt)",
+  "era": "Georgian (1737)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian (w/ veg oil)",
+    "Make-Ahead Batter"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "passiveMinutes": 30,
+    "restSummary": "Mandatory 30-minute batter rest (up to overnight chilled) so gluten relaxes and puffed crowns never collapse gummy.",
+    "totalMinutes": 60
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 220,
+      "fanCelsius": 200,
+      "fahrenheit": 425,
+      "gasMark": "Gas 7",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    }
+  ],
+  "yield": {
+    "baseServings": 8,
+    "unitLabel": "pieces",
+    "portionSizeMetric": "1 generous slice (~145 g)",
+    "portionSizeUs": "1 generous slice (~5 oz)",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 140,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "cup",
+          "item": "Plain flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "whole",
+          "usQty": 4,
+          "usUnit": "whole",
+          "item": "Large eggs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "ml",
+          "usQty": 0.75,
+          "usUnit": "cup",
+          "item": "Whole milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "tsp",
+          "item": "Fine salt",
+          "prepNote": "Pinch",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 40,
+          "metricUnit": "ml",
+          "usQty": 8,
+          "usUnit": "tsp",
+          "item": "Beef dripping or sunflower oil",
+          "prepNote": "",
+          "pantryKey": "beef-dripping-suet",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Whisk Smooth & 30-Min Relaxation",
+      "instruction": "Crack eggs into measuring jug, note volume line, and measure identical volume each of plain flour and whole milk. Beat flour, eggs, and pinch salt smoothly first, gradually adding milk until single-cream thin. Rest at least 30 minutes.",
+      "timerMinutes": 30,
+      "sensoryCue": "Smooth shiny cream-like batter pours clean without air clumps."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Pre-Heat Dark Carbon Tin Smoking Hot",
+      "instruction": "Preheat oven to 220 °C / 425 °F (fan 200 °C, gas 7). Spoon 1 tsp rendered beef dripping or high-heat sunflower oil cleanly into each cavity of an 8- or 12-hole dark steel tray; roast empty 8–10 minutes until shimmering crisp haze forms.",
+      "timerMinutes": 10,
+      "sensoryCue": "Thin smoking ripples rise gently off dark oil pools without burning black."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Fast Pour & Zero-Peek 20-Min Bake",
+      "instruction": "Fill sizzling cavities cleanly two-thirds full from spouted jug, rush straight onto upper shelf, and bake strictly untouched 18–20 minutes until blown tall crisp mahogany golden around crisp custard centres.",
+      "timerMinutes": 20,
+      "sensoryCue": "Hollow puffed bronze crowns stand firm crisp without collapsing when served hot."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Puddings slump deflated instantly upon exiting oven",
+      "rootCause": "Oven door cracked open before gluten walls set dry crisp, or oven temperature dipped below 210 °C.",
+      "immediateFix": "Switch light on externally to peek; leave untouched full 20 min until crust glows deep dark gold."
+    },
+    {
+      "symptom": "Batter boils over tray creating smoky floor rings",
+      "rootCause": "Wells filled completely to rim instead of 2/3 capacity.",
+      "immediateFix": "Fill strictly 65–70% cavity depth allowing rapid expansion space cleanly inside steel wells."
+    },
+    {
+      "symptom": "Rubbery egg-dense soggy bottoms",
+      "rootCause": "Silicone baking cups or thick insulated ceramic muffin trays prevented rapid oil sear.",
+      "immediateFix": "Always bake inside thin dark carbon steel pans conducting crisp heat straight upward."
+    }
+  ],
+  "chefTips": [
+    "Resting overnight covered inside the fridge and pulling out 20 minutes pre-pour produces extraordinary dramatic oven rise.",
+    "Reheat cooled pre-baked puddings briskly 4 minutes at 220 °C straight onto wire shelf so crisp walls return instantly."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": false,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "Use British Lion-marked (or pasteurised abroad) eggs for runny/no-cook yolks, observe all pastry/soak chill times at <= 4 °C, and reheat baked left-overs >= 75 °C.",
+    "storageAndReheatRule": "Follow make-ahead rest & chill windows strictly; refrigerate cooked portions below 4 °C within 90 minutes and reheat steaming throughout once."
+  },
+  "butcherSpecKey": "beef-dripping-roasting",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Equal-Volume Batter & 30-Min Relaxation",
+      "tempC": 18,
+      "tempF": 64,
+      "textureCue": "Eggs, flour, and whole milk whisked smooth like single cream, resting 30+ min so trapped air settles.",
+      "imageAvif": "/images/process/yorkshire-pudding-s1.avif",
+      "imageWebp": "/images/process/yorkshire-pudding-s1.webp",
+      "alt": "Perfect Yorkshire Puddings Stage 1 (Equal-Volume Batter & 30-Min Relaxation): Eggs, flour, and whole milk whisked smooth like single cream, resting 30+ min so trapped air settles."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "220°C Smoking Beef-Dripping Cavities",
+      "tempC": 220,
+      "tempF": 425,
+      "textureCue": "Carbon-steel muffin tin preheated 10 min with beef dripping until white haze ripples on metal surface.",
+      "imageAvif": "/images/process/yorkshire-pudding-s2.avif",
+      "imageWebp": "/images/process/yorkshire-pudding-s2.webp",
+      "alt": "Perfect Yorkshire Puddings Stage 2 (220°C Smoking Beef-Dripping Cavities): Carbon-steel muffin tin preheated 10 min with beef dripping until white haze ripples on metal surface."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Zero-Peek Oven Spring & Crisp Rim",
+      "tempC": 220,
+      "tempF": 425,
+      "textureCue": "Bake undisturbed 20 min until doubled bronze crowns form crisp airy wells ready for onion gravy.",
+      "imageAvif": "/images/process/yorkshire-pudding-s3.avif",
+      "imageWebp": "/images/process/yorkshire-pudding-s3.webp",
+      "alt": "Perfect Yorkshire Puddings Stage 3 (Zero-Peek Oven Spring & Crisp Rim): Bake undisturbed 20 min until doubled bronze crowns form crisp airy wells ready for onion gravy."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "roast-beef-yorkshire",
+    "onion-gravy",
+    "roast-potatoes"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Use standard unbleached all-purpose flour, pure grass-fed tallow or high-smoke-point sunflower oil inside deep carbon-steel popover or muffin pans.",
+    "structuralBreakers": "Never use cake/self-raising flour (lifts unevenly then collapses) or low-smoke butter/olive oil (burns black acrid by 220 °C)."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/yorkshire-pudding-16x9.avif",
+    "hero16x9Webp": "/images/recipes/yorkshire-pudding-16x9.webp",
+    "card4x3": "/images/recipes/yorkshire-pudding-4x3.avif",
+    "card4x3Webp": "/images/recipes/yorkshire-pudding-4x3.webp",
+    "square1x1": "/images/recipes/yorkshire-pudding-1x1.webp",
+    "ogCard": "/images/og/yorkshire-pudding.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Perfect Yorkshire Puddings plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/yorkshire-pudding",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}

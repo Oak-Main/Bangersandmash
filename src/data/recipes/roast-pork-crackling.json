@@ -1,0 +1,299 @@
+{
+  "id": "013",
+  "slug": "roast-pork-crackling",
+  "status": "published",
+  "titleEn": "Roast Pork with Crackling & Apple Sauce",
+  "titleRegional": "Midlands & Orchard Cider Counties · Georgian",
+  "pronunciationEn": "[rohst pawk with KRAK-ling]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Classic English two-temperature crackling technique contrasts overnight fridge desiccation with tart Bramley apple and cider gravy.",
+  "spoSummary": "Dry-chilled scored pork shoulder or belly skin rubbed with oil, fennel seeds, and flaky salt blasts at 240 °C (475 °F) for 30 minutes to blister glass-crisp crackling before roasting slow at 170 °C to 75 °C core temperature and resting 20 minutes beside sharp Bramley apple sauce.",
+  "headnote": "Proper shattering English pork crackling hinges on ruthless moisture eradication rather than extra oil basting. Leaving scored skin wiped bone-dry uncovered inside your cold refrigerator overnight desiccates upper collagen layers so fierce 240 °C (475 °F) opening heat flashes deep water pockets inside rind into light puffed honeycomb bubbles within 30 minutes. Dropping the oven quickly down to 170 °C (340 °F) protects crunchy blistered crust while slow-braising rich pork shoulder intramuscular fat evenly until core meat reaches UK FSA safe 75 °C (167 °F) for 30 seconds. Always lift the finished joint onto a warm platter to rest 20 minutes while crisp orchard Bramley apples cook down effortlessly with unsalted butter into tart sauce cutting juicy pork.",
+  "course": "toad-in-the-hole-bakes-and-pies",
+  "legacyCollection": "roasts",
+  "region": "lincolnshire-and-midlands",
+  "countyOrigin": "Midlands & Orchard Cider Counties",
+  "era": "Georgian",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Sunday-Roast",
+    "UK FSA Verified"
+  ],
+  "allergens": [
+    "Gluten",
+    "Dairy",
+    "Sulphites"
+  ],
+  "timings": {
+    "prepMinutes": 20,
+    "cookMinutes": 150,
+    "passiveMinutes": 40,
+    "restSummary": "20-minute dry-salt surface sweat wipe + 20-minute rested carve window so blistered crackling shatters clean.",
+    "totalMinutes": 210
+  },
+  "temperatures": [
+    {
+      "label": "Primary Oven Baking Temperature",
+      "celsius": 240,
+      "fanCelsius": 220,
+      "fahrenheit": 475,
+      "gasMark": "Gas 9",
+      "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
+    },
+    {
+      "label": "UK FSA Pork Sausage & Pudding Core Target",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Confirm centre core reaches 75 °C (167 °F) for 30s (or 70 °C held 2 min); start bangers slow at 155 °C (310 °F) unpricked."
+    }
+  ],
+  "yield": {
+    "baseServings": 6,
+    "unitLabel": "servings",
+    "portionSizeMetric": "300 ml generous ladle",
+    "portionSizeUs": "1 1/4 cups ladle",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "Main Ingredients",
+      "items": [
+        {
+          "metricQty": 2,
+          "metricUnit": "kg",
+          "usQty": 4.5,
+          "usUnit": "lb",
+          "item": "Pork shoulder or loin",
+          "prepNote": "skin scored",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 24,
+          "metricUnit": "g",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Sea salt flakes",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Fennel seeds",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "Oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Apple sauce",
+      "items": [
+        {
+          "metricQty": 3,
+          "metricUnit": "whole",
+          "usQty": 3,
+          "usUnit": "whole",
+          "item": "Bramley apples",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 25,
+          "metricUnit": "g",
+          "usQty": 1.75,
+          "usUnit": "tbsp",
+          "item": "Butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Water",
+          "prepNote": "Splash",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Gravy",
+      "items": [
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "Flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "ml",
+          "usQty": 1.25,
+          "usUnit": "cups",
+          "item": "Cider",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "ml",
+          "usQty": 1.25,
+          "usUnit": "cups",
+          "item": "Chicken stock",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Desiccate Skin & 240°C Blister Blast",
+      "instruction": "Following overnight uncovered fridge dry, wipe scored rind completely bone-dry with paper towel, rub lightly with oil, fennel seeds, and generous flaky salt inside score lines, and rest 20 min ambient. Roast 30 min at 240 °C / 475 °F (fan 220 °C, gas 9).",
+      "timerMinutes": 30,
+      "sensoryCue": "Skin crackles audibly across oven and rises into crisp white honeycomb blisters."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Slow 170°C Shoulder Render & 75°C Probe",
+      "instruction": "Lower oven cleanly to 170 °C / 340 °F (fan 150 °C, gas 3) and roast 2 hours more until core holds UK FSA 75 °C (167 °F) for 30s and bone/shoulder yields smoothly. Meanwhile stew sliced Bramley apples gently with butter and sugar 10 minutes into tart foam.",
+      "timerMinutes": 120,
+      "sensoryCue": "Internal shoulder melts succulent beneath solid blistered amber skin slab."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "20-Min Joint Rest & Cider Tray Gravy",
+      "instruction": "Slide joint onto wooden board uncovered (never foil-tent crackling!) for 20 minutes so meat relaxes while keeping crackling crisp. Skim excess pork fat from tin, whisk flour, dry West Country cider, and stock smooth for glossy apple-pork gravy.",
+      "timerMinutes": 20,
+      "sensoryCue": "Pried crackling slab snaps like brittle toffee beside tender pork slices."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Leather-tough chewy rind instead of crisp bubbles",
+      "rootCause": "Wrapped skin wet inside supermarket plastic or covered pork with damp foil during rest.",
+      "immediateFix": "Slice unbroken rind sheet off cleanly and blast solo directly under high grill 3 minutes on wire rack."
+    },
+    {
+      "symptom": "Bramley apples stay clunky chunks rather than smooth purée",
+      "rootCause": "Sweet eating apples chosen instead of high-malic-acid culinary cooking apples.",
+      "immediateFix": "Mash hard with clean fork and add brisk squeeze of lemon juice for tart fruit lift."
+    },
+    {
+      "symptom": "Salt scores burn bitter black on oven rack",
+      "rootCause": "Excess flaky crystals toasted exposed directly under top heating element.",
+      "immediateFix": "Shake loose excess salt grains off outer top just before sliding pork down to centre shelf."
+    }
+  ],
+  "chefTips": [
+    "Never tent crisp pork crackling under aluminium foil while resting—trapped steam turns shattering bubbles rubbery in three minutes.",
+    "Ask your butcher for fine 5 mm diamond/parallel scores cutting strictly through fat without breaching red muscle below."
+  ],
+  "fsaSafety": {
+    "requiresPorkOrPoultryTemp": true,
+    "requiresOffalTemp": false,
+    "requiresRestWindow": true,
+    "coreTempRule": "UK FSA Pork & Sausage Standard: probe sausage or pork core to >= 75 °C (167 °F) for 30s (or 70 °C / 2 min) with zero pink juices, then honour rest window.",
+    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+  },
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Dry-Chilled Scored Skin & Flaky Salt",
+      "tempC": 4,
+      "tempF": 39,
+      "textureCue": "Overnight uncovered chill leaves rind parchment-dry so salt draws last surface droplets before roasting.",
+      "imageAvif": "/images/process/roast-pork-crackling-s1.avif",
+      "imageWebp": "/images/process/roast-pork-crackling-s1.webp",
+      "alt": "Roast Pork with Crackling & Apple Sauce Stage 1 (Dry-Chilled Scored Skin & Flaky Salt): Overnight uncovered chill leaves rind parchment-dry so salt draws last surface droplets before roasting."
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "240°C Crackling Blister Opening Blast",
+      "tempC": 240,
+      "tempF": 465,
+      "textureCue": "First 30 minutes at 240°C expands water bubbles inside rind pores into puffed crackling bubbles before dropping heat.",
+      "imageAvif": "/images/process/roast-pork-crackling-s2.avif",
+      "imageWebp": "/images/process/roast-pork-crackling-s2.webp",
+      "alt": "Roast Pork with Crackling & Apple Sauce Stage 2 (240°C Crackling Blister Opening Blast): First 30 minutes at 240°C expands water bubbles inside rind pores into puffed crackling bubbles before dropping heat."
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "FSA 75°C Pork Hold & Bramley Purée Cut",
+      "tempC": 75,
+      "tempF": 167,
+      "textureCue": "Crack off crisp honeycomb crackling slab, verify 75°C pork core, rest 20 min, pair with sharp Bramley purée.",
+      "imageAvif": "/images/process/roast-pork-crackling-s3.avif",
+      "imageWebp": "/images/process/roast-pork-crackling-s3.webp",
+      "alt": "Roast Pork with Crackling & Apple Sauce Stage 3 (FSA 75°C Pork Hold & Bramley Purée Cut): Crack off crisp honeycomb crackling slab, verify 75°C pork core, rest 20 min, pair with sharp Bramley purée."
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "braised-red-cabbage",
+    "roast-potatoes",
+    "honey-roast-roots"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Ask Asian or Hispanic butcheries for skin-on pork shoulder butt/picnic roast (Boston butt with cap intact) and Granny Smith apples + lemon.",
+    "structuralBreakers": "Skinless boneless pork loin will never produce English crackling regardless of temperature."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/roast-pork-crackling-16x9.avif",
+    "hero16x9Webp": "/images/recipes/roast-pork-crackling-16x9.webp",
+    "card4x3": "/images/recipes/roast-pork-crackling-4x3.avif",
+    "card4x3Webp": "/images/recipes/roast-pork-crackling-4x3.webp",
+    "square1x1": "/images/recipes/roast-pork-crackling-1x1.webp",
+    "ogCard": "/images/og/roast-pork-crackling.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Roast Pork with Crackling & Apple Sauce plated warm on a traditional English stoneware dish",
+    "license": "Original Photographic Archive / Bangers & Mash Editorial",
+    "creator": "Oak & Main Developers LLC",
+    "sourceUrl": "https://bangersandmash.uk/recipe/roast-pork-crackling",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-14"
+}
