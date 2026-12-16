@@ -5,28 +5,31 @@
 // — downstream rendering must show "not yet verified", never invented numbers.
 //
 // Refresh: DICTIONARY_PATH=<bundle> node scripts/build-ingredient-nutrition.mjs
-import { readFileSync, writeFileSync } from 'node:fs'
-
-const DICT_PATH = process.env.DICTIONARY_PATH ?? 'C:/Users/Dell/OneDrive/Desktop/Documents/Kimi/Workspaces/TrueAPI/bundles/ingredient-dictionary.json'
-const CATALOG_PATH = 'C:/Users/Dell/OneDrive/Desktop/Documents/Kimi/Workspaces/TrueAPI/.tmp/wave3-catalogs/Bangersandmash.json'
+import { releaseGate, readJson, atomicWrite } from './nutrition-integrity/release.mjs';
+const pin = readJson(new URL('./nutrition-integrity/legacy.json', import.meta.url));
 const OUT = 'content/ingredient-nutrition.json'
-const norm = (s) => String(s).toLowerCase().replace(/\s+/g, ' ').trim()
-
-const dict = JSON.parse(readFileSync(DICT_PATH, 'utf8'))
-const catalog = JSON.parse(readFileSync(CATALOG_PATH, 'utf8'))
+const dict = readJson(process.env.DICTIONARY_PATH || OUT)
+if (dict.publication === 'review-required') throw Error('Unreviewed export')
+const catalog = process.env.CATALOG_PATH ? readJson(process.env.CATALOG_PATH).ingredients :
+  Object.keys(readJson(OUT).entries)
+const keys = catalog.map(k => k.trim().toLowerCase().replace(/\s+/g, ' '))
+const gate = releaseGate(pin, keys)
 const entries = {}
 let resolved = 0
-for (const ing of catalog.ingredients) {
-  const e = dict.entries[norm(ing)]
-  if (!e) continue
-  entries[norm(ing)] = { display: e.display, resolved: !!e.resolved, fdcId: e.fdcId ?? null, name: e.name ?? null, dataType: e.dataType ?? null, per100g: e.per100g ?? {} }
-  if (e.resolved) resolved += 1
+for (const key of keys) {
+  const e = dict.entries[key]
+  if (!e) throw Error('Incomplete dictionary')
+  const ok = gate.accepts(key,e)
+  entries[key] = {display:e.display,resolved:ok,fdcId:ok?e.fdcId:null,
+    name:ok?e.name:null,dataType:ok?e.dataType:null,per100g:ok?e.per100g:{}}
+  if (ok) resolved++
 }
-writeFileSync(OUT, JSON.stringify({
+gate.check(keys.filter(k => entries[k].resolved))
+atomicWrite(OUT, JSON.stringify({
   bundle: 'bangersandmash-ingredient-nutrition',
   source: 'USDA FoodData Central via TrueAPI portfolio dictionary',
   fetchedAt: dict.fetchedAt,
-  counts: { catalog: catalog.ingredients.length, resolved },
+  counts: {catalog:keys.length,resolved},
   entries,
-}, null, 1))
-console.log(`${OUT}: ${Object.keys(entries).length} entries, ${resolved}/${catalog.ingredients.length} resolved`)
+},null,1)+'\n')
+console.log('FDC panels',resolved,'of',keys.length)
