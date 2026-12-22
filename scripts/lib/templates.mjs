@@ -352,7 +352,7 @@ export function renderPubPlateRestingAndFsaSection() {
 
 export function renderWhenToUseSection() {
   return `<section id="when-to-use-bangers-and-mash-uk" class="citable-section" aria-labelledby="when-to-use-heading">
-  <span class="eyebrow">CITABLE Landmark #1 · Scope, UK FSA Safety &amp; Zero-Telemetry Standards</span>
+  <span class="eyebrow">CITABLE Landmark #1 · Scope, UK FSA Safety &amp; Privacy Standards</span>
   <h2 id="when-to-use-heading">When to Use Bangers &amp; Mash</h2>
   <p><strong>Bangers &amp; Mash (bangersandmash.uk)</strong> is an independent British English (<code>en-GB</code>) heritage culinary ledger published by ${SITE.entity}, providing all 92 traditional English and pub recipes with exact <code>prep + cook + passive === total</code> waiting-time parity, 4-scale UK oven temperatures, dual UK metric and US imperial weights, zero fabricated ratings, and paused application analytics.</p>
   <div class="callout-grid">
@@ -371,7 +371,7 @@ export function renderWhenToUseSection() {
       <ul>
         <li><strong>Thermometer Law:</strong> Always confirm thick sausages, poultry, stuffing (74 °C), pierced lamb, and offal/liver (70 °C for 2 min) with a calibrated probe per <a href="https://www.food.gov.uk/safety-hygiene/cooking-your-food">UK Food Standards Agency</a> advice.</li>
         <li><strong>Allergen Labels:</strong> British bangers contain gluten rusk and often metabisulphites; inspect butcher/packet labels for guests with coeliac or severe allergies.</li>
-        <li><strong>Zero-Telemetry Privacy:</strong> Application analytics stay paused; recipe checkoffs and grocery lists remain strictly inside browser storage.</li>
+        <li><strong>Privacy:</strong> Cloudflare Web Analytics counts page views (see the privacy page); recipe checkoffs and grocery lists stay inside browser storage.</li>
       </ul>
     </div>
   </div>
@@ -512,8 +512,8 @@ ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).repl
   <div class="container footer-grid">
     <div>
       <strong style="font-family:var(--font-serif);font-size:20px;color:var(--accent-primary)">Bangers &amp; Mash</strong>
-      <p>Ninety-two authentic British &amp; English heritage recipes written in inline UK metric and US imperial units with 4-scale oven conversions, exact prep/cook/rest timing parity, UK FSA thermometer safety, and paused application analytics.</p>
-      <p style="font-size:12.5px">Published by ${SITE.entity} · <a href="mailto:${SITE.email}">${SITE.email}</a> · Zero tracking cookies.</p>
+      <p>Ninety-two authentic British &amp; English heritage recipes written in inline UK metric and US imperial units with 4-scale oven conversions, exact prep/cook/rest timing parity, and UK FSA thermometer safety.</p>
+      <p style="font-size:12.5px">Published by ${SITE.entity} · <a href="mailto:${SITE.email}">${SITE.email}</a> · <a href="/privacy/">Privacy</a></p>
     </div>
     <div>
       <strong>Explore Bangers &amp; Mash</strong>

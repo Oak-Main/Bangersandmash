@@ -8,7 +8,7 @@ This contract governs every Answer Engine Optimization (AEO), Agent Experience (
 - **Owner / Entity:** Oak & Main Developers LLC (`contact@bangersandmash.uk`), corporate postal address only (`1223 Cleveland Ave, Suite 200, San Diego, CA 92103, United States`; zero personal PII).
 - **Portfolio Ledger:** Cloudflare D1 `master-aeo-db` (`08051b3e-2423-4900-813b-774f368ec210`, `domains.id = 'dom_bangersandmash'`, `action_queue.id = 30`), KV (`acdfe3e449874e9482758b647bac0559`).
 - **Zero-Telemetry Privacy Gate (`fnd_bm_01`):**
-  - `/privacy` retains verbatim: `"Application Google Analytics is paused pending reviewed visitor controls."`
+  - **Analytics and ads allowed (Kevyn, Dec 22 2026):** the site may run analytics now and ads once it qualifies for an ad network. `/privacy` names every tool that runs (today Cloudflare Web Analytics, added at Cloudflare's edge; the worker CSP allows its beacon) and keeps `"Application Google Analytics is paused pending reviewed visitor controls."` while GA stays paused. Never write that the site runs no analytics, no tracking or no cookies.
   - Production Worker (`worker/`, `bangersandmash-v2`) binds `AEO_MD_KV` and static `ASSETS` ONLY (`assets = { directory = "../dist", binding = "ASSETS", run_worker_first = true }`) and MUST NEVER bind `AEO_DB` or any D1 telemetry database in `worker/wrangler.toml`.
   - `/_aeo/attribution` and all `/_aeo/*` endpoints MUST return **HTTP `405`** with `Cache-Control: no-store` and zero database/analytics writes.
   - Keep `/ga4.js` inert (`/* Google Analytics is paused... */`); zero `googletagmanager.com` or tracking pixels in HTML/Worker responses.

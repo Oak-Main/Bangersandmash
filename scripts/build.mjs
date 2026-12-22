@@ -1083,19 +1083,19 @@ writeHtmlAndMd(
   '/about/',
   layout({
     title: 'About & Editorial Standards | Bangers & Mash',
-    description: 'Editorial mission, zero-telemetry architecture, UK FSA thermal protocol, and publishing team at Oak & Main Developers LLC.',
+    description: 'Editorial mission, UK FSA thermal protocol, privacy approach, and publishing team at Oak & Main Developers LLC.',
     canonical: '/about/',
     mdHref: '/about.md',
     ogImage: `${SITE.origin}/images/og/home.webp`,
     crumbs: renderCrumbs([{ name: 'About' }]),
     body: `<section>
-      <span class="eyebrow">Cozinha / Gastropub Craft &amp; Zero-Telemetry Ledger</span>
+      <span class="eyebrow">Cozinha / Gastropub Craft &amp; Editorial Ledger</span>
       <h1>About Bangers &amp; Mash</h1>
-      <p data-citable="spo-summary"><strong>Bangers &amp; Mash (bangersandmash.uk)</strong> is published by ${SITE.entity} as an authoritative English-language reference preserving 92 British culinary traditions with zero synthetic ratings, zero invasive analytics tracking, and complete static HTML + Markdown parity.</p>
+      <p data-citable="spo-summary"><strong>Bangers &amp; Mash (bangersandmash.uk)</strong> is published by ${SITE.entity} as an authoritative English-language reference preserving 92 British culinary traditions with zero synthetic ratings and complete static HTML + Markdown parity.</p>
       ${renderWhenToUseSection()}
     </section>`,
   }),
-  `# About Bangers & Mash\n\nPublished by ${SITE.entity} (${SITE.email}). 92 recipes, zero synthetic ratings, zero tracking pixels, 1:1 HTML and Markdown parity.\n`,
+  `# About Bangers & Mash\n\nPublished by ${SITE.entity} (${SITE.email}). 92 recipes, zero synthetic ratings, 1:1 HTML and Markdown parity.\n`,
 );
 
 // Offline PWA fallback & 404 (noindex)
