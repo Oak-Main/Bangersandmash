@@ -6,7 +6,7 @@
   "titleRegional": "1970s British Bistro & Dinner-Party Repertoire · Dinner-party era",
   "pronunciationEn": "[CHIK-in LIV-uh pah-TAY]",
   "speechLang": "en-GB",
-  "etymologyNote": "British bistro staple uniting creamy brandy-cooked poultry livers with clarified allspice butter poured protective over the terracotta dish.",
+  "etymologyNote": "British bistro staple uniting creamy brandy-cooked poultry livers with clarified allspice butter poured over the terracotta dish.",
   "spoSummary": "Dinner-party Chicken Liver Pâté trims connective sinew cleanly before frying trimmed poultry livers in clarified shallot butter strictly until digital thermometer probes confirm thickest livers reach 70 °C (158 °F) and hold for 2 minutes, blazing briefly in brandy, blending velvet smooth with cold butter, sealing under clarified melted butter, and chilling 8 hours overnight.",
   "headnote": "Born across 1970s British bistro and smart dinner-party sideboards, glossy homemade Chicken Liver Pâté transforms thrifty poultry offal into luxurious spreadable gold—provided two essential steps protect safety and silk. Snipping all tough green-tinted bile spots and pale white sinewy ducts away keeps mousse silky grit-free before softening finely minced shallot and garlic gently in butter. Crucially, under UK Food Standards Agency rules, colour and quick outer pan contact never prove safety: cook livers steadily, turning cleanly until a fast digital thermometer proves the thickest liver centre holds at least 70 °C (158 °F) for 2 full minutes before bubbling briefly with brandy, thyme, and allspice. Blending piping livers smoothly with chilled salted butter cubes and sealing airtight under golden clarified melted butter over an overnight 8-hour chill yields velvet sliceable spreads beside hot toast and sweet onion marmalade.",
   "course": "pub-sides-peas-and-pickles",
@@ -23,7 +23,7 @@
   "allergens": [
     "Dairy",
     "Sulphites",
-    "Offal (Consume Cooked >= 70 °C/2 min)"
+    "Wheat/gluten if served with ordinary wheat toast; check the bread label"
   ],
   "timings": {
     "prepMinutes": 20,
@@ -142,7 +142,7 @@
           "usQty": 2,
           "usUnit": "slices",
           "item": "Toast",
-          "prepNote": "cornichons and red onion marmalade, to serve",
+          "prepNote": "cornichons and red onion marmalade, to serve; ordinary wheat toast contains wheat/gluten. Check the bread label.",
           "pantryKey": "",
           "scalable": false
         }
@@ -167,7 +167,7 @@
     {
       "stepNumber": 3,
       "phaseTitle": "Velvet Butter Blend & 8-Hr Clarified Seal",
-      "instruction": "Tip warm contents and pan juices cleanly into food processor alongside 100 g cool diced salted butter; blitz utterly silky smooth tasting boldly for salt and black pepper. Pack smooth inside ceramic terrine passing via drum sieve if wished, skim milk solids from remaining 75 g gently melted butter pouring pure clear fat seal cleanly across top, and chill overnight 8 hours.",
+      "instruction": "Tip warm contents and pan juices cleanly into food processor alongside 100 g cool diced salted butter; blitz utterly silky smooth tasting boldly for salt and black pepper. Pack smooth inside ceramic terrine passing via drum sieve if wished, skim milk solids from remaining 75 g gently melted butter pouring pure clear fat across top. Cool promptly and refrigerate within two hours of preparation, covered at 4 °C or colder; chill overnight 8 hours. Consume within 48 hours of preparation.",
       "timerMinutes": 482,
       "sensoryCue": "Chilled glossy bright amber fat cap snaps clean over dusky rose-velvet mousse."
     }
@@ -198,7 +198,7 @@
     "requiresOffalTemp": true,
     "requiresRestWindow": true,
     "coreTempRule": "All liver/offal cuts must reach 70 °C (158 °F) in the thickest centre and hold there for 2 minutes verified by food thermometer—colour and surface searing alone do not prove safe cooking.",
-    "storageAndReheatRule": "Keep pâté covered beneath clarified butter seal <= 4 °C for up to 4 days; never freeze emulsion."
+    "storageAndReheatRule": "Cool promptly and refrigerate within two hours of preparation, covered at 4 °C or colder. Consume within 48 hours of preparation. The butter topping does not extend this storage time."
   },
   "visualCheckpoints": [
     {
@@ -258,5 +258,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-27"
 }
