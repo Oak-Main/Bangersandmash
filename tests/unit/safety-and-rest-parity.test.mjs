@@ -70,6 +70,23 @@ test('Zero banned slop, zero fabricated AggregateRating, and zero unverified leg
   }
 });
 
+test('Chicken liver pâté keeps toast allergens separate from cooking and uses a 48-hour storage limit', () => {
+  const pate = allRecipes.find((r) => r.slug === 'chicken-liver-pate');
+  assert.ok(pate);
+  assert.ok(pate.allergens.some((a) => /wheat\/gluten if served with ordinary wheat toast; check the bread label/i.test(a)));
+  assert.ok(pate.allergens.includes('Dairy'));
+  assert.ok(pate.allergens.includes('Sulphites'));
+  assert.ok(pate.allergens.every((a) => !/offal|70\s*°C|cooked/i.test(a)));
+  const toast = pate.ingredients.flatMap((g) => g.items).find((i) => i.item === 'Toast');
+  assert.match(toast.prepNote, /ordinary wheat toast contains wheat\/gluten\. Check the bread label/i);
+  for (const text of [pate.fsaSafety.storageAndReheatRule, pate.steps.at(-1).instruction]) {
+    assert.match(text, /refrigerate within two hours of preparation, covered at 4 °C or colder/i);
+    assert.match(text, /consume within 48 hours of preparation/i);
+  }
+  assert.doesNotMatch(JSON.stringify(pate), /(?:4|four) days/i);
+  assert.match(pate.fsaSafety.coreTempRule, /70\s*°C.*2 minutes/i);
+});
+
 test('Potato cultivar mash physics & sausage-to-gravy calculator math remain consistent', () => {
   assert.ok(POTATO_CULTIVARS['maris-piper']);
   assert.equal(POTATO_CULTIVARS['maris-piper'].steamDryMinutes, 4);
