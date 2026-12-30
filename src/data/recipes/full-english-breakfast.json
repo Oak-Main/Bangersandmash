@@ -281,6 +281,7 @@
     "card4x3Webp": "/images/recipes/full-english-breakfast-4x3.webp",
     "square1x1": "/images/recipes/full-english-breakfast-1x1.webp",
     "ogCard": "/images/og/full-english-breakfast.webp",
+    "recipeImageCrops": true,
     "width": 1200,
     "height": 675,
     "alt": "The Full English Breakfast plated warm on a traditional English stoneware dish",
