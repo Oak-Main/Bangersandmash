@@ -1299,7 +1299,13 @@ for (const r of recipes) {
       name: r.titleEn,
       alternateName: r.titleRegional,
       url: `${SITE.origin}/recipe/${r.slug}`,
-      image: [`${SITE.origin}${r.media.ogCard}`, `${SITE.origin}${r.media.hero16x9Webp}`],
+      // Opt in per recipe after checking each crop. The social card stays in Open Graph.
+      image: r.media.recipeImageCrops === true
+        ? [r.media.hero16x9Webp, r.media.card4x3Webp, r.media.square1x1].map((file) => {
+            if (!file?.startsWith('/images/recipes/')) throw new Error('Missing recipe crop for ' + r.slug);
+            return SITE.origin + file;
+          })
+        : [`${SITE.origin}${r.media.ogCard}`, `${SITE.origin}${r.media.hero16x9Webp}`],
       author: { '@type': 'Organization', name: SITE.entity, url: SITE.origin },
       datePublished: r.datePublished,
       dateModified: r.dateModified,
