@@ -135,16 +135,19 @@ for (const file of htmlFiles) {
     let foundRecipeLd = false;
     for (const m of ldMatches) {
       const parsed = JSON.parse(m[1].replace(/\\u003c/g, '<'));
-      if (parsed['@type'] === 'Recipe') {
-        foundRecipeLd = true;
-        const p = parseIsoMinutes(parsed.prepTime);
-        const c = parseIsoMinutes(parsed.cookTime);
-        const t = parseIsoMinutes(parsed.totalTime);
-        if (p === null || c === null || t === null || p + c !== t) {
-          errors.push(`${route}: Recipe JSON-LD timing mismatch prep(${parsed.prepTime}) + cook(${parsed.cookTime}) !== total(${parsed.totalTime})`);
-        }
-        if (parsed.aggregateRating || parsed.nutrition) {
-          errors.push(`${route}: Forbidden aggregateRating or unverified nutrition in Recipe JSON-LD`);
+      const entities = Array.isArray(parsed?.['@graph']) ? parsed['@graph'] : Array.isArray(parsed) ? parsed : [parsed];
+      for (const entity of entities) {
+        if (entity && entity['@type'] === 'Recipe') {
+          foundRecipeLd = true;
+          const p = parseIsoMinutes(entity.prepTime);
+          const c = parseIsoMinutes(entity.cookTime);
+          const t = parseIsoMinutes(entity.totalTime);
+          if (p === null || c === null || t === null || p + c !== t) {
+            errors.push(`${route}: Recipe JSON-LD timing mismatch prep(${entity.prepTime}) + cook(${entity.cookTime}) !== total(${entity.totalTime})`);
+          }
+          if (entity.aggregateRating || entity.nutrition) {
+            errors.push(`${route}: Forbidden aggregateRating or unverified nutrition in Recipe JSON-LD`);
+          }
         }
       }
     }

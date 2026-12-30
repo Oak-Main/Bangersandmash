@@ -147,6 +147,16 @@ test('Preserved HTML routes serve 200 OK with AX Link headers, security headers 
   assert.equal(llms.status, 200);
   const llmsBody = await llms.text();
   assert.ok(Buffer.byteLength(llmsBody, 'utf8') < 4096);
+
+  const facts = await reqPath('/data/page-facts.json');
+  assert.equal(facts.status, 200);
+  const factsJson = JSON.parse(await facts.text());
+  assert.equal(factsJson.domain_id, 'dom_bangersandmash');
+  assert.ok(Array.isArray(factsJson.pages) && factsJson.pages.length >= 120);
+
+  const keyRes = await reqPath(`/${factsJson.indexnow_key}.txt`);
+  assert.equal(keyRes.status, 200);
+  assert.equal((await keyRes.text()).trim(), factsJson.indexnow_key);
 });
 
 test('Passive-rest timing parity, UK FSA rules, and zero fake ratings hold on rendered Worker pages', async () => {

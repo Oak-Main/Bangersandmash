@@ -103,6 +103,29 @@ function cleanAndPrepareDist() {
 
 const sitemapRoutes = [];
 const axMirrorRoutes = [];
+const PRIMARY_FSA_CITATION = 'https://www.food.gov.uk/safety-hygiene/cooking-your-food';
+const SITE_LASTMOD = '2026-12-14';
+
+function makeHubItemListJsonLd({ routePath, name, description, itemUrls = [] }) {
+  const normalized = routePath === '/' ? '/' : routePath.startsWith('/') ? routePath : `/${routePath}`;
+  const pageUrl = `${SITE.origin}${normalized}`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name,
+    description,
+    url: pageUrl,
+    dateModified: SITE_LASTMOD,
+    citation: [PRIMARY_FSA_CITATION],
+    isBasedOn: [PRIMARY_FSA_CITATION],
+    numberOfItems: itemUrls.length,
+    itemListElement: itemUrls.map((u, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      url: u.startsWith('http') ? u : `${SITE.origin}${u}`,
+    })),
+  };
+}
 
 function writeHtmlAndMd(routePath, html, mdContent, { includeInSitemap = true, includeInMirrorList = true } = {}) {
   const normalized = routePath === '/' ? '/' : routePath.startsWith('/') ? routePath : `/${routePath}`;
@@ -235,11 +258,12 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Hard AEO & AX Mirror Bypass Rule: never intercept .md, /llms*.txt, /sitemap.xml, or /_aeo/*
+  // Hard AEO & AX Mirror Bypass Rule: never intercept .md, /llms*.txt, /sitemap.xml, /data/page-facts.json, or /_aeo/*
   if (
     url.pathname === '/llms.txt' ||
     url.pathname === '/llms-full.txt' ||
     url.pathname === '/sitemap.xml' ||
+    url.pathname === '/data/page-facts.json' ||
     url.pathname.endsWith('.md') ||
     url.pathname.startsWith('/_aeo')
   ) {
@@ -412,7 +436,7 @@ const homeBody = `
   <div>
     <span class="eyebrow">92 Heritage Recipes · Dual UK/US Units · Passive-Rest Timing Parity</span>
     <h1>Authentic British Sausages, Riced Mash &amp; Pub Roast Classics</h1>
-    <p class="hero__lead" data-citable="spo-summary"><strong>Bangers &amp; Mash (bangersandmash.uk)</strong> documents 92 traditional British, regional, and pub-counter recipes calibrated with exact active vs. passive resting schedules (<code>prep + cook + passive === total</code>), UK Food Standards Agency core thermometer targets, 4-scale UK oven temperatures, and interactive Mash &amp; Onion Gravy tools.</p>
+    <p class="hero__lead" data-citable="spo-summary" data-aeo-answer><strong>Bangers &amp; Mash (bangersandmash.uk)</strong> documents 92 traditional British, regional, and pub-counter recipes calibrated with exact active vs. passive resting schedules (<code>prep + cook + passive === total</code>), UK Food Standards Agency core thermometer targets, 4-scale UK oven temperatures, and interactive Mash &amp; Onion Gravy tools.</p>
     <div class="hero__actions">
       <a class="btn btn--primary" href="/recipe/bangers-and-mash">Cook Signature Bangers &amp; Mash</a>
       <a class="btn" href="/recipes">Browse All 92 Recipes</a>
@@ -518,6 +542,12 @@ const homeJsonLd = [
     publisher: { '@type': 'Organization', name: SITE.entity, email: SITE.email },
     potentialAction: { '@type': 'SearchAction', target: `${SITE.origin}/recipes?q={search_term_string}`, 'query-input': 'required name=search_term_string' },
   },
+  makeHubItemListJsonLd({
+    routePath: '/',
+    name: 'Bangers & Mash — 6 Canonical British Gastropub Courses',
+    description: '92 authentic British pub and English heritage recipes across six canonical courses.',
+    itemUrls: COURSE_HUBS.map((c) => `/courses/${c.slug}/`),
+  }),
 ];
 
 writeHtmlAndMd(
@@ -540,7 +570,7 @@ const recipesBody = `
 <section>
   <span class="eyebrow">Complete Audited Canon · 92 Published Recipes</span>
   <h1>All 92 British &amp; English Heritage Recipes</h1>
-  <p data-citable="spo-summary">Every recipe across all six courses and nine heritage collections includes dual UK metric/US imperial measurements, explicit active prep/cook/rest schedules, calibrated UK FSA core endpoints, and instant Pantry &amp; Grocery integration.</p>
+  <p data-citable="spo-summary" data-aeo-answer>Every recipe across all six courses and nine heritage collections includes dual UK metric/US imperial measurements, explicit active prep/cook/rest schedules, calibrated UK FSA core endpoints, and instant Pantry &amp; Grocery integration.</p>
   <div id="bm-recipe-filters" class="filter-bar">
     <label><span class="sr-only">Filter recipes by keyword</span><input id="bm-filter-search" type="search" placeholder="Search dish, cut, Maris Piper, Yorkshire, gravy..."></label>
     <label><span class="sr-only">Filter by course</span>
@@ -570,6 +600,14 @@ writeHtmlAndMd(
     canonical: '/recipes',
     mdHref: '/recipes.md',
     activeNav: 'recipes',
+    jsonld: [
+      makeHubItemListJsonLd({
+        routePath: '/recipes',
+        name: 'All 92 British & English Heritage Recipes',
+        description: 'Complete metric and US imperial index of 92 British heritage recipes.',
+        itemUrls: recipes.map((r) => `/recipe/${r.slug}`),
+      }),
+    ],
     ogImage: `${SITE.origin}/images/og/recipes.webp`,
     crumbs: renderCrumbs([{ name: 'All 92 Recipes' }]),
     body: recipesBody,
@@ -605,7 +643,7 @@ const heritageBody = `
 <section>
   <span class="eyebrow">Historical Culinary Ledger · Roman Britain to 1990s Pub Boards</span>
   <h1>British Culinary Heritage by Era</h1>
-  <p data-citable="spo-summary"><strong>From medieval clove-studded bread sauce and 1737 Yorkshire dripping pudding</strong> to wartime Apple Crumble and 1970s Glasgow Chicken Tikka Masala, every recipe traces its verifiable historical and regional roots.</p>
+  <p data-citable="spo-summary" data-aeo-answer><strong>From medieval clove-studded bread sauce and 1737 Yorkshire dripping pudding</strong> to wartime Apple Crumble and 1970s Glasgow Chicken Tikka Masala, every recipe traces its verifiable historical and regional roots.</p>
   ${eraBlocks
     .map(
       (eb) => `<section style="margin-top:26px">
@@ -624,6 +662,14 @@ writeHtmlAndMd(
     canonical: '/heritage',
     mdHref: '/heritage.md',
     activeNav: 'heritage',
+    jsonld: [
+      makeHubItemListJsonLd({
+        routePath: '/heritage',
+        name: 'British Culinary Heritage by Era',
+        description: 'Chronological ledger of 92 British recipes from medieval roots to modern gastropub boards.',
+        itemUrls: recipes.map((r) => `/recipe/${r.slug}`),
+      }),
+    ],
     ogImage: `${SITE.origin}/images/og/heritage.webp`,
     crumbs: renderCrumbs([{ name: 'Heritage by Era' }]),
     body: heritageBody,
@@ -638,7 +684,7 @@ for (const col of LEGACY_COLLECTIONS) {
   const body = `<section>
     <span class="eyebrow">Preserved Collection · ${list.length} Recipes · Maps to ${esc(COURSE_BY_SLUG.get(col.canonicalCourse)?.titleEn || col.canonicalCourse)}</span>
     <h1>${esc(col.label)}</h1>
-    <p data-citable="spo-summary">${esc(col.strap)}. Every recipe below preserves 1:1 canonical links while adding explicit active/passive resting windows, UK FSA probe targets, and inline metric + US conversions.</p>
+    <p data-citable="spo-summary" data-aeo-answer>${esc(col.strap)}. Every recipe below preserves 1:1 canonical links while adding explicit active/passive resting windows, UK FSA probe targets, and inline metric + US conversions.</p>
     <p><a class="btn" href="/courses/${col.canonicalCourse}/">Explore Expanded Course Hub &rarr;</a></p>
     <ul class="card-grid card-grid--3">${list.map(renderRecipeCard).join('\n')}</ul>
   </section>`;
@@ -650,6 +696,14 @@ for (const col of LEGACY_COLLECTIONS) {
       description: `${col.strap} — ${list.length} traditional English recipes with dual UK/US units and tested resting timings.`,
       canonical: `/collections/${col.id}`,
       mdHref: `/collections/${col.id}.md`,
+      jsonld: [
+        makeHubItemListJsonLd({
+          routePath: `/collections/${col.id}`,
+          name: `${col.label} Recipes`,
+          description: `${col.strap} — ${list.length} traditional English recipes.`,
+          itemUrls: list.map((r) => `/recipe/${r.slug}`),
+        }),
+      ],
       ogImage: `${SITE.origin}/images/og/${COURSE_BY_SLUG.get(col.canonicalCourse)?.ogSlug || 'home'}.webp`,
       crumbs: renderCrumbs([{ name: 'Recipes', href: '/recipes' }, { name: col.label }]),
       body,
@@ -667,12 +721,20 @@ writeHtmlAndMd(
     description: 'Browse all 92 British heritage recipes organized cleanly into six technical culinary courses.',
     canonical: '/courses/',
     mdHref: '/courses.md',
+    jsonld: [
+      makeHubItemListJsonLd({
+        routePath: '/courses/',
+        name: '6 Canonical Gastropub Courses',
+        description: 'Browse all 92 British heritage recipes organized into six technical culinary courses.',
+        itemUrls: COURSE_HUBS.map((c) => `/courses/${c.slug}/`),
+      }),
+    ],
     ogImage: `${SITE.origin}/images/og/recipes.webp`,
     crumbs: renderCrumbs([{ name: 'Courses' }]),
     body: `<section>
       <span class="eyebrow">6 Technical Kitchen Disciplines</span>
       <h1>British Cookery by Course</h1>
-      <p data-citable="spo-summary">Organized by cooking method and starch-fat physics: cold-pan sausages, dry-steamed potato mashes, 35-minute Maillard gravies, high-dripping bakes and roasts, coastal sides, and suet/bakery desserts.</p>
+      <p data-citable="spo-summary" data-aeo-answer>Organized by cooking method and starch-fat physics: cold-pan sausages, dry-steamed potato mashes, 35-minute Maillard gravies, high-dripping bakes and roasts, coastal sides, and suet/bakery desserts.</p>
       <ul class="card-grid card-grid--3">
         ${COURSE_HUBS.map((c) => {
           const list = recipes.filter((r) => r.course === c.slug);
@@ -689,7 +751,7 @@ for (const c of COURSE_HUBS) {
   const body = `<section>
     <span class="eyebrow">${esc(c.eyebrow)} · ${list.length} Recipes</span>
     <h1>${esc(c.titleEn)}</h1>
-    <p data-citable="spo-summary">${esc(c.summary)}</p>
+    <p data-citable="spo-summary" data-aeo-answer>${esc(c.summary)}</p>
     <ul class="card-grid card-grid--3">${list.map(renderRecipeCard).join('\n')}</ul>
   </section>`;
   writeHtmlAndMd(
@@ -699,6 +761,14 @@ for (const c of COURSE_HUBS) {
       description: c.summary,
       canonical: `/courses/${c.slug}/`,
       mdHref: `/courses/${c.slug}.md`,
+      jsonld: [
+        makeHubItemListJsonLd({
+          routePath: `/courses/${c.slug}/`,
+          name: c.titleEn,
+          description: c.summary,
+          itemUrls: list.map((r) => `/recipe/${r.slug}`),
+        }),
+      ],
       ogImage: `${SITE.origin}/images/og/${c.ogSlug}.webp`,
       crumbs: renderCrumbs([{ name: 'Courses', href: '/courses/' }, { name: c.titleEn }]),
       body,
@@ -717,12 +787,20 @@ writeHtmlAndMd(
     canonical: '/regions/',
     mdHref: '/regions.md',
     activeNav: 'regions',
+    jsonld: [
+      makeHubItemListJsonLd({
+        routePath: '/regions/',
+        name: '6 British Regional Sausage, Mash & Pub Traditions',
+        description: 'Explore English and Borders cooking traditions across six distinct regional hubs.',
+        itemUrls: REGION_HUBS.map((r) => `/regions/${r.slug}/`),
+      }),
+    ],
     ogImage: `${SITE.origin}/images/og/regions.webp`,
     crumbs: renderCrumbs([{ name: 'Regions' }]),
     body: `<section>
       <span class="eyebrow">6 Geographical Culinary Identities</span>
       <h1>Six British Isles Regional Pub &amp; Roast Traditions</h1>
-      <p data-citable="spo-summary">Regional British cooking divides cleanly along butcher spice traditions, grain vs. dairy availability, and coastal smoking craft across six distinct geographical hubs.</p>
+      <p data-citable="spo-summary" data-aeo-answer>Regional British cooking divides cleanly along butcher spice traditions, grain vs. dairy availability, and coastal smoking craft across six distinct geographical hubs.</p>
       ${renderRegionalSausageMapSvg(regionCounts)}
       <ul class="card-grid card-grid--2">
         ${REGION_HUBS.map((reg) => `<li class="index-card">
@@ -746,7 +824,7 @@ for (const reg of REGION_HUBS) {
         <h1 style="margin:0">${esc(reg.title)}</h1>
       </div>
     </div>
-    <p data-citable="spo-summary">${esc(reg.summary)} <strong>Key Signatures:</strong> ${esc(reg.signatureAnchor)}.</p>
+    <p data-citable="spo-summary" data-aeo-answer>${esc(reg.summary)} <strong>Key Signatures:</strong> ${esc(reg.signatureAnchor)}.</p>
     <ul class="card-grid card-grid--3">${list.map(renderRecipeCard).join('\n')}</ul>
   </section>`;
 
@@ -758,6 +836,14 @@ for (const reg of REGION_HUBS) {
       canonical: `/regions/${reg.slug}/`,
       mdHref: `/regions/${reg.slug}.md`,
       activeNav: 'regions',
+      jsonld: [
+        makeHubItemListJsonLd({
+          routePath: `/regions/${reg.slug}/`,
+          name: `${reg.title} Recipes`,
+          description: reg.summary,
+          itemUrls: list.map((r) => `/recipe/${r.slug}`),
+        }),
+      ],
       ogImage: `${SITE.origin}/images/og/regions.webp`,
       crumbs: renderCrumbs([{ name: 'Regions', href: '/regions/' }, { name: reg.title }]),
       body,
@@ -771,7 +857,7 @@ for (const reg of REGION_HUBS) {
 const pantryBody = `<section>
   <span class="eyebrow">UK &amp; Expat Butcher Translation + 18-Chip Reverse-Pantry Discovery</span>
   <h1>British Butcher Counter Specs, Calculators &amp; Expat Pantry</h1>
-  <p data-citable="spo-summary">Translate UK cuts and flours cleanly at any butcher or supermarket counter: >=80% coarse Cumberland &amp; Lincolnshire sausages, floury Maris Piper / Russet-Yukon blends, dry beef kidney suet, dark non-citrus ale, and clothbound Cheddar.</p>
+  <p data-citable="spo-summary" data-aeo-answer>Translate UK cuts and flours cleanly at any butcher or supermarket counter: >=80% coarse Cumberland &amp; Lincolnshire sausages, floury Maris Piper / Russet-Yukon blends, dry beef kidney suet, dark non-citrus ale, and clothbound Cheddar.</p>
   <p class="affiliate-disclosure">${esc(AFFILIATE_DISCLOSURE_TEXT)}</p>
   ${renderPantryMatcherWidget()}
   <div class="card-grid card-grid--2" style="grid-template-columns:1fr">
@@ -804,6 +890,14 @@ writeHtmlAndMd(
     canonical: '/pantry/',
     mdHref: '/pantry.md',
     activeNav: 'pantry',
+    jsonld: [
+      makeHubItemListJsonLd({
+        routePath: '/pantry/',
+        name: 'British Butcher Counter Specs, Mash Calculators & Expat Pantry',
+        description: '8 show-your-phone UK butcher specs, Mash & Gravy calculators, and 12 essential British pantry substitutes.',
+        itemUrls: ['/recipe/bangers-and-mash', '/recipe/roast-beef-yorkshire', '/guides/british-kitchen-secrets/'],
+      }),
+    ],
     ogImage: `${SITE.origin}/images/og/pantry.webp`,
     crumbs: renderCrumbs([{ name: 'Butcher & Mash' }]),
     body: pantryBody,
@@ -815,7 +909,7 @@ writeHtmlAndMd(
 const guidesIndexBody = `<section>
   <span class="eyebrow">Synchronised Timing Blueprints &amp; Culinary Physics</span>
   <h1>British Pub &amp; Sunday Roast Kitchen Guides</h1>
-  <p data-citable="spo-summary">Plan complete Sunday roast dinners and Friday pub nights backward from serving time, master our 4-minute potato steam-dry &amp; 35-minute onion Maillard rules, and cross-check all 4 UK oven conversion scales.</p>
+  <p data-citable="spo-summary" data-aeo-answer>Plan complete Sunday roast dinners and Friday pub nights backward from serving time, master our 4-minute potato steam-dry &amp; 35-minute onion Maillard rules, and cross-check all 4 UK oven conversion scales.</p>
   <article class="index-card index-card--rest" style="margin:18px 0">
     <span class="badge badge--accent">Master Technique Bible</span>
     <h2 style="margin:4px 0 6px"><a href="/guides/british-kitchen-secrets/">Secrets of British Pub &amp; Roast Cooks (Potato Ricing, Cold-Pan Casing &amp; Oven Chart) &rarr;</a></h2>
@@ -842,6 +936,14 @@ writeHtmlAndMd(
     canonical: '/guides/',
     mdHref: '/guides.md',
     activeNav: 'guides',
+    jsonld: [
+      makeHubItemListJsonLd({
+        routePath: '/guides/',
+        name: 'British Kitchen Guides & Hosting Timelines',
+        description: 'Count-backwards Sunday roast schedules, Friday Bangers & Mash timelines, and British kitchen secrets.',
+        itemUrls: ['/guides/british-kitchen-secrets/', ...REGIONAL_BLUEPRINTS.map((bp) => `/guides/${bp.slug}/`)],
+      }),
+    ],
     ogImage: `${SITE.origin}/images/og/guides.webp`,
     crumbs: renderCrumbs([{ name: 'Guides' }]),
     body: guidesIndexBody,
@@ -852,7 +954,7 @@ writeHtmlAndMd(
 const secretsBody = `<section>
   <span class="eyebrow">Technique &amp; Thermodynamics Reference</span>
   <h1>Secrets of British Pub &amp; Roast Cooks</h1>
-  <p data-citable="spo-summary">Six structural rules distinguish authentic British pub and Sunday roast plates from heavy soggy imitations: cold-pan slow sausage rendering without pricking casings, 4-minute hot colander potato steam-drying before folding cold butter first, 25–35 minute amber onion caramelisation, chilled pie fillings under shortcrust, smoking 220 °C beef dripping before batter pours, and mandatory off-heat carcass resting.</p>
+  <p data-citable="spo-summary" data-aeo-answer>Six structural rules distinguish authentic British pub and Sunday roast plates from heavy soggy imitations: cold-pan slow sausage rendering without pricking casings, 4-minute hot colander potato steam-drying before folding cold butter first, 25–35 minute amber onion caramelisation, chilled pie fillings under shortcrust, smoking 220 °C beef dripping before batter pours, and mandatory off-heat carcass resting.</p>
   ${renderMashCalculatorWidget()}
   ${renderSausageGravyCalculatorWidget()}
   ${renderMashAndGravyCitableSection()}
@@ -868,6 +970,14 @@ writeHtmlAndMd(
     canonical: '/guides/british-kitchen-secrets/',
     mdHref: '/guides/british-kitchen-secrets.md',
     activeNav: 'guides',
+    jsonld: [
+      makeHubItemListJsonLd({
+        routePath: '/guides/british-kitchen-secrets/',
+        name: 'Secrets of British Pub & Roast Cooks',
+        description: 'British sausage rendering, 4-minute Maris Piper steam-drying, 25-minute Maillard onion gravy, and 4-scale UK oven temperatures.',
+        itemUrls: flagshipHighlightSlugs.map((s) => `/recipe/${s}`),
+      }),
+    ],
     ogImage: `${SITE.origin}/images/og/guides.webp`,
     crumbs: renderCrumbs([{ name: 'Guides', href: '/guides/' }, { name: 'British Kitchen Secrets' }]),
     body: secretsBody,
@@ -879,7 +989,7 @@ for (const bp of REGIONAL_BLUEPRINTS) {
   const bpBody = `<section data-blueprint-card data-blueprint-slug="${esc(bp.slug)}">
     <span class="eyebrow">${esc(REGION_BY_SLUG.get(bp.region)?.title || bp.region)} · ${esc(bp.serves)} · ${esc(bp.leadTime)}</span>
     <h1>${esc(bp.title)}</h1>
-    <p data-citable="spo-summary">${esc(bp.summary)}</p>
+    <p data-citable="spo-summary" data-aeo-answer>${esc(bp.summary)} Calibrated for ${esc(bp.serves)} (${esc(bp.leadTime)}) across ${bp.recipeSlugs.length} synchronised British kitchen recipes.</p>
     <div class="blueprint-clock-row">
       <label for="serve-time-${esc(bp.slug)}"><strong>Target Serving Time:</strong></label>
       <input id="serve-time-${esc(bp.slug)}" type="time" value="18:30" data-serve-time-input>
@@ -909,6 +1019,14 @@ for (const bp of REGIONAL_BLUEPRINTS) {
       canonical: `/guides/${bp.slug}/`,
       mdHref: `/guides/${bp.slug}.md`,
       activeNav: 'guides',
+      jsonld: [
+        makeHubItemListJsonLd({
+          routePath: `/guides/${bp.slug}/`,
+          name: bp.title,
+          description: `${bp.summary} Interactive count-backwards kitchen timeline.`,
+          itemUrls: bp.recipeSlugs.map((s) => `/recipe/${s}`),
+        }),
+      ],
       ogImage: `${SITE.origin}/images/og/guides.webp`,
       crumbs: renderCrumbs([{ name: 'Guides', href: '/guides/' }, { name: bp.title }]),
       body: bpBody,
@@ -925,6 +1043,9 @@ const glossaryJsonLd = [
     '@type': 'DefinedTermSet',
     name: 'Bangers & Mash 54-Term British Pub, Sausage & Potato Cookery Glossary',
     url: `${SITE.origin}/glossary/`,
+    dateModified: SITE_LASTMOD,
+    citation: [PRIMARY_FSA_CITATION],
+    isBasedOn: [PRIMARY_FSA_CITATION],
     hasDefinedTerm: GLOSSARY_TERMS.map((t) => ({
       '@type': 'DefinedTerm',
       name: t.termEn,
@@ -938,7 +1059,7 @@ const glossaryJsonLd = [
 const glossaryBody = `<section id="british-pub-cookery-glossary-and-techniques">
   <span class="eyebrow">CITABLE Landmark #5 · 54 Audited Terms · DefinedTermSet JSON-LD</span>
   <h1>British Sausage, Potato Mash &amp; Pub Cookery Glossary</h1>
-  <p data-citable="spo-summary">Authoritative English-language culinary dictionary covering 54 essential British sausage charcuterie specs, starch chemistry steps, pastry architectures, regional cuts, and mandatory UK FSA thermal verification rules—with native audio pronunciation pills.</p>
+  <p data-citable="spo-summary" data-aeo-answer>Authoritative English-language culinary dictionary covering 54 essential British sausage charcuterie specs, starch chemistry steps, pastry architectures, regional cuts, and mandatory UK FSA thermal verification rules—with native audio pronunciation pills.</p>
   <div class="filter-bar">
     <label><span class="sr-only">Filter glossary terms</span><input id="bm-glossary-search" type="search" placeholder="Filter glossary (e.g. rusk, steam-dry, dripping, 70°C)..."></label>
     <button type="button" class="pill-btn" data-glossary-tab="all" aria-pressed="true">All (${GLOSSARY_TERMS.length})</button>
@@ -1038,12 +1159,20 @@ writeHtmlAndMd(
     description: 'Primary authorities behind Bangers & Mash UK FSA thermal targets, PGI charcuterie standards, and USDA FDC ingredient entries.',
     canonical: '/sources/',
     mdHref: '/sources.md',
+    jsonld: [
+      makeHubItemListJsonLd({
+        routePath: '/sources/',
+        name: 'Culinary & UK FSA Safety Sources',
+        description: 'Primary authorities behind Bangers & Mash UK FSA thermal targets, PGI charcuterie standards, and USDA FDC ingredient entries.',
+        itemUrls: ['/recipe/bangers-and-mash', '/recipe/roast-lamb-mint', '/recipe/liver-onions-bacon', '/recipe/roast-goose'],
+      }),
+    ],
     ogImage: `${SITE.origin}/images/og/home.webp`,
     crumbs: renderCrumbs([{ name: 'Sources' }]),
     body: `<section>
       <span class="eyebrow">Verifiable Authority References</span>
       <h1>Culinary, Food Safety &amp; Historical Authorities</h1>
-      <p data-citable="spo-summary">Every thermal safety check, sausage PGI spec, and nutrition benchmark across Bangers &amp; Mash traces to documented official sources rather than synthetic assumptions.</p>
+      <p data-citable="spo-summary" data-aeo-answer>Every thermal safety check, sausage PGI spec, and nutrition benchmark across Bangers &amp; Mash traces to documented official sources rather than synthetic assumptions.</p>
       <ul>
         <li><strong>UK Food Standards Agency (FSA):</strong> Home cooking temperatures — 75 °C instantaneous (30s) or 70 °C for 2 minutes on pork bangers, poultry, pierced roast lamb, and calves/chicken liver pâté; four-point 74 °C verification before resting roast goose.</li>
         <li><strong>British Lion Eggs Code of Practice:</strong> Safe runny-yolk poached, fried, and Scotch egg preparation vs. North American pasteurised shells.</li>
@@ -1062,12 +1191,20 @@ writeHtmlAndMd(
     description: 'Stainless potato ricer, dark carbon-steel Yorkshire tins, 30 cm cast-iron skillets, and instant-read thermometers for British cookery.',
     canonical: '/equipment/',
     mdHref: '/equipment.md',
+    jsonld: [
+      makeHubItemListJsonLd({
+        routePath: '/equipment/',
+        name: 'Essential Pub Cookware & Hardware',
+        description: 'Stainless potato ricer, dark carbon-steel Yorkshire tins, 30 cm cast-iron skillets, and instant-read thermometers for British cookery.',
+        itemUrls: ['/pantry/', '/guides/british-kitchen-secrets/', '/recipe/bangers-and-mash'],
+      }),
+    ],
     ogImage: `${SITE.origin}/images/og/pantry.webp`,
     crumbs: renderCrumbs([{ name: 'Equipment' }]),
     body: `<section>
       <span class="eyebrow">Pub &amp; Sunday Roast Hardware</span>
       <h1>Essential Cast-Iron, Ricer &amp; Thermometer Gear</h1>
-      <p data-citable="spo-summary">Reliable British pub plates require four simple pieces of kit: a 30 cm heavy cast-iron frying pan for cold-pan sausages, a 2–3 mm fine stainless potato ricer, dark carbon-steel Yorkshire tins for fast 220 °C oil flash heat, and a clean digital probe thermometer.</p>
+      <p data-citable="spo-summary" data-aeo-answer>Reliable British pub plates require four simple pieces of kit: a 30 cm heavy cast-iron frying pan for cold-pan sausages, a 2–3 mm fine stainless potato ricer, dark carbon-steel Yorkshire tins for fast 220 °C oil flash heat, and a clean digital probe thermometer.</p>
       <p class="affiliate-disclosure">${esc(AFFILIATE_DISCLOSURE_TEXT)}</p>
       <ul class="card-grid card-grid--2">
         ${PANTRY_ITEMS.filter((i) => i.category === 'Essential Hardware')
@@ -1086,12 +1223,20 @@ writeHtmlAndMd(
     description: 'Editorial mission, UK FSA thermal protocol, privacy approach, and publishing team at Oak & Main Developers LLC.',
     canonical: '/about/',
     mdHref: '/about.md',
+    jsonld: [
+      makeHubItemListJsonLd({
+        routePath: '/about/',
+        name: 'About Bangers & Mash & Editorial Standards',
+        description: 'Editorial mission, UK FSA thermal protocol, privacy approach, and publishing team at Oak & Main Developers LLC.',
+        itemUrls: ['/recipes', '/sources/', '/glossary/'],
+      }),
+    ],
     ogImage: `${SITE.origin}/images/og/home.webp`,
     crumbs: renderCrumbs([{ name: 'About' }]),
     body: `<section>
       <span class="eyebrow">Cozinha / Gastropub Craft &amp; Editorial Ledger</span>
       <h1>About Bangers &amp; Mash</h1>
-      <p data-citable="spo-summary"><strong>Bangers &amp; Mash (bangersandmash.uk)</strong> is published by ${SITE.entity} as an authoritative English-language reference preserving 92 British culinary traditions with zero synthetic ratings and complete static HTML + Markdown parity.</p>
+      <p data-citable="spo-summary" data-aeo-answer><strong>Bangers &amp; Mash (bangersandmash.uk)</strong> is published by ${SITE.entity} as an authoritative English-language reference preserving 92 British culinary traditions with zero synthetic ratings and complete static HTML + Markdown parity.</p>
       ${renderWhenToUseSection()}
     </section>`,
   }),
@@ -1249,7 +1394,7 @@ for (const r of recipes) {
     ${renderPicture({ avif: r.media.hero16x9, webp: r.media.hero16x9Webp, width: 1200, height: 675, alt: r.media.alt, eager: true })}
   </div>
 
-  <p class="hero__lead" data-citable="spo-summary" style="margin-top:12px">${esc(r.spoSummary)}</p>
+  <p class="hero__lead" data-citable="spo-summary" data-aeo-answer style="margin-top:12px">${esc(r.spoSummary)}</p>
   <p style="margin:10px 0">${esc(r.headnote)}</p>
 
   <div class="specs-strip tabular">
