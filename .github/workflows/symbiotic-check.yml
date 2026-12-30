@@ -1,0 +1,53 @@
+name: Symbiotic AEO + GEO Check
+
+on:
+  pull_request:
+    branches:
+      - claude/frontend-site-audit-g8zkms
+
+permissions:
+  contents: read
+
+concurrency:
+  group: symbiotic-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  aeo-geo-lint:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          check-latest: true
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Build static bundle with Symbiotic GEO enrichment
+        run: npm run build
+
+      - name: Capture PR diff
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: git diff --unified=0 "${BASE_SHA}...${HEAD_SHA}" > /tmp/caller-pr.diff
+
+      - name: Run Symbiotic AEO + GEO Linter (AGL-001..AGL-006)
+        run: >-
+          node scripts/aeo-geo-lint.mjs
+          --workspace-dir .
+          --dist-dir dist
+          --domain-id dom_bangersandmash
+          --canonical-origin https://bangersandmash.uk
+          --vertical CULINARY_RECIPE
+          --layout-lock-status STANDARD
+          --diff-file /tmp/caller-pr.diff
+          --report-out /tmp/aeo-geo-lint-report.json
