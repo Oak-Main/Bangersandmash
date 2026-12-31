@@ -7,8 +7,8 @@
   "pronunciationEn": "[HUN-tuhz CHIK-in]",
   "speechLang": "en-GB",
   "etymologyNote": "Modern British chain-pub staple marrying French \"poulet chasseur\" name with smokehouse streaky bacon, sweet-tangy glaze, and molten cheddar.",
-  "spoSummary": "Gastropub Hunter’s Chicken wraps seasoned boneless chicken breasts tightly in dry-cured smoked streaky bacon roasted 20 minutes at 200 °C, coats thickly with reduced cider-Worcestershire passata barbecue glaze and mature grated cheddar, bakes further 15 minutes until >= 74 °C (165 °F) core, and rests 5 minutes.",
-  "headnote": "Born onto 1990s British tavern boards as hearty comfort dining rather than classic French chasseur, proper Hunter’s Chicken upgrades fast commercial chain sauces through crisp dry-cured streaky bacon wrapping and homemade smoky cider-vinegar glaze. Wrapping lean boneless poultry breasts neatly inside overlapping strips of smoky streaky bacon creates a protective fat basting jacket that prevents breast proteins from drying stringy at 200 °C (400 °F) while bacon renders golden edges cleanly. Simmering strained passata separately with dark brown sugar, crisp cider vinegar, Worcestershire sauce, and smoky Spanish paprika condenses shiny thick barbecue lustre instead of burning wet over cold meat. Bake briskly beneath blanket of sharp aged English cheddar until core hits UK FSA 74 °C (165 °F) cleanly, resting 5 minutes beside crisp chips and buttered garden peas.",
+  "spoSummary": "For Hunter’s Chicken, roast bacon-wrapped chicken breasts, then add barbecue glaze and cheddar. Check that the thickest part of each breast holds 75 °C (167 °F) for 30 seconds before the 5-minute rest.",
+  "headnote": "Born onto 1990s British tavern boards as hearty comfort dining rather than classic French chasseur, proper Hunter’s Chicken upgrades fast commercial chain sauces through crisp dry-cured streaky bacon wrapping and homemade smoky cider-vinegar glaze. Wrapping lean boneless poultry breasts neatly inside overlapping strips of smoky streaky bacon creates a protective fat basting jacket that prevents breast proteins from drying stringy at 200 °C (400 °F) while bacon renders golden edges cleanly. Simmering strained passata separately with dark brown sugar, crisp cider vinegar, Worcestershire sauce, and smoky Spanish paprika condenses shiny thick barbecue lustre instead of burning wet over cold meat. Bake briskly beneath blanket of sharp aged English cheddar until the centre of each breast holds 75 °C (167 °F) for 30 seconds, resting 5 minutes beside crisp chips and buttered garden peas.",
   "course": "classic-bangers-and-regional-sausages",
   "legacyCollection": "pub",
   "region": "scotland-and-borders",
@@ -28,7 +28,7 @@
     "prepMinutes": 15,
     "cookMinutes": 35,
     "passiveMinutes": 5,
-    "restSummary": "5-minute resting window after verifying 74°C (165°F) chicken breast core beneath bubbling mature cheddar.",
+    "restSummary": "5-minute resting window after confirming the chicken has held 75 °C (167 °F) for 30 seconds beneath bubbling mature cheddar.",
     "totalMinutes": 55
   },
   "temperatures": [
@@ -41,10 +41,10 @@
       "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
     },
     {
-      "label": "UK FSA Poultry Safety Target",
-      "celsius": 74,
-      "fahrenheit": 165,
-      "note": "Confirm deepest poultry muscle clear of bone reaches 74 °C (165 °F) before resting."
+      "label": "Chicken core temperature",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Use a clean food thermometer to check that the thickest part of the chicken stays at or above 75 °C (167 °F) for 30 seconds. Keep the probe clear of bone."
     }
   ],
   "yield": {
@@ -178,8 +178,8 @@
     },
     {
       "stepNumber": 3,
-      "phaseTitle": "Cheddar Blanket, 74°C Core & 5-Min Rest",
-      "instruction": "Spoon thick glossy glaze generously across crisp bacon chicken tops, crown thickly with freshly grated mature cheddar, and bake 12–15 minutes further until cheese blisters brown-spotted and deepest breast centre verifies UK FSA 74 °C (165 °F). Rest 5 minutes before serving alongside hot chips.",
+      "phaseTitle": "Cheddar Blanket, 75°C for 30 seconds Core & 5-Min Rest",
+      "instruction": "Spoon thick glossy glaze generously across crisp bacon chicken tops, crown thickly with freshly grated mature cheddar, and bake 12–15 minutes further until cheese blisters brown-spotted. Use a clean food thermometer in the thickest part of each breast. Continue baking until it holds at least 75 °C (167 °F) for 30 seconds. Rest 5 minutes before serving alongside hot chips.",
       "timerMinutes": 20,
       "sensoryCue": "Golden melted aged cheddar hugs smoky crisp bacon without leaking excess water."
     }
@@ -192,8 +192,8 @@
     },
     {
       "symptom": "Dry chalky breast fibres beneath nicely melted cheese",
-      "rootCause": "Left small fillets roaring 45+ minutes without probing 74 °C core.",
-      "immediateFix": "Use crisp digital probe straight from side seam pulling out cleanly at 74 °C, resting 5 min to rehydrate."
+      "rootCause": "Small fillets cooked for too long without a thermometer check.",
+      "immediateFix": "Insert a clean probe from the side into the thickest part. Check for at least 75 °C (167 °F) for 30 seconds, then rest for 5 minutes."
     },
     {
       "symptom": "Orange oily puddle separates around sauce tray",
@@ -209,8 +209,8 @@
     "requiresPorkOrPoultryTemp": true,
     "requiresOffalTemp": false,
     "requiresRestWindow": true,
-    "coreTempRule": "UK FSA & food-safety standard: probe thickest poultry muscle away from bone to >= 74 °C (165 °F) / 75 °C prior to resting and serving.",
-    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+    "coreTempRule": "Use a clean food thermometer to check that the thickest part of the chicken stays at or above 75 °C (167 °F) for 30 seconds. Keep the probe clear of bone.",
+    "storageAndReheatRule": "Divide leftovers into small portions. Cool promptly and refrigerate within 90 minutes at 4 °C or colder. Eat within 48 hours of cooking or freeze. Reheat only once, until steaming hot throughout."
   },
   "pairedRecipeSlugs": [
     "gammon-egg-chips",
@@ -238,5 +238,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-31"
 }

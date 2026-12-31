@@ -238,7 +238,7 @@
     "requiresOffalTemp": false,
     "requiresRestWindow": true,
     "coreTempRule": "UK FSA Pork & Sausage Standard: probe sausage or pork core to >= 75 °C (167 °F) for 30s (or 70 °C / 2 min) with zero pink juices, then honour rest window.",
-    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+    "storageAndReheatRule": "Divide leftovers into small portions. Cool promptly and refrigerate within 90 minutes at 4 °C or colder. Eat within 48 hours of cooking or freeze. Reheat only once, until steaming hot throughout."
   },
   "plateSystem": {
     "anchorRole": "Three plump coarse-cut Cumberland/Lincolnshire sausages cooked low and rested 5 minutes.",
@@ -315,5 +315,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-31"
 }

@@ -94,3 +94,55 @@ test('Potato cultivar mash physics & sausage-to-gravy calculator math remain con
   assert.ok(SAUSAGE_GRAVY_PAIRS['cumberland-pgi'].searTempC >= 150);
   assert.equal(SAUSAGE_GRAVY_PAIRS['cumberland-pgi'].restMinutes, 5);
 });
+
+// Food Standards Agency guidance for UK households
+// https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food
+// https://www.food.gov.uk/print/pdf/node/4286
+test('Household leftovers use the shorter rice window where applicable', () => {
+  const affected = [
+    'bangers-and-mash',
+    'black-pudding-egg-toast',
+    'chicken-mushroom-pie',
+    'chicken-tikka-masala',
+    'full-english-breakfast',
+    'gammon-egg-chips',
+    'honey-glazed-gammon',
+    'hunters-chicken',
+    'mulligatawny',
+    'pork-pie',
+    'roast-chicken-bread-sauce',
+    'roast-goose',
+    'roast-lamb-mint',
+    'roast-pork-crackling',
+    'sausage-casserole',
+    'scotch-egg',
+    'toad-in-the-hole',
+  ];
+  for (const slug of affected) {
+    const rule = allRecipes.find(r => r.slug === slug).fsaSafety.storageAndReheatRule;
+    assert.doesNotMatch(rule, /3 days|72 hours|three days/i, slug);
+    assert.match(rule, /4 °C or colder/, slug);
+    assert.match(rule, /only once.*steaming hot throughout/, slug);
+    if (slug !== 'mulligatawny') assert.match(rule, /90 minutes.*48 hours/, slug);
+    if (slug === 'mulligatawny' || slug === 'chicken-tikka-masala') {
+      assert.match(rule, /rice.*1 hour.*24 hours/i, slug);
+    }
+  }
+});
+
+test('Five chicken recipes keep the probe hold in the method and temperature panel', () => {
+  for (const slug of [
+    'chicken-mushroom-pie', 'chicken-tikka-masala', 'hunters-chicken',
+    'mulligatawny', 'roast-chicken-bread-sauce',
+  ]) {
+    const recipe = allRecipes.find(r => r.slug === slug);
+    const target = /75 °C \(167 °F\) for 30 seconds/;
+    const panel = recipe.temperatures.find(t => t.celsius === 75);
+    assert.equal(panel.fahrenheit, 167, slug);
+    for (const text of [panel.note, recipe.fsaSafety.coreTempRule, recipe.steps.map(s => s.instruction).join(' ')]) {
+      assert.match(text, target, slug);
+      assert.match(text, /thermometer/i, slug);
+    }
+    assert.doesNotMatch(JSON.stringify(recipe), /74\s*°C|165\s*°F|Pork Sausage & Pudding|start bangers slow/i, slug);
+  }
+});

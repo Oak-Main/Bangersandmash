@@ -7,8 +7,8 @@
   "pronunciationEn": "[CHIK-in TIK-uh muh-SAH-luh]",
   "speechLang": "en-GB",
   "etymologyNote": "Celebrated British-Asian restaurant creation credited to 1970s Glasgow kitchens smoothing charred tandoori chicken thighs into spiced tomato cream.",
-  "spoSummary": "Britain’s iconic Glasgow curry-house Chicken Tikka Masala marinates boneless chicken thighs in tangy lemon-yogurt tandoori spices for 2+ hours, chars them under fierce 240 °C grill heat until probing >= 74 °C (165 °F), and folds resting juices into velvety butter-tomato cream scented with dried kasuri methi.",
-  "headnote": "Adopted proudly into modern British pub and high-street dining since 1970s Glasgow kitchens smoothly transformed charred tandoori skewers into creamy orange sauce, authentic Chicken Tikka Masala relies on bone-free dark thighs plus smoky dried fenugreek leaf finish rather than sugary ketchup. Marinating thighs inside thick salted Greek yogurt, lemon juice, and warm tandoori spices across a mandatory 2-hour chill relaxes protein fibres so edges blister crisp mahogany black under blazing 240 °C (465 °F) overhead grill elements until internal thickest thighs hit UK FSA safe 74 °C (165 °F). Meanwhile tempering soft buttered onions 15 minutes before grinding ginger, garlic, tomato passata, and garam masala into velvet smoothness—scented finally with crumbled kasuri methi and cream—creates balanced smoky depth eaten happily beside basmati and naan.",
+  "spoSummary": "For Chicken Tikka Masala, marinate the thighs in spiced yoghurt for at least 2 hours in the fridge. Grill until the thickest part of each thigh holds 75 °C (167 °F) for 30 seconds, then fold the chicken into the tomato and cream sauce.",
+  "headnote": "Adopted proudly into modern British pub and high-street dining since 1970s Glasgow kitchens smoothly transformed charred tandoori skewers into creamy orange sauce, authentic Chicken Tikka Masala relies on bone-free dark thighs plus smoky dried fenugreek leaf finish rather than sugary ketchup. Marinating thighs inside thick salted Greek yogurt, lemon juice, and warm tandoori spices across a mandatory 2-hour chill relaxes protein fibres so edges blister crisp mahogany black under blazing 240 °C (465 °F) overhead grill elements until the thickest part of each thigh holds 75 °C (167 °F) for 30 seconds. Meanwhile tempering soft buttered onions 15 minutes before grinding ginger, garlic, tomato passata, and garam masala into velvet smoothness—scented finally with crumbled kasuri methi and cream—creates balanced smoky depth eaten happily beside basmati and naan.",
   "course": "onion-gravies-ale-jus-and-liquor",
   "legacyCollection": "pub",
   "region": "scotland-and-borders",
@@ -27,15 +27,15 @@
     "prepMinutes": 30,
     "cookMinutes": 40,
     "passiveMinutes": 120,
-    "restSummary": "Minimum 120-minute (up to overnight) lemon-yogurt spice marinade tenderising chicken thighs before grilling to 74°C (165°F) core.",
+    "restSummary": "Minimum 120-minute (up to overnight) lemon-yogurt spice marinade tenderising chicken thighs before grilling. Check that the thickest part holds 75 °C (167 °F) for 30 seconds.",
     "totalMinutes": 190
   },
   "temperatures": [
     {
-      "label": "UK FSA Poultry Safety Target",
-      "celsius": 74,
-      "fahrenheit": 165,
-      "note": "Confirm deepest poultry muscle clear of bone reaches 74 °C (165 °F) before resting."
+      "label": "Chicken core temperature",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Use a clean food thermometer to check that the thickest part of the chicken stays at or above 75 °C (167 °F) for 30 seconds. Keep the probe clear of bone."
     }
   ],
   "yield": {
@@ -231,7 +231,7 @@
     {
       "stepNumber": 1,
       "phaseTitle": "2-Hr Lemon Yogurt Marinade & 240°C Char",
-      "instruction": "Toss cut boneless chicken thighs thoroughly in Greek yogurt, lemon juice, and tandoori masala; cover and marinate chilled minimum 2 hours (or overnight). Set skewers/racks cleanly beneath blistering 240 °C / 465 °F grill for 12–15 minutes turning once until deeply charred at edges and thickest thighs verify >= 74 °C (165 °F) internal core. Rest warm.",
+      "instruction": "Toss cut boneless chicken thighs thoroughly in Greek yogurt, lemon juice, and tandoori masala; cover and marinate chilled minimum 2 hours (or overnight). Set skewers/racks cleanly beneath blistering 240 °C / 465 °F grill for 12–15 minutes turning once until deeply charred at edges. Check the thickest part of each thigh with a clean food thermometer. Continue grilling until it holds at least 75 °C (167 °F) for 30 seconds. Rest warm.",
       "timerMinutes": 135,
       "sensoryCue": "Dark blackened spice blisters contrast crisp against tender succulent thigh meat."
     },
@@ -254,7 +254,7 @@
     {
       "symptom": "Dry tough white meat fibres chewing stringy",
       "rootCause": "Swapped boneless chicken breasts for thighs and blasted 25 minutes.",
-      "immediateFix": "Stick strictly to rich thigh meat and stop grill the moment meat probes 74 °C."
+      "immediateFix": "Check the thickest part of each thigh. Take it off the grill once it has held at least 75 °C (167 °F) for 30 seconds."
     },
     {
       "symptom": "Sauce tastes thin acidic pizza-marinara rather than curry house lush",
@@ -275,8 +275,8 @@
     "requiresPorkOrPoultryTemp": true,
     "requiresOffalTemp": false,
     "requiresRestWindow": true,
-    "coreTempRule": "UK FSA & food-safety standard: probe thickest poultry muscle away from bone to >= 74 °C (165 °F) / 75 °C prior to resting and serving.",
-    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+    "coreTempRule": "Use a clean food thermometer to check that the thickest part of the chicken stays at or above 75 °C (167 °F) for 30 seconds. Keep the probe clear of bone.",
+    "storageAndReheatRule": "Divide the curry into small portions. Cool promptly and refrigerate within 90 minutes at 4 °C or colder. Eat within 48 hours of cooking or freeze. Chill cooked rice separately within 1 hour and use within 24 hours. If mixed, follow the rice limits for the whole dish. Reheat only once, until steaming hot throughout."
   },
   "visualCheckpoints": [
     {
@@ -291,13 +291,13 @@
     },
     {
       "stageNumber": 2,
-      "stageLabel": "240°C Blistered Char & 74°C Core Verify",
+      "stageLabel": "Grilled chicken with charred edges",
       "tempC": 240,
       "tempF": 465,
-      "textureCue": "Grill thighs 14 min for authentic dark edge char while probing thickest muscle reaches at least 74°C.",
+      "textureCue": "Check the thickest part with a clean thermometer for at least 75 °C (167 °F) for 30 seconds.",
       "imageAvif": "/images/process/chicken-tikka-masala-s2.avif",
       "imageWebp": "/images/process/chicken-tikka-masala-s2.webp",
-      "alt": "Chicken Tikka Masala Stage 2 (240°C Blistered Char & 74°C Core Verify): Grill thighs 14 min for authentic dark edge char while probing thickest muscle reaches at least 74°C."
+      "alt": "Chicken tikka masala at the grilling stage with dark, blistered edges on the thigh pieces."
     },
     {
       "stageNumber": 3,
@@ -336,5 +336,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-31"
 }

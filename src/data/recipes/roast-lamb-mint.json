@@ -219,7 +219,7 @@
     "requiresOffalTemp": false,
     "requiresRestWindow": true,
     "coreTempRule": "Studded bone-in roast leg must reach at least 70 °C (158 °F) held for 2 continuous minutes across multiple pierced spots away from the femur bone, checked with a calibrated thermometer before resting 20 min.",
-    "storageAndReheatRule": "Chill leftovers within 90 minutes at <= 4 °C for up to 3 days; reheat piping hot to >= 75 °C throughout once only."
+    "storageAndReheatRule": "Divide leftovers into small portions. Cool promptly and refrigerate within 90 minutes at 4 °C or colder. Eat within 48 hours of cooking or freeze. Reheat only once, until steaming hot throughout."
   },
   "butcherSpecKey": "sirloin-braising-skirt",
   "visualCheckpoints": [
@@ -280,5 +280,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-31"
 }
