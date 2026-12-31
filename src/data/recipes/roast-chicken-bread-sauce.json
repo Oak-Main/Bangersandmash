@@ -7,8 +7,8 @@
   "pronunciationEn": "[rohst CHIK-in with bred SAWSS]",
   "speechLang": "en-GB",
   "etymologyNote": "Pairs England’s surviving medieval clove-and-onion bread sauce (\"sops in milke\") with a slow herb-butter roasted free-range bird.",
-  "spoSummary": "Herb-butter roasted free-range chicken probes 75 °C (167 °F) at the innermost thigh before a 15-minute rest, paired inseparably with medieval English bread sauce steeped 20 minutes off-heat with clove-studded onion, bay leaf, white pepper, and fresh crustless breadcrumbs.",
-  "headnote": "Paired with England’s surviving medieval white sauce (\"sops in milke\"), Sunday roast chicken reaches quiet elegance through dairy spice infusion and disciplined resting. Studding one peeled brown onion with six whole cloves and steeping it slowly with bay leaves inside simmering whole milk extracts warm eugenol and aromatic sweetness before stale white breadcrumbs thicken the mixture into comforting porridge without heavy egg yolks. Smearing room-temperature salted butter over dry-patted skin and stuffing lemon, thyme, and halved garlic deep into the cavity guarantees bronzed crackling skin across breast and drumstick while internal thigh core verifies UK FSA safe 75 °C (167 °F). A mandatory 15-minute warm foil rest locks crisp skin moisture cleanly so pan juices turn glossy alongside steamed greens and crisp dripping roasties.",
+  "spoSummary": "For Roast Chicken with Bread Sauce, check that the thickest part of the leg, clear of the bone, holds 75 °C (167 °F) for 30 seconds. Rest the bird for 15 minutes before carving and serve with the clove-infused bread sauce.",
+  "headnote": "Paired with England’s surviving medieval white sauce (\"sops in milke\"), Sunday roast chicken reaches quiet elegance through dairy spice infusion and disciplined resting. Studding one peeled brown onion with six whole cloves and steeping it slowly with bay leaves inside simmering whole milk extracts warm eugenol and aromatic sweetness before stale white breadcrumbs thicken the mixture into comforting porridge without heavy egg yolks. Smearing room-temperature salted butter over dry-patted skin and stuffing lemon, thyme, and halved garlic deep into the cavity guarantees bronzed crackling skin across breast and drumstick. Check that the thickest part of the leg holds 75 °C (167 °F) for 30 seconds. A mandatory 15-minute warm foil rest locks crisp skin moisture cleanly so pan juices turn glossy alongside steamed greens and crisp dripping roasties.",
   "course": "toad-in-the-hole-bakes-and-pies",
   "legacyCollection": "roasts",
   "region": "west-country-and-gloucester",
@@ -27,7 +27,7 @@
     "prepMinutes": 20,
     "cookMinutes": 85,
     "passiveMinutes": 35,
-    "restSummary": "20-minute clove-onion milk infusion plus mandatory 15-minute post-roast bird rest after confirming 75°C (167°F) thigh core.",
+    "restSummary": "20-minute clove-onion milk infusion plus mandatory 15-minute post-roast bird rest after confirming the chicken has held 75 °C (167 °F) for 30 seconds.",
     "totalMinutes": 140
   },
   "temperatures": [
@@ -40,10 +40,10 @@
       "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
     },
     {
-      "label": "UK FSA Pork Sausage & Pudding Core Target",
+      "label": "Chicken core temperature",
       "celsius": 75,
       "fahrenheit": 167,
-      "note": "Confirm centre core reaches 75 °C (167 °F) for 30s (or 70 °C held 2 min); start bangers slow at 155 °C (310 °F) unpricked."
+      "note": "Use a clean food thermometer in the thickest part of the leg, away from bone. Check that it holds at least 75 °C (167 °F) for 30 seconds before resting."
     }
   ],
   "yield": {
@@ -191,7 +191,7 @@
     {
       "stepNumber": 2,
       "phaseTitle": "80-Min Roast & Clove-Onion Milk Steep",
-      "instruction": "Roast chicken 75–85 minutes basting twice with pan butter until leg juices run crystal clear and meat probe reads 75 °C (167 °F) in thickest thigh away from bone. Meanwhile infuse milk, clove-studded onion, and bay at a bare simmer 10 min, then remove off heat 20 minutes covered.",
+      "instruction": "Roast chicken 75–85 minutes basting twice with pan butter. Use a clean food thermometer in the thickest part of the leg, between the drumstick and breast, away from bone. Roast until the reading stays at or above 75 °C (167 °F) for 30 seconds. Meanwhile infuse milk, clove-studded onion, and bay at a bare simmer 10 min, then remove off heat 20 minutes covered.",
       "timerMinutes": 80,
       "sensoryCue": "Bird skin turns burnished copper gold; steeped milk smells deeply warmly perfumed of sweet clove."
     },
@@ -210,9 +210,9 @@
       "immediateFix": "Whisk 3 tbsp hot milk gently through sauce off heat with extra knob of salted butter."
     },
     {
-      "symptom": "Breast muscle dries stringy before thighs hit 75 °C",
+      "symptom": "Breast dries out while the legs are still cooking",
       "rootCause": "Cold fridge chicken loaded straight into fierce oven without tempering or foil shield.",
-      "immediateFix": "Tuck foil tent lightly over crown for final 20 minutes while dark thigh legs finish cleanly to 75 °C."
+      "immediateFix": "Shield the breast loosely with foil while the thickest part of the leg reaches and holds at least 75 °C (167 °F) for 30 seconds."
     },
     {
       "symptom": "Cloves vanish lost inside white sauce",
@@ -228,8 +228,8 @@
     "requiresPorkOrPoultryTemp": true,
     "requiresOffalTemp": false,
     "requiresRestWindow": true,
-    "coreTempRule": "UK FSA & food-safety standard: probe thickest poultry muscle away from bone to >= 74 °C (165 °F) / 75 °C prior to resting and serving.",
-    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+    "coreTempRule": "Use a clean food thermometer in the thickest part of the leg, away from bone. Check that it holds at least 75 °C (167 °F) for 30 seconds before resting.",
+    "storageAndReheatRule": "Divide leftovers into small portions. Cool promptly and refrigerate within 90 minutes at 4 °C or colder. Eat within 48 hours of cooking or freeze. Reheat only once, until steaming hot throughout."
   },
   "pairedRecipeSlugs": [
     "bread-sauce",
@@ -257,5 +257,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-31"
 }

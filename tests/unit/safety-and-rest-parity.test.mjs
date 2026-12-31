@@ -1,4 +1,5 @@
 import test from 'node:test';
+import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -93,4 +94,96 @@ test('Potato cultivar mash physics & sausage-to-gravy calculator math remain con
   assert.ok(MASH_STYLES['classic-pub'].butterPct > 0);
   assert.ok(SAUSAGE_GRAVY_PAIRS['cumberland-pgi'].searTempC >= 150);
   assert.equal(SAUSAGE_GRAVY_PAIRS['cumberland-pgi'].restMinutes, 5);
+});
+
+// Food Standards Agency guidance for UK households
+// https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food
+// https://www.food.gov.uk/print/pdf/node/4286
+test('Household leftovers use the shorter rice window where applicable', () => {
+  const affected = [
+    'bangers-and-mash',
+    'black-pudding-egg-toast',
+    'chicken-mushroom-pie',
+    'chicken-tikka-masala',
+    'full-english-breakfast',
+    'gammon-egg-chips',
+    'honey-glazed-gammon',
+    'hunters-chicken',
+    'mulligatawny',
+    'pork-pie',
+    'roast-chicken-bread-sauce',
+    'roast-goose',
+    'roast-lamb-mint',
+    'roast-pork-crackling',
+    'sausage-casserole',
+    'scotch-egg',
+    'toad-in-the-hole',
+  ];
+  for (const slug of affected) {
+    const rule = allRecipes.find(r => r.slug === slug).fsaSafety.storageAndReheatRule;
+    assert.doesNotMatch(rule, /3 days|72 hours|three days/i, slug);
+    assert.match(rule, /4 °C or colder/, slug);
+    assert.match(rule, /only once.*steaming hot throughout/, slug);
+    if (slug !== 'mulligatawny') assert.match(rule, /90 minutes.*48 hours/, slug);
+    if (slug === 'mulligatawny' || slug === 'chicken-tikka-masala') {
+      assert.match(rule, /rice.*1 hour.*24 hours/i, slug);
+    }
+  }
+});
+
+test('Five chicken recipes keep the probe hold in the method and temperature panel', () => {
+  for (const slug of [
+    'chicken-mushroom-pie', 'chicken-tikka-masala', 'hunters-chicken',
+    'mulligatawny', 'roast-chicken-bread-sauce',
+  ]) {
+    const recipe = allRecipes.find(r => r.slug === slug);
+    const target = /75 °C \(167 °F\) for 30 seconds/;
+    const panel = recipe.temperatures.find(t => t.celsius === 75);
+    assert.equal(panel.fahrenheit, 167, slug);
+    for (const text of [panel.note, recipe.fsaSafety.coreTempRule, recipe.steps.map(s => s.instruction).join(' ')]) {
+      assert.match(text, target, slug);
+      assert.match(text, /thermometer/i, slug);
+    }
+    assert.doesNotMatch(JSON.stringify(recipe), /74\s*°C|165\s*°F|Pork Sausage & Pudding|start bangers slow/i, slug);
+  }
+});
+
+test('Recipe navigation serves corrections immediately and keeps offline fallback', async () => {
+  const listeners = {};
+  const origin = 'https://bangersandmash.uk';
+  const cached = new Map([['/offline/', new Response('offline shell')]]);
+  const pathKey = req => typeof req === 'string' ? req : new URL(req.url).pathname;
+  const cache = {
+    match: async req => cached.get(pathKey(req))?.clone(),
+    put: async (req, response) => cached.set(pathKey(req), response),
+  };
+  let online = true;
+  const env = {
+    self: { location: { origin }, addEventListener: (name, fn) => { listeners[name] = fn; } },
+    caches: { open: async () => cache },
+    fetch: async () => {
+      if (!online) throw new Error('offline');
+      return new Response('current');
+    },
+    URL, Response,
+  };
+  vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'dist', 'sw.js'), 'utf8'), env);
+  const navigate = route => {
+    let reply;
+    listeners.fetch({
+      request: { method: 'GET', mode: 'navigate', url: origin + route },
+      respondWith: result => { reply = result; },
+    });
+    return reply;
+  };
+  const route = '/recipe/roast-chicken-bread-sauce/';
+  cached.set(route, new Response('previous'));
+  assert.equal(await (await navigate(route)).text(), 'current');
+  online = false;
+  assert.equal(await (await navigate(route)).text(), 'current');
+  assert.equal(await (await navigate('/recipe/another/')).text(), 'offline shell');
+  assert.equal(navigate('/recipe/roast-chicken-bread-sauce.md'), undefined);
+  online = true;
+  cache.put = async () => { throw new Error('quota exceeded'); };
+  assert.equal(await (await navigate(route)).text(), 'current');
 });

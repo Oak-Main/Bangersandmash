@@ -7,8 +7,8 @@
   "pronunciationEn": "[mul-i-guh-TAW-nee]",
   "speechLang": "en-GB",
   "etymologyNote": "British spelling of Tamil \"milagu-tanni\" (\"pepper-water\"), enriched in colonial clubs with grated Bramley-style eating apple, rice, and chicken thigh.",
-  "spoSummary": "Anglo-Indian Mulligatawny sweats diced carrots, onions, celery, grated sharp eating apple, and mild curry powder gently in butter 12 minutes, simmers diced chicken thighs and basmati rice 25 minutes in rich stock until thickest thigh pieces probe >= 74 °C (165 °F), rests 5 minutes, and finishes sharp with fresh lemon, coriander, and mango chutney.",
-  "headnote": "Adapted freely across eighteenth-century Madras and Calcutta British mess halls directly from spicy South Indian Tamil \"milagu-tanni\" (\"pepper-water\"), comforting English Mulligatawny softens fiery pepper broth gently through diced vegetables, tart orchard apple, whole chicken thighs, and fluffy basmati rice. Sautéing sweet finely grated sharp apple alongside carrots, celery, and onions gently in salted butter releases mellow sweetness cleanly while blooming mild Madras curry powder and plain flour two crucial fragrant minutes BEFORE adding wet chicken stock—eliminating harsh gritty raw spice bitterness cleanly. Simmering dark boneless thigh chunks steadily 25 minutes safely brings thickest chicken cuts to UK FSA 74 °C (165 °F) before a quiet 5-minute rest marries bright lemon juice and warm mango chutney sweetness effortlessly.",
+  "spoSummary": "Mulligatawny combines chicken thighs, basmati rice, apple and spices. Simmer until the rice is tender and the thickest chicken pieces hold 75 °C (167 °F) for 30 seconds. Rest for 5 minutes and finish with lemon and coriander.",
+  "headnote": "Adapted freely across eighteenth-century Madras and Calcutta British mess halls directly from spicy South Indian Tamil \"milagu-tanni\" (\"pepper-water\"), comforting English Mulligatawny softens fiery pepper broth gently through diced vegetables, tart orchard apple, whole chicken thighs, and fluffy basmati rice. Sautéing sweet finely grated sharp apple alongside carrots, celery, and onions gently in salted butter releases mellow sweetness cleanly while blooming mild Madras curry powder and plain flour two crucial fragrant minutes BEFORE adding wet chicken stock—eliminating harsh gritty raw spice bitterness cleanly. Check that the thickest chicken pieces hold 75 °C (167 °F) for 30 seconds. Rest the soup for 5 minutes before adding lemon.",
   "course": "onion-gravies-ale-jus-and-liquor",
   "legacyCollection": "soups",
   "region": "scotland-and-borders",
@@ -27,15 +27,15 @@
     "prepMinutes": 20,
     "cookMinutes": 40,
     "passiveMinutes": 5,
-    "restSummary": "5-minute broth rest after confirming 74°C chicken thigh dice so flavours marry before lemon squeeze.",
+    "restSummary": "5-minute broth rest after confirming the chicken has held 75 °C (167 °F) for 30 seconds so flavours marry before lemon squeeze.",
     "totalMinutes": 65
   },
   "temperatures": [
     {
-      "label": "UK FSA Poultry Safety Target",
-      "celsius": 74,
-      "fahrenheit": 165,
-      "note": "Confirm deepest poultry muscle clear of bone reaches 74 °C (165 °F) before resting."
+      "label": "Chicken core temperature",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Use a clean food thermometer to check that the thickest part of the chicken stays at or above 75 °C (167 °F) for 30 seconds. Keep the probe clear of bone."
     }
   ],
   "yield": {
@@ -187,8 +187,8 @@
     },
     {
       "stepNumber": 2,
-      "phaseTitle": "25-Min Chicken Thigh & Basmati Simmer >=74°C",
-      "instruction": "Gradually whisk hot chicken stock smooth into spiced base, tip rinsed long-grain basmati rice and evenly diced boneless chicken thighs cleanly in, bring softly up to gentle simmer and cook 25 minutes until rice softens velvet and thickest chicken pieces confirm UK FSA >= 74 °C (165 °F).",
+      "phaseTitle": "25-Min Chicken Thigh & Basmati Simmer 75°C for 30 seconds",
+      "instruction": "Gradually whisk hot chicken stock smooth into spiced base, tip rinsed long-grain basmati rice and evenly diced boneless chicken thighs cleanly in, bring softly up to gentle simmer and cook 25 minutes until rice softens velvet. Check the thickest chicken pieces with a clean food thermometer. Keep simmering until they hold at least 75 °C (167 °F) for 30 seconds.",
       "timerMinutes": 25,
       "sensoryCue": "Rice starch turns stock slightly creamy amber while chicken chunks cut pearl tender."
     },
@@ -204,7 +204,7 @@
     {
       "symptom": "Dry chalky rubbery diced chicken shreds",
       "rootCause": "Picked lean white chicken breast boiled hard instead of juicy thigh meat.",
-      "immediateFix": "Always pick boneless skinless thighs chopped neat 1.5 cm biting cleanly tender at 74 °C."
+      "immediateFix": "Use evenly diced thigh meat. Check the thickest pieces for at least 75 °C (167 °F) for 30 seconds."
     },
     {
       "symptom": "Unpleasantly gritty raw chalk spice coating throat",
@@ -225,8 +225,8 @@
     "requiresPorkOrPoultryTemp": true,
     "requiresOffalTemp": false,
     "requiresRestWindow": true,
-    "coreTempRule": "UK FSA & food-safety standard: probe thickest poultry muscle away from bone to >= 74 °C (165 °F) / 75 °C prior to resting and serving.",
-    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+    "coreTempRule": "Use a clean food thermometer to check that the thickest part of the chicken stays at or above 75 °C (167 °F) for 30 seconds. Keep the probe clear of bone.",
+    "storageAndReheatRule": "This soup contains rice. Divide it into small portions, cool quickly and refrigerate within 1 hour at 4 °C or colder. Eat within 24 hours of cooking or freeze promptly. Reheat only once, until steaming hot throughout."
   },
   "pairedRecipeSlugs": [
     "kedgeree",
@@ -254,5 +254,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-31"
 }

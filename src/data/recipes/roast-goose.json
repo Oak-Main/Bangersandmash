@@ -231,7 +231,7 @@
     "requiresOffalTemp": false,
     "requiresRestWindow": true,
     "coreTempRule": "Before beginning the mandatory 30-minute foil rest, check four separate points with a clean food thermometer: thickest breast, innermost thigh, innermost wing away from bone, and stuffing centre—each must hit >= 74 °C (165 °F).",
-    "storageAndReheatRule": "Strip carved leftover meat cleanly within 90 minutes, refrigerate <= 4 °C up to 3 days, and reheat piping >= 75 °C."
+    "storageAndReheatRule": "Divide carved goose and stuffing separately into small portions. Cool promptly and refrigerate within 90 minutes at 4 °C or colder. Eat within 48 hours of cooking or freeze. Reheat only once, until steaming hot throughout."
   },
   "butcherSpecKey": "lincolnshire-sage-bangers",
   "visualCheckpoints": [
@@ -292,5 +292,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-31"
 }

@@ -7,8 +7,8 @@
   "pronunciationEn": "[CHIK-in uhnd MUSH-room py]",
   "speechLang": "en-GB",
   "etymologyNote": "Evolved from Georgian chicken fricassee pies, folding bone-tender poached thighs and fried chestnut mushrooms into tarragon cream.",
-  "spoSummary": "Chicken & Mushroom Pie poaches skinless chicken thighs 12 minutes to >= 74 °C (165 °F) while gently pan-browning chestnut mushrooms and leeks in butter, binding a glossy tarragon-Dijon velouté rested 15 minutes before baking inside puff pastry for 30 minutes and resting 10 minutes.",
-  "headnote": "Britain’s #1 poll-topping comfort pie transforms humble poultry and woodland mushrooms through careful moisture discipline and clean French-English velouté craft. Using skinless boneless chicken thighs rather than dry white breasts ensures meat stays juicy across double cooking: first simmer gently 12 minutes in seasoned chicken stock until meat hits UK FSA 74 °C (165 °F) in the thickest piece while transferring rich poultry liquor straight into a butter-flour roux, then caramelise sliced chestnut mushrooms and buttered leeks separately so dark natural liquor evaporates without turning creamy tarragon sauce watery grey. Cooling the glossy Dijon cream filling completely for 15 minutes prevents buttery puff pastry from softening underneath before roaring 30 minutes at 200 °C and resting 10 minutes.",
+  "spoSummary": "For Chicken & Mushroom Pie, poach the thighs until the thickest piece holds 75 °C (167 °F) for 30 seconds. Brown the mushrooms separately so the tarragon and Dijon filling stays thick under its puff pastry lid.",
+  "headnote": "Britain’s #1 poll-topping comfort pie transforms humble poultry and woodland mushrooms through careful moisture discipline and clean French-English velouté craft. Using skinless boneless chicken thighs rather than dry white breasts ensures meat stays juicy across double cooking: first simmer gently 12 minutes in seasoned chicken stock until the thickest piece holds 75 °C (167 °F) for 30 seconds while transferring rich poultry liquor straight into a butter-flour roux, then caramelise sliced chestnut mushrooms and buttered leeks separately so dark natural liquor evaporates without turning creamy tarragon sauce watery grey. Cooling the glossy Dijon cream filling completely for 15 minutes prevents buttery puff pastry from softening underneath before roaring 30 minutes at 200 °C and resting 10 minutes.",
   "course": "toad-in-the-hole-bakes-and-pies",
   "legacyCollection": "pies",
   "region": "london-pie-mash-and-pub-classics",
@@ -42,10 +42,10 @@
       "note": "Preheat oven 15 minutes early; fan temperatures read 20 °C lower than conventional static heat."
     },
     {
-      "label": "UK FSA Poultry Safety Target",
-      "celsius": 74,
-      "fahrenheit": 165,
-      "note": "Confirm deepest poultry muscle clear of bone reaches 74 °C (165 °F) before resting."
+      "label": "Chicken core temperature",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Use a clean food thermometer to check that the thickest part of the chicken stays at or above 75 °C (167 °F) for 30 seconds. Keep the probe clear of bone."
     }
   ],
   "yield": {
@@ -180,8 +180,8 @@
   "steps": [
     {
       "stepNumber": 1,
-      "phaseTitle": "Stock Poach >=74°C & Dry Mushroom Brown",
-      "instruction": "Poach chicken thighs gently inside simmering stock for 12 minutes until digital thermometer reads at least 74 °C (165 °F) in thickest cut; lift out to cool slightly before chopping chunky, reserving stock. Sweat sliced leek and chestnut mushrooms hard in butter 8 minutes until mushroom moisture evaporates crisp.",
+      "phaseTitle": "Stock Poach 75°C for 30 seconds & Dry Mushroom Brown",
+      "instruction": "Poach chicken thighs gently inside simmering stock for about 12 minutes, continuing until a clean food thermometer shows the thickest piece has held at least 75 °C (167 °F) for 30 seconds; lift out to cool slightly before chopping chunky, reserving stock. Sweat sliced leek and chestnut mushrooms hard in butter 8 minutes until mushroom moisture evaporates crisp.",
       "timerMinutes": 20,
       "sensoryCue": "Mushrooms bronze edge-crisp with zero grey pooled pan broth."
     },
@@ -209,7 +209,7 @@
     {
       "symptom": "Dry stringy poultry shreds",
       "rootCause": "Skinless chicken breasts simmered furiously at rolling boil.",
-      "immediateFix": "Always choose dark bone-free chicken thighs poached softly just until probing 74 °C."
+      "immediateFix": "Poach the thighs gently. Check the thickest piece with a clean probe and hold at least 75 °C (167 °F) for 30 seconds."
     },
     {
       "symptom": "Soggy raw pastry under-layer clinging to pie rim",
@@ -225,8 +225,8 @@
     "requiresPorkOrPoultryTemp": true,
     "requiresOffalTemp": false,
     "requiresRestWindow": true,
-    "coreTempRule": "UK FSA & food-safety standard: probe thickest poultry muscle away from bone to >= 74 °C (165 °F) / 75 °C prior to resting and serving.",
-    "storageAndReheatRule": "Cool uneaten meat briskly within 90 minutes, store refrigerated <= 4 °C up to 3 days, and reheat steaming >= 75 °C throughout once."
+    "coreTempRule": "Use a clean food thermometer to check that the thickest part of the chicken stays at or above 75 °C (167 °F) for 30 seconds. Keep the probe clear of bone.",
+    "storageAndReheatRule": "Divide leftovers into small portions. Cool promptly and refrigerate within 90 minutes at 4 °C or colder. Eat within 48 hours of cooking or freeze. Reheat only once, until steaming hot throughout."
   },
   "pairedRecipeSlugs": [
     "steak-ale-pie",
@@ -254,5 +254,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-31"
 }
