@@ -1,4 +1,5 @@
 import test from 'node:test';
+import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -145,4 +146,44 @@ test('Five chicken recipes keep the probe hold in the method and temperature pan
     }
     assert.doesNotMatch(JSON.stringify(recipe), /74\s*°C|165\s*°F|Pork Sausage & Pudding|start bangers slow/i, slug);
   }
+});
+
+test('Recipe navigation serves corrections immediately and keeps offline fallback', async () => {
+  const listeners = {};
+  const origin = 'https://bangersandmash.uk';
+  const cached = new Map([['/offline/', new Response('offline shell')]]);
+  const pathKey = req => typeof req === 'string' ? req : new URL(req.url).pathname;
+  const cache = {
+    match: async req => cached.get(pathKey(req))?.clone(),
+    put: async (req, response) => cached.set(pathKey(req), response),
+  };
+  let online = true;
+  const env = {
+    self: { location: { origin }, addEventListener: (name, fn) => { listeners[name] = fn; } },
+    caches: { open: async () => cache },
+    fetch: async () => {
+      if (!online) throw new Error('offline');
+      return new Response('current');
+    },
+    URL, Response,
+  };
+  vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'dist', 'sw.js'), 'utf8'), env);
+  const navigate = route => {
+    let reply;
+    listeners.fetch({
+      request: { method: 'GET', mode: 'navigate', url: origin + route },
+      respondWith: result => { reply = result; },
+    });
+    return reply;
+  };
+  const route = '/recipe/roast-chicken-bread-sauce/';
+  cached.set(route, new Response('previous'));
+  assert.equal(await (await navigate(route)).text(), 'current');
+  online = false;
+  assert.equal(await (await navigate(route)).text(), 'current');
+  assert.equal(await (await navigate('/recipe/another/')).text(), 'offline shell');
+  assert.equal(navigate('/recipe/roast-chicken-bread-sauce.md'), undefined);
+  online = true;
+  cache.put = async () => { throw new Error('quota exceeded'); };
+  assert.equal(await (await navigate(route)).text(), 'current');
 });

@@ -270,6 +270,30 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+  // Online readers must see corrected recipe instructions on their first visit.
+  // Keep the most recent successful page for offline navigation.
+  if (event.request.mode === 'navigate' && url.pathname.startsWith('/recipe/')) {
+    event.respondWith((async () => {
+      let response;
+      try {
+        response = await fetch(event.request, { cache: 'no-cache' });
+      } catch {
+        const cache = await caches.open(CACHE_NAME);
+        return (await cache.match(event.request)) || (await cache.match('/offline/')) || Response.error();
+      }
+      if (response.ok) {
+        try {
+          const cache = await caches.open(CACHE_NAME);
+          await cache.put(event.request, response.clone());
+        } catch {
+          // A storage quota or privacy setting must not hide a fresh response.
+        }
+      }
+      return response;
+    })());
+    return;
+  }
+
   event.respondWith(
     caches.open(CACHE_NAME).then(async (cache) => {
       const cached = await cache.match(event.request);
